@@ -1,0 +1,72 @@
+conversation_dir: conversation_data
+data_dir: DATA                         
+db_file: agent_turns.sqlite
+
+keep_turns: 5                          
+conv_cost_limit: null                   # USD for a whole conversation; null = no limit
+max_images_per_call: 4                  # PNGs attached to one run_python result; the rest are named only
+skills: true                            # false = the system prompt has no skills section (rules and data dictionary stay): the skills on/off test
+
+geocoder:                               
+  url: https://nominatim.openstreetmap.org/search
+  user_agent: air_quality_agent (https://github.com/AERONETAQ/air_quality_agent)   # Nominatim asks every application to name itself
+  max_places_per_call: 10               # geocode never looks up more places than this in one call (1 request per second)
+
+
+# remember to do "export AWS_BEARER_TOKEN_BEDROCK=BEDROCK_API_KEY" in your shell before running the agent, or set it in your environment variables
+model:
+  provider: bedrock-mantle              
+  region: us-west-2
+  api_key: lm-studio            
+
+  # prices are set by gen-ai prices automatically
+
+  # google's gemma 4 is in bedrock mantle but sol and luna are in bedrock runtime
+  # base_url: https://bedrock-mantle.{region}.api.aws/openai/v1
+  # model_id: google.gemma-4-31b
+
+  # to use luna/sol
+  base_url: https://bedrock-runtime.{region}.amazonaws.com/openai/v1
+  model_id:  us.openai.gpt-6.1-sol # us.openai.gpt-6-luna
+  prompt_cache_key: vayu-agent:v1      
+  reasoning_effort: high                # none | low | medium | high | xhigh | max 
+  max_tokens: 8000                     
+  update_prices: true   
+
+  # default is null and auto read by gen-ai prices; if pricing is not accurate or not avaialble from gen-ai prices, you can set it here and put custom rates by checking out 
+  # https://aws.amazon.com/bedrock/pricing/
+  # prices:                              
+  #   input: null                        
+  #   cache_read:  null                  
+  #   cache_write:  null             
+  #   output:  null
+
+
+limits:                                 
+  request_limit: 30                    
+  tool_calls_limit: 50                 
+  total_tokens_limit: null          
+  cost_limit: 0.3                      
+
+tool_timeout: 120                       
+retries: 2                             
+
+sandbox:                                
+  memory: 4g                            # DuckDB may use 3 GB of it, the rest is for pandas and figures. The 3 GB is the SET line
+                                        # in sandbox/exec_server.py STARTUP: change the two together, then rebuild the image
+                                        # (docker build -t vayu-sandbox sandbox/)
+  cpus: 4                               # DuckDB runs 4 threads (same SET line). This machine has 4 cores in all
+  workspace_gb: 1
+  idle_minutes: 60                      # the container stops itself after this long without a call
+
+max_running_containers: 2               # sandboxes up at the same time, counted across every terminal of this project
+terminal:
+  verbose:                             
+    steps: true                         
+    step_tokens: true                  
+    tool_calls: false                 
+    summary: false                       
+    kept_variables: false                
+    files: true                      
+    turn_tokens: true                  
+    conversation_cost: true             
