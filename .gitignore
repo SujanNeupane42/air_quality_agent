@@ -1,0 +1,10 @@
+# data stays out of git; only the empty DATA/MERRA2_ARCHIVE folder is kept, through its .gitkeep file
+DATA/*
+!DATA/MERRA2_ARCHIVE/
+DATA/MERRA2_ARCHIVE/*
+!DATA/MERRA2_ARCHIVE/.gitkeep
+conversation_data/
+__pycache__/
+sync/logs/
+sync/state/
+.env
