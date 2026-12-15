@@ -1,0 +1,8 @@
+name,value
+model_run_date,2026-10-19
+n_points,5919
+n_points_any_unhealthy,338
+n_points_8_consecutive,55
+longest_run,24
+n_points_at_longest,16
+max_pm25,261.44600720214845

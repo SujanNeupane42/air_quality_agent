@@ -1,0 +1,5 @@
+PM2.5 concentrations across South Asia were lower in April 2020 than in the baseline period of April 2015-2019. The area-average concentration for April 2020 was **37.57 µg/m³**, compared to a baseline of **45.64 µg/m³**, representing an average drop of **8.07 µg/m³**. The largest decrease occurred at 30.00 N, 75.00 E, where the concentration dropped by **32.43 µg/m³**.  
+
+These results are based on MERRA2_CNN_HAQAST_PM2.5 daily means for 1,456 land cells within the borders of India, Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka, Afghanistan, and the Maldives. Area-weighted means were used to account for the changing size of grid cells with latitude. 
+
+RESULT: n_cells=1456; area_mean_apr2020=37.57; area_mean_baseline=45.64; area_mean_difference=-8.07; drop_lat=30.0; drop_lon=75.0; drop_difference=-32.43

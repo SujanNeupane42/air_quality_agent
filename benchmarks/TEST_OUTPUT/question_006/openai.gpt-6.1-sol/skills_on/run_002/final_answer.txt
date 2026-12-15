@@ -1,0 +1,26 @@
+Amazon had the largest increase between the two five-year periods, **31.44 %**, while Western Europe had the largest decrease, **8.24 %**. The full-period OLS trends show a statistically significant increase in Amazon and decrease in Western Europe; the other four slopes are not significant at p < 0.05.
+
+The period means below are the arithmetic means of the five annual means, exactly as requested. Concentrations are in µg/m³; slopes and their 95 % confidence intervals are in µg/m³ per decade.
+
+| Region | N cells (on box edge) | 2000–2004 mean | 2021–2025 mean | OLS slope (95 % CI) | p-value | Change |
+|---|---:|---:|---:|---:|---:|---:|
+| South Asia | 1864 (112) | 40.66 | 43.00 | +1.08 (−0.09 to +2.24) | 0.07 | +5.76 % |
+| East Asia | 1807 (127) | 30.21 | 30.58 | −0.28 (−1.35 to +0.80) | 0.60 | +1.23 % |
+| Western Europe | 1813 (109) | 8.17 | 7.49 | −0.39 (−0.61 to −0.16) | <0.01 | −8.24 % |
+| Eastern United States | 1193 (107) | 6.29 | 6.19 | −0.13 (−0.32 to +0.05) | 0.15 | −1.65 % |
+| West Africa | 2020 (146) | 24.29 | 24.07 | −0.19 (−0.65 to +0.28) | 0.42 | −0.91 % |
+| Amazon | 1914 (154) | 6.55 | 8.61 | +0.87 (+0.29 to +1.45) | <0.01 | +31.44 % |
+
+East Asia illustrates why the two measures can differ: its annual mean rose to 35.54 µg/m³ in 2007 and subsequently fell, producing a slightly negative whole-period slope despite a positive five-year-to-five-year change. The OLS slopes summarize 2000–2025, not uninterrupted changes.
+
+These are MERRA-2 CNN model estimates, not monitor measurements, using the six boxes exactly as supplied: land cells count when their centres lie inside or on a boundary. Annual means weight cells by cos(latitude) and all UTC days equally, with N = 26 years and 9,497 days per region. They describe the selected land grid area, not population-weighted exposure; model uncertainty is not included in the OLS confidence intervals.
+
+Files:
+- /workspace/annual_means.csv — all 156 region–year means, with the exact requested columns and region names.
+- /workspace/trends.csv — the six cell counts, OLS slopes, and percentage changes, with the exact requested columns.
+- /workspace/chart.png — the six annual series on a shared concentration axis.
+
+RESULT: south_asia_slope=1.08; east_asia_slope=-0.28; western_europe_slope=-0.39; eastern_us_slope=-0.13; west_africa_slope=-0.19; amazon_slope=0.87; south_asia_change_percent=5.76; east_asia_change_percent=1.23
+
+Source: All annual means, trends, and changes use MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: Independent cell-annual aggregation reproduced all means, slopes, and changes; day and cell counts matched; both CSVs passed readback checks; all six chart series’ minima, maxima, and years matched the table.

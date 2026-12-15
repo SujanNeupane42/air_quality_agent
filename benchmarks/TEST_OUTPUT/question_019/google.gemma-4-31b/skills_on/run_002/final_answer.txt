@@ -1,0 +1,7 @@
+Low-cost sensors show a moderate correlation with reference-grade monitors and are generally well-centered around the reference values. Among 181 pairs of low-cost sensors and reference stations within 1 mile and 60 minutes of each other, based on the newest OpenAQ measurements (synced 2026-10-26 23:10 UTC), the Pearson's r is **0.69**, the median ratio (sensor/reference) is **0.98**, and the median absolute difference is **2.70** µg/m³. The pairs are listed in /workspace/pairs.csv and the correlation is shown in /workspace/chart.png.
+
+Source: measurements are from OpenAQ (openaq.org).
+
+Checked: n_pairs = 181; Pearson's r recomputed as 0.69; median ratio 0.98; median abs diff 2.70; figure /workspace/chart.png read back: 1:1 line present, points follow the trend, axes labeled, source text present -> PASS.
+
+RESULT: file_synced=2026-10-26 23:10 UTC; n_pairs=181; pearson_r=0.69; median_ratio=0.98; median_abs_difference=2.70

@@ -1,0 +1,9 @@
+The area-weighted global land mean **increased 4.20%**, from 12.74 µg/m³ in 2000-2004 to 13.28 µg/m³ in 2021-2025, so the global mean worsened slightly. By cell count, PM2.5 increased in 33,446 cells and decreased in 27,489.
+
+The largest cellwise increase was **211.50%** at 44.500 N, 113.750 W, in Lemhi County, Idaho; the largest decrease was **66.33%** at 64.000 N, 170.625 E, in Anadyrsky Municipal Okrug, Chukotka, Russia. The map's symmetric color scale is capped at the 98th percentile; positive values indicate an increase.
+
+The CSV contains one row for each of 60,935 MERRA-2 CNN land grid cells, with the requested columns. Cell means use all daily estimates in each period (1,827 days in 2000-2004; 1,826 in 2021-2025). Global means are weighted by cos(latitude) to represent land area, not population exposure; these are model estimates, not monitor measurements. Files: /workspace/cells.csv and /workspace/map.png.
+
+RESULT: n_cells=60935; global_early=12.74; global_late=13.28; global_change_percent=4.20%;
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: independently recomputed area-weighted means from daily rows matched to 2 decimals; 60,935 cells and both period day counts verified; CSV columns verified; map read back: maximum +211.50% in Lemhi County and minimum -66.33% in Anadyrsky Municipal Okrug matched the cell table, with title, scale and annotations clear.

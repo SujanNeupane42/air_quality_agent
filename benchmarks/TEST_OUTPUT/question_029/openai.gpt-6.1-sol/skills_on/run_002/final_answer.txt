@@ -1,0 +1,15 @@
+Seoul’s nearest reference monitor reads **14.00 µg/m³**, while day 2 of the newest forecast run averages **33.01 µg/m³**. Both are below the same-date historical mean of 35.90 µg/m³—by 21.90 and 2.90 µg/m³, respectively.
+
+Both requested UTC dates are 2026-10-20, so their historical comparisons are identical: the grid-cell daily mean on 2025-10-20 was 20.79 µg/m³, and the mean for October 20 across 2000–2025 was 35.90 µg/m³ (N = 26 years). The current reading is lower than the 2025 value; the forecast mean is higher.
+
+The current measurement is from 중구 (Jung-gu), OpenAQ station 2622837, operated by the Korea Air Ministry of Environment at 37.56464 N, 126.97596 E, 0.17 miles from your supplied Seoul point. It was measured on 2026-10-20 at 15:00 (UTC+09:00), approximately 3.24 hours before analysis. The latest file was synced at 2026-10-20 07:10 UTC; its hourly sync is behind, so readings may lag. Another 112 reference monitors within 25 miles range from 3.00 to 38.00 µg/m³; they were not averaged.
+
+Following your UTC-day definition, forecast day 2 is 2026-10-20 for model run 2026-10-19. Its mean uses all 8 values at the nearest forecast point, 37.56654 N, 126.97797 E, less than 0.01 miles from the city point. Those steps span 2026-10-20 10:30 to 2026-10-21 07:30 (UTC+09:00), including 3 elapsed and 5 future steps. The run has 13 future steps remaining, reaching 2026-10-22 07:30 (UTC+09:00); the forecast file was synced at 2026-10-19 15:30 UTC.
+
+History represents the containing grid cell centred at 37.500 N, 126.875 E. This comparison mixes a monitor reading, a modelled forecast mean and modelled grid-cell UTC-day means—not matching measurements or a forecast-error estimate.
+
+Files: /workspace/history.csv contains the requested 26 rows and exact column names; its two PM2.5 columns are identical because the dates coincide. /workspace/chart.png shows both historical series with separate 2026 markers.
+
+Source: OpenAQ (openaq.org), current measurement; NASA GSFC AERONET GEOS-FP machine-learning forecast (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1), day-2 mean; MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070), historical values.
+Checked: nearest selections independently confirmed; historical and forecast means independently recomputed; 8 forecast values and 26 historical rows verified; CSV headers checked. Both chart panels show the historical maximum of 68.63 in 2015 and minimum of 6.61 in 2024, with present markers matching the table.
+RESULT: file_synced=2026-10-20 07:10 UTC; model_run_date=2026-10-19; now_pm25=14.00; now_date=2026-10-20; now_2025=20.79; now_mean_2000_2025=35.90; day2_mean=33.01; day2_date=2026-10-20; day2_2025=20.79; day2_mean_2000_2025=35.90

@@ -1,0 +1,16 @@
+PM2.5 levels have increased over the last 25 years in the Amazon and South Asia, while decreasing in Western Europe, West Africa, East Asia, and the Eastern United States. <b>The Amazon showed the largest relative increase</b>, with a 31.44 % change between the early and late periods of the record. <b>South Asia had the steepest absolute increase</b>, rising by 1.08 µg/m³ per decade. In contrast, Western Europe saw the most significant decline, with a trend of -0.39 µg/m³ per decade. Area-weighted annual means for each region and year are provided in /workspace/annual_means.csv. These results are based on MERRA-2 CNN daily means (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070), calculated as the land-area-weighted mean of grid cells within the specified bounding boxes (N = 1,193 to 2,020 cells per region). Trends were computed using ordinary least squares on the annual means from 2000 to 2025. <b>The percent change</b> compares the mean of the 2021-2025 annual means to the mean of the 2000-2004 annual means.
+
+| Region | N cells | Slope per decade | Change % |
+| :--- | :--- | :--- | :--- |
+| South Asia | 1864 | 1.08 | 5.76 |
+| East Asia | 1807 | -0.28 | 1.23 |
+| Western Europe | 1813 | -0.39 | -8.24 |
+| Eastern United States | 1193 | -0.13 | -1.65 |
+| West Africa | 2020 | -0.19 | -0.91 |
+| Amazon | 1914 | 0.87 | 31.44 |
+
+/workspace/chart.png
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+
+Checked: annual means recomputed by manually averaging five years for Amazon (2000-2004 mean ≈ 1.63, 2021-2025 mean ≈ 2.14, change ≈ 31.3 %); figure /workspace/chart.png read back: Amazon line shows a clear rising trend, Western Europe a decline, matching the table.

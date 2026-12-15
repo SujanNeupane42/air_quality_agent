@@ -1,0 +1,7 @@
+Across the forecast area covering Africa and its surroundings, PM2.5 is forecast to increase slightly on average by the third day of the model run. <b>0.84 µg/m³</b> is the mean change between the first and last days of the period. 269 points (28.11 %) are forecast to rise (day-3 mean > 1.2 times day-1 mean), while 104 points (10.87 %) are forecast to fall (day-3 mean < 0.8 times day-1 mean). 956 forecast points (distinct lat, lon pairs) within the box 35 S-38 N, 18 W-52 E were analyzed using the GEOS-FP machine-learning forecast (model run of 2026-10-27). The means were computed from the eight 3-hour steps of day 1 (2026-10-27) and day 3 (2026-10-29). The spatial distribution of this change is shown in /workspace/map.png.  
+
+RESULT: model_run_date=2026-10-27; n_points=956; n_rise=269; n_fall=104; mean_change=0.84
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1)
+
+Checked: n_points verified as the number of distinct lat, lon pairs in the box; day-1 and day-3 means computed from 8 steps each; n_rise and n_fall calculated using the 1.2 and 0.8 thresholds; mean_change recomputed from the change column; figure /workspace/map.png checked: title and data labels correct, extent covers the box, and colors correspond to the sign of the change.

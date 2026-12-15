@@ -1,0 +1,36 @@
+New York City has the strongest weekend reduction: **2.35 %** below its weekday mean. Phoenix and Chicago also have lower weekend means, while Los Angeles and Houston have slightly higher weekend means; New York City’s lowest day is Friday, at 8.94 µg/m³.
+
+### Weekday versus weekend
+
+Weekday means use Monday–Friday; weekend means use Saturday–Sunday. The weekend effect is `(weekend mean − weekday mean) / weekday mean × 100`, so negative values indicate reductions. Concentrations below are means, with medians in parentheses, in µg/m³.
+
+| City | Weekday mean (median) | Weekend mean (median) | Weekend effect (%) |
+|---|---:|---:|---:|
+| Los Angeles | 13.59 (12.52) | 13.73 (12.62) | +0.99 |
+| New York City | 9.24 (7.38) | 9.02 (7.16) | −2.35 |
+| Chicago | 8.45 (7.17) | 8.41 (7.16) | −0.48 |
+| Houston | 7.03 (6.39) | 7.04 (6.33) | +0.16 |
+| Phoenix | 7.54 (5.45) | 7.39 (5.48) | −1.98 |
+
+### Day-of-week means
+
+All values are PM2.5 in µg/m³.
+
+| Day | Los Angeles | New York City | Chicago | Houston | Phoenix |
+|---|---:|---:|---:|---:|---:|
+| Monday | 13.45 | 9.19 | 8.62 | 7.02 | 7.28 |
+| Tuesday | 13.54 | 9.33 | 8.81 | 7.10 | 7.46 |
+| Wednesday | 13.70 | 9.42 | 8.62 | 7.04 | 7.62 |
+| Thursday | 13.56 | 9.31 | 8.20 | 6.94 | 7.75 |
+| Friday | 13.71 | 8.94 | 8.02 | 7.03 | 7.59 |
+| Saturday | 13.98 | 8.96 | 8.27 | 7.09 | 7.30 |
+| Sunday | 13.47 | 9.08 | 8.55 | 6.99 | 7.48 |
+
+Following the supplied coordinates exactly, these are MERRA-2 CNN model estimates for the containing grid cells, centred at Los Angeles: 34.000 N, 118.125 W; New York City: 40.500 N, 73.750 W; Chicago: 42.000 N, 87.500 W; Houston: 30.000 N, 95.625 W; and Phoenix: 33.500 N, 111.875 W. Each cell contributes N = 9,497 daily means from 2000-01-01 through 2025-12-31: 6,783 weekdays and 2,714 weekend days, with every day equally weighted. Weekdays refer to UTC dates, not local dates. These are descriptive differences, not evidence of statistical significance or causation, and the grid cells represent city surroundings rather than individual monitors.
+
+Files: /workspace/weekend.csv, /workspace/day_of_week.csv, /workspace/chart.png.
+
+RESULT: los_angeles_effect_percent=0.99; new_york_city_effect_percent=-2.35; chicago_effect_percent=-0.48; houston_effect_percent=0.16; phoenix_effect_percent=-1.98; strongest_reduction_city=New York City; new_york_city_lowest_day=Friday
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: all means and effects independently recomputed from daily rows; coverage and containing cells verified; CSV headers, spellings and row counts exact; chart read back, including maximum 13.98 on Los Angeles Saturday and minimum 6.94 on Houston Thursday, matching the table.

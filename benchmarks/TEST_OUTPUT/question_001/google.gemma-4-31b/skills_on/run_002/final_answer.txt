@@ -1,0 +1,15 @@
+The June 2023 wildfire smoke in New York City was highly unusual, with the peak daily concentration on 2023-06-06 reaching 29.15 /m, which is higher than 99.87 % of all June days from 2000 to 2025 in that grid cell. Seven days in June 2023 exceeded the 26-year June 95th percentile threshold of 17.36 /m. »).
+
+**June Normal (2000-2025):**
+- Mean: 7.53 /m
+- Median: 6.42 /m
+- 5th percentile (p05): 1.60 /m
+- 95th percentile (p95): 17.36 /m
+
+**June 2023 Event:**
+- Worst Day: 2023-06-06 (29.15 /m)
+- Days above p95: 7
+
+Data is from MERRA-2 CNN daily means (Gupta et al., 2026) for the grid cell centered at 40.500 N, 73.750 W, which contains New York City. The daily series from May to July 2023 is shown in /workspace/series.png, and the spatial distribution of PM2.5 on the worst day (2023-06-06) across North America is mapped in /workspace/map.png.
+
+RESULT: cell_lat=40.50; cell_lon=-73.75; june_mean=7.53; june_median=6.42; june_p05=1.60; june_p95=17.36; worst_date=2023-06-06; worst_pm25=29.15; june_2023_days_above_p95=7

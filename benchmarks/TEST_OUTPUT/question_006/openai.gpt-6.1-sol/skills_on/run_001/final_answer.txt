@@ -1,0 +1,24 @@
+Amazon had the largest increase between the two five-year periods, **31.44 %**, while Western Europe had the largest decline, **8.24 %**. South Asia had the strongest full-period OLS slope, **+1.08 µg/m³ per decade**.
+
+| Region | Cells (on box edge) | 2000–2004 mean | 2021–2025 mean | OLS slope per decade | Slope 95 % CI | Change |
+|---|---:|---:|---:|---:|---:|---:|
+| South Asia | 1864 (112) | 40.66 | 43.00 | +1.08 | −0.09 to +2.24 | +5.76 % |
+| East Asia | 1807 (127) | 30.21 | 30.58 | −0.28 | −1.35 to +0.80 | +1.23 % |
+| Western Europe | 1813 (109) | 8.17 | 7.49 | −0.39 | −0.61 to −0.16 | −8.24 % |
+| Eastern United States | 1193 (107) | 6.29 | 6.19 | −0.13 | −0.32 to +0.05 | −1.65 % |
+| West Africa | 2020 (146) | 24.29 | 24.07 | −0.19 | −0.65 to +0.28 | −0.91 % |
+| Amazon | 1914 (154) | 6.55 | 8.61 | +0.87 | +0.29 to +1.45 | +31.44 % |
+
+Means are in µg/m³; slopes and their confidence intervals are in µg/m³ per decade. Only Western Europe and Amazon have statistically significant full-period trends at p < 0.05. East Asia illustrates why the two measures differ: its annual mean rose to 35.54 in 2007 before falling, giving a negative OLS slope despite a small positive five-year-period change.
+
+These are MERRA-2 CNN model estimates, not monitor measurements, for land-cell centres inside your six specified boxes, with boundary centres included. Annual means use cosine-latitude area weights and equal weighting of daily values—not population weights—over N = 26 years and 9,497 UTC days per region. Following your definitions, OLS uses all 26 annual means, and percent change compares the equally weighted five annual means of 2000–2004 with those of 2021–2025.
+
+The complete annual results and chart are in:
+- /workspace/annual_means.csv — all 156 region-year means, with the exact requested columns and region names.
+- /workspace/trends.csv — six rows with the exact requested columns.
+- /workspace/chart.png — six annual series and OLS fits on a common concentration scale.
+
+RESULT: south_asia_slope=1.08; east_asia_slope=-0.28; western_europe_slope=-0.39; eastern_us_slope=-0.13; west_africa_slope=-0.19; amazon_slope=0.87; south_asia_change_percent=5.76; east_asia_change_percent=1.23
+
+Source: All means, slopes and changes use MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: All 156 annual means independently recomputed from cell-level annual means; slopes and changes independently recomputed and matched to 2 decimals. Complete cell-day counts, inclusive edges, CSV schemas and values checked; all six chart panels’ extrema matched the table.

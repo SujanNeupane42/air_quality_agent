@@ -1,0 +1,10 @@
+Taiwan (TW) has the highest country median, **17.50 µg/m³**; Finland (FI) has the lowest, **2.62 µg/m³**. The ranking includes 25 countries with at least 10 reference-grade stations, out of 2,700 stations total.
+
+The ranking uses each station’s newest OpenAQ reading, grouped by country and ordered by median PM2.5; ties in the median are ordered by the higher country mean. The file was synced at 2026-10-20 03:10 UTC, so readings can be up to about five hours old at the time of this answer.
+
+Files: /workspace/countries.csv and /workspace/chart.png
+
+RESULT: file_synced=2026-10-20 03:10 UTC; n_stations_total=2700; n_countries_ranked=25; top_country=TW; top_median=17.50; lowest_country=FI; lowest_median=2.62
+
+Source: OpenAQ (openaq.org) produced the reference-monitor measurements and country ranking.
+Checked: CSV headers and 25 ranked rows verified; country medians use the >=10-station threshold, and Taiwan’s median was recomputed from its 32 raw station readings (17.50). Chart read-back: max about 17.50 for TW and min about 2.62 for FI, matching the table; title, labels, legend, and plotted ranking checked.

@@ -1,0 +1,23 @@
+Across the **11,143 land cells** in the specified box, January is the most common peak month: 2,405 cells (21.58 %). September is second, with 1,553 cells (13.94 %). For each cell, I compared the calendar-month means of its daily PM2.5 estimates over 2000-2025, weighting each day equally; these are MERRA-2 CNN grid estimates, not monitor measurements.
+
+| Month | Cells | Share of box cells |
+|---:|---:|---:|
+| 1 | 2,405 | 21.58 % |
+| 2 | 472 | 4.24 % |
+| 3 | 1,237 | 11.10 % |
+| 4 | 992 | 8.90 % |
+| 5 | 1,135 | 10.19 % |
+| 6 | 214 | 1.92 % |
+| 7 | 974 | 8.74 % |
+| 8 | 1,026 | 9.21 % |
+| 9 | 1,553 | 13.94 % |
+| 10 | 258 | 2.32 % |
+| 11 | 307 | 2.76 % |
+| 12 | 570 | 5.12 % |
+
+The cells containing Kano (12.000 N, 8.750 E) peak in April; Johannesburg (26.000 S, 28.125 E) in July; Cairo (30.000 N, 31.250 E) in January; and Riyadh (24.500 N, 46.875 E) in February. The requested files are /workspace/cells.csv, /workspace/peak_months.csv, and /workspace/map.png.
+
+RESULT: n_cells=11143; most_common_month=1; most_common_share=21.58%; second_month=9; second_share=13.94%; kano_peak_month=4; johannesburg_peak_month=7; cairo_peak_month=1; riyadh_peak_month=2
+
+Source: MERRA2_CNN_HAQAST_PM2.5 daily grid estimates (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: the peak-month counts match an independent DuckDB ranking of monthly means; all 11,143 cells have 12 monthly means, and both CSV schemas and row counts match. Map read-back: December (12) at 29.000 S, 26.250 E and January (1) at 33.500 S, 27.500 E match the cell table; title, axes, month color scale, and mapped cells checked -> PASS.

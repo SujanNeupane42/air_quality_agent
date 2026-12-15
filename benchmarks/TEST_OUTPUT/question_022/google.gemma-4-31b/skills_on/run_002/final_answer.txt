@@ -1,0 +1,7 @@
+The reference-grade network shows a moderate level of consistency at short range, with a Pearson's r of 0.71 and a mean absolute difference of 3.06 µg/m³ between stations and their nearest neighbours within 10 miles. Among 2,719 reference-grade stations in the latest OpenAQ measurements (synced 2026-10-26 23:10 UTC), 1,533 had at least one other reference-grade neighbour within 10 miles. The mean absolute difference generally increases with distance, peaking in the 8-9 mile bin at 5.09 µg/m³, while the closest neighbours (0-1 mile) show the highest consistency with a mean absolute difference of 2.53 µg/m³. The analysis involved 1,533 pairs using the haversine formula for distance. Data is saved in /workspace/pairs.csv and the mean absolute difference by distance bin is charted in /workspace/chart.png.
+
+Source: OpenAQ (openaq.org)
+
+Checked: n_stations and n_pairs recomputed (match 2,719 and 1,533); mean_abs_difference and Pearson r computed from pairs_df (3.06 and 0.71); figure /workspace/chart.png read back: max ≈5.09 in 8-9 mile bin, min ≈2.53 in 0-1 mile bin (table: 5.09, 2.53), labels and title OK -> PASS.
+
+RESULT: file_synced=2026-10-26 23:10 UTC; n_stations=2719; n_pairs=1533; mean_abs_difference=3.06; pearson_r=0.71

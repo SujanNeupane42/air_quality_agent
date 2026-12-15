@@ -1,0 +1,17 @@
+Global land-area-weighted PM2.5 rose from 12.74 µg/m³ in 2000–2004 to 13.28 µg/m³ in 2021–2025, an increase of **4.20 %**. Decreases covered 40.82 % of the represented land-grid area; increases covered 59.18 %.
+
+The map shows broad improvements across Europe, much of eastern China, and Australia. Worsening is prominent across western Canada, northern South America, South Asia, and parts of Central Asia and Africa, with substantial variation within each region.
+
+The largest cell-level changes were:
+- Largest improvement: Chukotka, Russia, at 64.000 N, 170.625 E—4.30 to 1.45 µg/m³, a −66.33 % change.
+- Largest worsening: Lemhi County, Idaho, United States, at 44.500 N, 113.750 W—1.07 to 3.32 µg/m³, a +211.50 % change. Its low initial concentration makes the percentage increase especially large.
+
+These are MERRA-2 CNN model estimates, not monitor measurements. Following the question’s definition, each of the 60,935 land cells uses all daily means in each period: N = 1,827 early-period days and 1,826 late-period days. Cell changes are 100 × (late − early) / early. Global means use cosine-of-latitude area weights, including coastal land-grid cells; the global percentage is the change between those means, not the average cell percentage and not population-weighted exposure.
+
+/workspace/cells.csv contains the requested columns, in order: lat, lon, early, late, change_percent, with one row per land cell and unrounded values.
+
+/workspace/map.png shows negative changes in blue and positive changes in red. Colors saturate at ±61.08 %, the 98th percentile of absolute change; the true extremes are marked and all values remain in the CSV. Blank areas have no land-grid data.
+
+Source: MERRA2_CNN_HAQAST_PM2.5, Gupta et al. (2026), https://doi.org/10.1002/gdj3.70070.
+Checked: global means and percentage independently recomputed from daily rows; CSV headers, 60,935 unique cells, and values verified; map extrema +211.50 % in Idaho and −66.33 % in Chukotka read back and matched the table.
+RESULT: n_cells=60935; global_early=12.74; global_late=13.28; global_change_percent=4.20;

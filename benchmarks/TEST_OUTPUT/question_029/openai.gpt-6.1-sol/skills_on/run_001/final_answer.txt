@@ -1,0 +1,19 @@
+Seoul’s latest reference-monitor reading is **14.00 µg/m³**, below both the same-date historical mean and the 2025 value. The newest run’s day-2 forecast mean is **33.01 µg/m³**—slightly below the historical mean, but above 2025.
+
+Both requested UTC dates are **2026-10-20**, so their historical comparisons are identical: October 20 in each year from 2000–2025, N = 26 years.
+
+- Latest measurement: 14.00 µg/m³; 2025 historical value: 20.79 µg/m³; historical mean: 35.90 µg/m³. The measurement is lower by 6.79 and 21.90 µg/m³, respectively.
+- Day-2 forecast: 33.01 µg/m³, following your definition—the mean of all 8 forecast values on the UTC day after the 2026-10-19 model run, including steps already past. It is 12.21 µg/m³ above 2025 and 2.90 µg/m³ below the historical mean.
+
+The historical median is 36.11 µg/m³. These comparisons mix a monitor reading, a modelled UTC-day forecast mean and modelled grid-cell daily means; the differences are not forecast errors or like-for-like changes in measured air quality.
+
+Your Seoul coordinates select Jung-gu station (중구), OpenAQ location 2622837, operated by Korea Air Ministry of Environment, at 37.564639 N, 126.975961 E, 0.17 miles away. It measured at 2026-10-20 15:00 UTC+09:00, about 3.20 hours before analysis; 112 other reference monitors within 25 miles ranged from 3.00–38.00 µg/m³. The latest file was synced at 2026-10-20 07:10 UTC, slightly more than two hours earlier, so updates may lag.
+
+The forecast point is at 37.566535 N, 126.977969 E, 0.00 miles away when rounded to two decimals. Day 2 spans 2026-10-20 10:30 through 2026-10-21 07:30 UTC+09:00. The file was synced at 2026-10-19 15:30 UTC; this point has 13 future steps remaining, ending 2026-10-22 07:30 UTC+09:00. History represents the cell containing your city point, centred at 37.500 N, 126.875 E, with each historical value representing a UTC-day mean rather than a station measurement.
+
+Files: /workspace/history.csv contains the exact requested columns and 26 rows; its two PM2.5 columns are identical because the calendar dates coincide. /workspace/chart.png shows both historical series with the respective 2026 values marked.
+
+RESULT: file_synced=2026-10-20 07:10 UTC; model_run_date=2026-10-19; now_pm25=14.00; now_date=2026-10-20; now_2025=20.79; now_mean_2000_2025=35.90; day2_mean=33.01; day2_date=2026-10-20; day2_2025=20.79; day2_mean_2000_2025=35.90
+
+Source: OpenAQ measurements (openaq.org); NASA GSFC AERONET GEOS-FP machine-learning PM2.5 forecast (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1); MERRA2_CNN_HAQAST_PM2.5 history (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: nearest station independently verified; historical mean and 2025 value independently queried; forecast mean recomputed from 8 values; CSV headers and 26 rows verified. Both chart panels show the table’s maximum 68.63 in 2015 and minimum 6.61 in 2024, with present markers at 14.00 and 33.01; labels and legends pass.

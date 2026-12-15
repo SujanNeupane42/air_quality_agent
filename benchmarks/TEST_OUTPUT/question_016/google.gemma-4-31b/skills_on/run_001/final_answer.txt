@@ -1,0 +1,15 @@
+In 2025, Uganda had the highest PM2.5 levels among African countries with at least 5 grid cells, while Madagascar had the lowest. The area-weighted mean PM2.5 for all 49 ranked countries was **21.55 µg/m³**. 
+
+Ranking details:
+- Top 1: Uganda (UG), 45.24 µg/m³
+- Top 2: Democratic Republic of the Congo (CD), 33.30 µg/m³
+- Top 3: Burundi (BI), 33.00 µg/m³
+- Lowest: Madagascar (MG), 6.22 µg/m³
+
+These values are area-weighted annual means computed from 8,131 land grid cells (N = 49 countries) using MERRA2_CNN_HAQAST_PM2.5 for the year 2025. Weighted means were calculated by weighting each cell by the cosine of its latitude to account for grid cell area variation.
+
+RESULT: n_countries=49; n_cells_total=8131; top1_iso=UG; top1_pm25=45.24; top2_iso=CD; top2_pm25=33.30; top3_iso=BI; top3_pm25=33.00; lowest_iso=MG; lowest_pm25=6.22; africa_mean=21.55
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070)
+
+Checked: annual means recomputed from daily rows; 49 countries with >=5 cells identified; africa_mean computed as sum(pm25*w)/sum(w) over 8,131 cells; figure /workspace/chart.png read back: max ≈45.24 (UG), min ≈6.22 (MG), both equal the table.

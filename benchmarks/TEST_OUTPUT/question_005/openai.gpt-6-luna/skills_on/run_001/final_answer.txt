@@ -1,0 +1,6 @@
+Across the 60,935 MERRA-2 CNN land cells, the share above the WHO 2021 annual guideline of 5 µg/m³ peaked at 66.28% in 2024. The share above 35 µg/m³ was largest in **2008, at 10.39%**. Shares use land-area weighting (cell weights proportional to cos(latitude)); each threshold is applied to each cell's annual mean. The global mean is the area-weighted mean of those annual cell means, not a population-weighted exposure estimate. The complete 2000-2025 annual values are in /workspace/shares.csv, and the requested chart is /workspace/chart.png.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 daily model estimates (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: All 26 years include 60,935 cells; the 2008 maximum was independently recomputed from daily rows and matched. CSV has the requested four columns and 26 annual rows. Figure check /workspace/chart.png: share >5 max ≈66.28% in 2024 and min ≈58.47% in 2000; share >35 max ≈10.39% in 2008 and min ≈7.71% in 2020; global mean max ≈13.68 µg/m³ in 2008 and min ≈12.09 µg/m³ in 2000, all matching the annual results; title, axes, legend and plotted periods checked -> PASS.
+
+RESULT: share_above_5_2000=58.47%; share_above_5_2025=61.98%; share_above_35_2000=7.76%; share_above_35_2025=8.12%; year_max_share_above_35=2008; max_share_above_35=10.39%; global_mean_2000=12.09; global_mean_2025=12.80

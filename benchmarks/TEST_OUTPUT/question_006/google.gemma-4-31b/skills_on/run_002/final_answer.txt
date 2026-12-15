@@ -1,0 +1,16 @@
+PM2.5 concentrations have trended upward in the Amazon and South Asia, while they have decreased in Western Europe, the Eastern United States, and West Africa. East Asia has remained relatively stable with a slight increase in the most recent period. 2000-2025 annual means for all regions are provided in /workspace/annual_means.csv. 
+
+| Region | N cells | Trend (µg/m³/decade) | Change (2000-04 to 2021-25) |
+| :--- | :---: | :---: | :---: |
+| South Asia | 1864 | **1.08** | 5.76 % |
+| East Asia | 1807 | -0.28 | 1.23 % |
+| Western Europe | 1813 | -0.39 | **-8.24 %** |
+| Eastern United States | 1193 | -0.13 | -1.65 % |
+| West Africa | 2020 | -0.19 | -0.91 % |
+| Amazon | 1914 | 0.87 | **31.44 %** |
+
+These results are based on MERRA-2 CNN daily means (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070) from 2000-01-01 to 2025-12-31. Each region was represented by its land grid cells within the specified bounding boxes; area-weighted annual means were computed using cos(lat) as the weight. Trends were calculated using ordinary least squares on the 26 annual means. The percent change compares the mean of the first five annual means (2000-2004) to the mean of the last five (2021-2025).
+
+Figure check /workspace/chart.png: South Asia max ≈43.3 in 2025, Amazon min ≈5.6 in 2000 (table: 43.30, 5.56); title period, labels, legend OK; every element explained in the figure -> PASS.
+
+RESULT: south_asia_slope=1.08; east_asia_slope=-0.28; western_europe_slope=-0.39; eastern_us_slope=-0.13; west_africa_slope=-0.19; amazon_slope=0.87; south_asia_change_percent=5.76; east_asia_change_percent=1.23

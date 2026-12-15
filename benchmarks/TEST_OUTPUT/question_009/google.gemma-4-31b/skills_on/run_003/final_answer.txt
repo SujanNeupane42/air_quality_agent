@@ -1,0 +1,6 @@
+The land area affected by the June 2023 Canadian wildfire smoke peaked on 2023-06-22, with **499,439.58 km²** exceeding the US EPA 24-hour standard of 35 µg/m³. 6 days in June exceeded 250,000 km² of affected area, and the mean affected area across the 30 days of the month was 146,524.22 km². In total, there were 1,765 cell-days where the PM2.5 concentration was above the 35 µg/m³ threshold within the specified region. ്‍ The analysis used MERRA-2 CNN daily means (Gupta et al., 2026) for 6,319 land grid cells within the bounding box 20-55 N, 105-50 W for the period 2023-06-01 to 2023-06-30. The area for each cell was calculated as a function of its latitude to account for the narrowing of grid cells toward the poles. Ь
+
+RESULT: n_cells_in_box=6319; worst_date=2023-06-22; worst_area_km2=499439.58; worst_n_cells=208; days_over_250000_km2=6; total_cell_days_above_35=1765; mean_area_km2=146524.22
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070)
+Checked: Grid box indices calculated as 71 latitudes by 89 longitudes (6,319 cells); cell areas verified for lat 20.0 (3,639.00 km²); 2023-06-22 peak area re-summed from daily cells (499,439.58 km²); figure /workspace/chart.png read back: max ≈500,000 on 2023-06-22, min ≈6,000 on 2023-06-11, both match table -> PASS.

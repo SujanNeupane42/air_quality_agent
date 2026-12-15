@@ -1,0 +1,8 @@
+Among African countries with at least 5 forecast points, Niger had the highest forecasted PM2.5 mean for the UTC day after the model run, while Tunisia had the lowest. 
+
+34 countries were ranked based on the GEOS-FP machine-learning PM2.5 forecast (model run 2026-10-27, synced 2026-10-27 15:56 UTC) for the UTC day 2026-10-28. A country's value was computed as the mean of the daily means of the forecast points located within the Natural Earth borders of the country. 
+
+**Niger (NE)**: 93.76 µg/m³
+**Tunisia (TN)**: 6.80 µg/m³
+
+RESULT: model_run_date=2026-10-27; n_countries=34; top_iso=NE; top_day2_mean=93.76; lowest_iso=TN; lowest_day2_mean=6.80

@@ -1,0 +1,10 @@
+The newest run’s day-2 mean across the points was **5.91 µg/m³**; 1 of 1,168 point means exceeded 15 µg/m³ (0.09 %). The median was 5.80 µg/m³, and the maximum was 15.24 µg/m³ at 25.421 N, 100.997 W.
+
+These are forecast outputs, not monitor measurements: 1,168 distinct points inside the inclusive box 24-50 N, 125-66 W, each averaged over all eight 3-hour values for UTC 2026-10-20. They come from model run 2026-10-19, synced 2026-10-19 15:30 UTC; the first two day-2 steps had passed by the 04:41 UTC check time but remain forecast values, not observations. The 15 µg/m³ comparison uses the question’s strict above threshold.
+
+Files: /workspace/points.csv (columns lat, lon, day2_mean); /workspace/chart.png.
+
+RESULT: model_run_date=2026-10-19; n_points=1168; day2_mean_of_points=5.91; day2_median_of_points=5.80; share_day2_above_15=0.09 %; max_day2_mean=15.24
+
+Source: GEOS-FP machine-learning PM2.5 forecast, NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+Checked: all 1,168 points had eight UTC steps; mean recomputed across 9,344 point-steps matched 5.91; one point was strictly above 15; CSV has the requested header and 1,168 rows. Figure check chart.png: histogram peak is around 5.5-6.0 µg/m³ and plotted range about 1.5-15.2, matching the table min 1.49 and max 15.24; title, period, axes, legend and threshold are clear -> PASS.

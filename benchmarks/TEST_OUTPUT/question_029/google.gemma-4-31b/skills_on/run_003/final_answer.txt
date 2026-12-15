@@ -1,0 +1,7 @@
+The air quality in Seoul is currently better than typical for this date and is forecast to remain well below historical norms for tomorrow. On 2026-10-27, the measured PM2.5 was **10.00 µg/m³**, which is lower than the value of 17.63 µg/m³ on the same date in 2025 and the 2000-2025 mean of 36.62 µg/m³. The forecast for 2026-10-28 is a mean of **19.07 µg/m³**, significantly lower than the 39.49 µg/m³ recorded on that date in 2025 and the 2000-2025 mean of 35.99 µg/m³.
+
+These values were derived using the following sources: measurements from OpenAQ at the reference-grade station "중구" (37.566 N, 126.980 E, 0.17 miles from the city point) for 2026-10-27 (synced 2026-10-27 16:10 UTC); the GEOS-FP ML forecast for a point at 37.567 N, 126.978 E (0.00 miles from the city point) for the UTC day 2026-10-28 from the model run of 2026-10-27; and MERRA-2 CNN daily means for the grid cell containing the city (centre 37.500 N, 126.875 E) for the dates October 27 and 28 across 2000-2025 (N = 26 years).
+
+Historical data is provided in /workspace/history.csv and visualised in /workspace/chart.png.
+
+RESULT: file_synced=2026-10-27 16:10 UTC; model_run_date=2026-10-27; now_pm25=10.00; now_date=2026-10-27; now_2025=17.63; now_mean_2000_2025=36.62; day2_mean=19.07; day2_date=2026-10-28; day2_2025=39.49; day2_mean_2000_2025=35.99

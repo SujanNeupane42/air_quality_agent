@@ -1,0 +1,5 @@
+The air quality around central Seoul is currently **Moderate**. ⁠
+
+The nearest reference-grade station is location id 2622837, located 0.17 miles from the target point, with a PM2.5 concentration of 20.00 µg/m³. This was measured on 2026-10-27 07:00 KST and falls into the Moderate category (9.1-35.4 µg/m³) of the 2024 US EPA scale. There are 114 reference stations within 25 miles, with a median PM2.5 of 17.00 µg/m³ (OpenAQ reference monitors, synced 2026-10-26 23:10 UTC).
+
+RESULT: file_synced=2026-10-26 23:10 UTC; nearest_station_id=2622837; nearest_distance_miles=0.17; nearest_pm25=20.00; nearest_time_local=2026-10-27 07:00; nearest_category=Moderate; n_stations=114; median_pm25=17.00

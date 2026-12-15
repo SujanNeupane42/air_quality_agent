@@ -1,0 +1,8 @@
+Uganda (UG) ranks highest at **45.24 µg/m³**, followed by the Democratic Republic of the Congo (CD) at 33.30 and Burundi (BI) at 33.00; Madagascar (MG) is lowest at **6.22 µg/m³**. The area-weighted mean across all ranked countries is 21.55 µg/m³.
+
+The ranking includes 49 African countries and 8,131 land cells, using the requested Natural Earth Africa-border definition, valid two-letter ISO codes, and minimum of 5 cells. Values are area-weighted means of the countries' 2025 annual means from MERRA-2 CNN daily grid-cell estimates; cell weights are proportional to cos(latitude). The files are /workspace/countries.csv and /workspace/chart.png.
+
+RESULT: n_countries=49; n_cells_total=8131; top1_iso=UG; top1_pm25=45.24; top2_iso=CD; top2_pm25=33.30; top3_iso=BI; top3_pm25=33.00; lowest_iso=MG; lowest_pm25=6.22; africa_mean=21.55
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: country and combined means recomputed directly from daily rows (match to 2 decimals); all ranked cells have 365 days; CSV headers and descending order verified. Chart read back: maximum 45.24 at UG and minimum 6.22 at MG match the table; title, labels, legend, and ranking checked.

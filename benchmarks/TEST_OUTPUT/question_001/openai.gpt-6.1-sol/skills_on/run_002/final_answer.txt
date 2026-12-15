@@ -1,0 +1,23 @@
+June 2023 was unusually elevated in New York City’s modelled record: **7 days (23.33 %)** exceeded the June p95. The highest daily PM2.5 during May–July 2023 was 29.15 µg/m³ on 2023-06-06—also the highest of all 780 June days from 2000–2025.
+
+Following your definition, the June normal pools every June day from 2000–2025, including 2023, with equal daily weight and linearly interpolated percentiles:
+- Mean: 7.53 µg/m³
+- Median: 6.42 µg/m³
+- 5th percentile (p05): 1.60 µg/m³
+- 95th percentile (p95): 17.36 µg/m³
+
+June 2023’s mean was 10.52 µg/m³, ranking third highest among the 26 Junes; its median was 8.87 µg/m³. Days strictly above the unrounded p95 were 2023-06-01, 2023-06-02, 2023-06-06 through 2023-06-09, and 2023-06-30.
+
+New York City is represented by its containing MERRA-2 CNN grid cell, centred at 40.500 N, 73.750 W. These are modelled UTC-day means, not monitor measurements: the grid smooths local peaks, and PM2.5 alone cannot establish wildfire attribution.
+
+The map shows 2023-06-06, the worst day for the NYC cell, over your inclusive bounds of 20–55 N, 105–50 W. It contains 3,742 land cells, including 188 centres on box edges. Its maximum is 103.50 µg/m³ at 48.000 N, 76.250 W; a minimum of 0.00 µg/m³ occurs at 52.500 N, 56.250 W. Blank ocean areas have no data, not zero.
+
+Files written:
+- /workspace/daily_series.csv — 92 daily rows, columns date, pm25.
+- /workspace/map_cells.csv — 3,742 cell rows, columns lat, lon, pm25.
+- /workspace/series.png — daily series with the June normal overlaid.
+- /workspace/map.png — regional PM2.5 on the NYC peak day.
+
+Source: MERRA2_CNN_HAQAST_PM2.5, Gupta et al. (2026), https://doi.org/10.1002/gdj3.70070.
+Checked: independent SQL reproduced the June normal, 7 exceedances and June-record maximum; CSV headers, dates and values matched. Both figures passed visual checks: series maximum 29.15 on 2023-06-06 and minimum 0.86 on 2023-06-24; map extrema 103.50 and 0.00 matched the table.
+RESULT: cell_lat=40.50; cell_lon=-73.75; june_mean=7.53; june_median=6.42; june_p05=1.60; june_p95=17.36; worst_date=2023-06-06; worst_pm25=29.15; june_2023_days_above_p95=7

@@ -1,0 +1,50 @@
+Winter PM2.5 was **2.65 times the summer level** across the specified South and East Asia box: 43.62 versus 16.49 µg/m³. That is 27.13 µg/m³, or 164.58 %, higher in winter.
+
+The highest regional winter mean was in 2018, at 47.01 µg/m³. Of the 7,824 land cells, 5,316 (67.94 %) had a winter/summer ratio strictly above 2, and 982 (12.55 %) had a ratio strictly above 5. These are shares of cells, not shares of land area.
+
+### Regional means by year
+
+Winter and summer concentrations are in µg/m³; the ratio is winter divided by summer.
+
+| Year | Winter | Summer | Ratio |
+|---:|---:|---:|---:|
+| 2001 | 39.66 | 15.73 | 2.52 |
+| 2002 | 41.47 | 17.01 | 2.44 |
+| 2003 | 41.55 | 16.86 | 2.46 |
+| 2004 | 41.22 | 16.68 | 2.47 |
+| 2005 | 41.67 | 16.00 | 2.60 |
+| 2006 | 44.45 | 16.69 | 2.66 |
+| 2007 | 46.46 | 16.34 | 2.84 |
+| 2008 | 43.66 | 17.52 | 2.49 |
+| 2009 | 46.48 | 16.70 | 2.78 |
+| 2010 | 44.98 | 16.30 | 2.76 |
+| 2011 | 45.85 | 17.55 | 2.61 |
+| 2012 | 45.21 | 16.56 | 2.73 |
+| 2013 | 43.30 | 15.51 | 2.79 |
+| 2014 | 46.29 | 16.65 | 2.78 |
+| 2015 | 44.94 | 16.70 | 2.69 |
+| 2016 | 43.21 | 15.19 | 2.84 |
+| 2017 | 44.01 | 15.99 | 2.75 |
+| 2018 | 47.01 | 17.42 | 2.70 |
+| 2019 | 44.21 | 16.85 | 2.62 |
+| 2020 | 41.12 | 14.87 | 2.77 |
+| 2021 | 44.89 | 16.29 | 2.76 |
+| 2022 | 40.78 | 16.36 | 2.49 |
+| 2023 | 42.84 | 16.97 | 2.52 |
+| 2024 | 43.11 | 16.22 | 2.66 |
+| 2025 | 42.09 | 17.17 | 2.45 |
+
+### Cell results and map
+
+The pooled cell ratios range from 0.34 at 25.000 N, 60.000 E to 26.36 at 48.000 N, 107.500 E. The map caps its colour scale at the 98th percentile, 8.51, while explicitly marking the maximum and minimum.
+
+Files written, retaining full numerical precision:
+- /workspace/seasons.csv — 25 rows; columns year, winter, summer, ratio.
+- /workspace/cells.csv — 7,824 rows; columns lat, lon, winter, summer, ratio; coordinates are cell centres.
+- /workspace/map.png — pooled cell winter/summer ratios.
+
+I followed the requested December–February and June–August definitions for 2001–2025, naming each winter after its January: winter 2001 includes December 2000. These are MERRA-2 CNN model estimates, not monitor measurements, for land cells whose centres lie within 5–50 N, 60–140 E, including 240 cells on the box edges. Each cell contributes 2,256 winter days and 2,300 summer days across 25 complete winters and summers. Regional means use cosine-of-latitude area weights; pooled means give every seasonal day equal weight, including leap days. Every ratio divides the corresponding seasonal means rather than averaging annual or cell ratios. The regional result represents land-grid area, not population-weighted exposure.
+
+Source: All concentrations and ratios use MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: Regional means independently recomputed directly from daily weighted values, matching to 2 decimals; all annual means also matched. CSV headers and row counts verified; seasonal values positive and ratios finite. Figure check: marked maximum ≈26.36 at 48.000 N, 107.500 E and minimum ≈0.34 at 25.000 N, 60.000 E match the table; period, labels, legend and colour scale checked — PASS.
+RESULT: n_cells=7824; region_winter_mean=43.62; region_summer_mean=16.49; region_ratio=2.65; year_max_winter=2018; max_winter_mean=47.01; share_cells_ratio_above_2=67.94; share_cells_ratio_above_5=12.55

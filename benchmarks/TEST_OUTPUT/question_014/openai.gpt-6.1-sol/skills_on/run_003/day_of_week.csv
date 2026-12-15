@@ -1,0 +1,36 @@
+city,day,pm25
+Los Angeles,Monday,13.4484075126
+Los Angeles,Tuesday,13.5443908568
+Los Angeles,Wednesday,13.6985932560
+Los Angeles,Thursday,13.5586401928
+Los Angeles,Friday,13.7073414807
+Los Angeles,Saturday,13.9802196115
+Los Angeles,Sunday,13.4710306745
+New York City,Monday,9.1930989515
+New York City,Tuesday,9.3343438003
+New York City,Wednesday,9.4198687323
+New York City,Thursday,9.3110071340
+New York City,Friday,8.9381654702
+New York City,Saturday,8.9644022765
+New York City,Sunday,9.0791438754
+Chicago,Monday,8.6173353968
+Chicago,Tuesday,8.8051775225
+Chicago,Wednesday,8.6191990262
+Chicago,Thursday,8.1981930195
+Chicago,Friday,8.0151981547
+Chicago,Saturday,8.2710319565
+Chicago,Sunday,8.5506630366
+Houston,Monday,7.0155662784
+Houston,Tuesday,7.0967899511
+Houston,Wednesday,7.0398096265
+Houston,Thursday,6.9416361463
+Houston,Friday,7.0346593254
+Houston,Saturday,7.0876971181
+Houston,Sunday,6.9868233686
+Phoenix,Monday,7.2832641869
+Phoenix,Tuesday,7.4554252808
+Phoenix,Wednesday,7.6177539845
+Phoenix,Thursday,7.7478894693
+Phoenix,Friday,7.5947818530
+Phoenix,Saturday,7.2984294466
+Phoenix,Sunday,7.4825215669

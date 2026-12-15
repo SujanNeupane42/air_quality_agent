@@ -1,0 +1,9 @@
+The MERRA-2 grid shows the largest area above the specified threshold on **2023-06-22: 499,439.58 km² across 208 cells**. Across June, 1,765 cell-days were above 35 µg/m³, and the mean affected area was 146,524.22 km² per day.
+
+Using the requested 20-55 N, 105-50 W box, with boundary-centre cells included, there were 3,742 land-grid cells, 188 of them on the box boundary. A cell counted only when its UTC daily mean was strictly above 35 µg/m³; area uses the grid-cell dimensions weighted by cos(latitude). This measures threshold-exceeding grid area, not wildfire attribution: the data cannot establish that smoke caused the exceedances. Daily counts and areas are in /workspace/daily_area.csv; the chart is /workspace/chart.png.
+
+RESULT: n_cells_in_box=3742; worst_date=2023-06-22; worst_area_km2=499439.58; worst_n_cells=208; days_over_250000_km2=6; total_cell_days_above_35=1765; mean_area_km2=146524.22
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070) produced the daily grid estimates used for these counts and areas.
+
+Checked: 30 daily rows and the requested CSV columns; headline results recomputed directly from the daily history aggregates and matched; Figure check /workspace/chart.png: max ≈499,440 km² on June 22 and min ≈5,970 km² on June 11, matching the table; title, axes, legend and reference line checked.

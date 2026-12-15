@@ -1,0 +1,37 @@
+city,year,category,days,percent
+Beijing,2015,Good,0,0.0
+Beijing,2015,Moderate,106,29.041095890410958
+Beijing,2015,Unhealthy for Sensitive Groups,110,30.136986301369863
+Beijing,2015,Unhealthy,129,35.342465753424655
+Beijing,2015,Very Unhealthy,20,5.47945205479452
+Beijing,2015,Hazardous,0,0.0
+Beijing,2025,Good,0,0.0
+Beijing,2025,Moderate,130,35.61643835616438
+Beijing,2025,Unhealthy for Sensitive Groups,124,33.97260273972603
+Beijing,2025,Unhealthy,102,27.945205479452056
+Beijing,2025,Very Unhealthy,9,2.4657534246575343
+Beijing,2025,Hazardous,0,0.0
+Delhi,2015,Good,0,0.0
+Delhi,2015,Moderate,25,6.8493150684931505
+Delhi,2015,Unhealthy for Sensitive Groups,57,15.616438356164384
+Delhi,2015,Unhealthy,163,44.657534246575345
+Delhi,2015,Very Unhealthy,88,24.10958904109589
+Delhi,2015,Hazardous,32,8.767123287671232
+Delhi,2025,Good,0,0.0
+Delhi,2025,Moderate,67,18.356164383561644
+Delhi,2025,Unhealthy for Sensitive Groups,55,15.068493150684931
+Delhi,2025,Unhealthy,116,31.780821917808222
+Delhi,2025,Very Unhealthy,78,21.36986301369863
+Delhi,2025,Hazardous,49,13.424657534246576
+Los Angeles,2015,Good,88,24.10958904109589
+Los Angeles,2015,Moderate,277,75.89041095890411
+Los Angeles,2015,Unhealthy for Sensitive Groups,0,0.0
+Los Angeles,2015,Unhealthy,0,0.0
+Los Angeles,2015,Very Unhealthy,0,0.0
+Los Angeles,2015,Hazardous,0,0.0
+Los Angeles,2025,Good,83,22.73972602739726
+Los Angeles,2025,Moderate,281,76.98630136986301
+Los Angeles,2025,Unhealthy for Sensitive Groups,1,0.273972602739726
+Los Angeles,2025,Unhealthy,0,0.0
+Los Angeles,2025,Very Unhealthy,0,0.0
+Los Angeles,2025,Hazardous,0,0.0

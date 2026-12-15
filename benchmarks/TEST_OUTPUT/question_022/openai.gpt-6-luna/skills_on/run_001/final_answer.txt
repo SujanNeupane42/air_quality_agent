@@ -1,0 +1,8 @@
+Across the **2,700 reference-grade stations**, 1,518 had a nearest reference-grade neighbour within 10 miles. Their mean absolute PM2.5 difference was **3.60 µg/m³**, with Pearson's r = 0.68. These are directed station-neighbour pairs, so a pair of stations can appear twice if each is the other's nearest neighbour. The newest station timestamps span 2026-10-20 00:00-03:00 UTC; the latest file was synced at 2026-10-20 03:10 UTC.
+
+The chart shows the mean absolute difference in 1-mile bins (the final bin includes 10 miles): bin means ranged from 2.67 µg/m³ at 0-<1 miles to 4.57 µg/m³ at 5-<6 miles. The requested five-column pair file is /workspace/pairs.csv; the chart is /workspace/chart.png.
+
+RESULT: file_synced=2026-10-20 03:10 UTC; n_stations=2700; n_pairs=1518; mean_abs_difference=3.60; pearson_r=0.68
+
+Source: OpenAQ latest PM2.5 measurements (openaq.org), synced 2026-10-20 03:10 UTC.
+Checked: mean absolute difference and Pearson's r recomputed from the saved pair file; nearest-neighbour distances independently verified against all-to-all distances; chart read back, with its 2.67 µg/m³ minimum in 0-<1 miles and 4.57 µg/m³ maximum in 5-<6 miles matching the bin table; title, labels, legend and pair counts checked.

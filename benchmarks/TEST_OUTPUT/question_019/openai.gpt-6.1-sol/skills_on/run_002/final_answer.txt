@@ -1,0 +1,15 @@
+Across 188 matched pairs, low-cost sensors and reference monitors showed a moderately positive relationship, **Pearson’s r = 0.63**, but considerable scatter around equal values. Correlation does not establish that the sensors are interchangeable with reference monitors.
+
+- Number of pairs: 188.
+- Pearson’s r: 0.63 (nominal p < 0.01).
+- Median sensor / reference ratio: 0.91.
+- Median absolute difference: 3.58 µg/m³.
+
+Following your definition, each sensor was paired with its nearest reference station within 1.00 mile among those measured within 60 minutes; 4,372 unmatched sensors were excluded. These OpenAQ pairs involved 124 reference stations across 19 countries, with measurements from 2026-10-20 05:00–07:00 UTC and a file sync of 2026-10-20 07:10 UTC. Reference stations could be reused, so pairs are not fully independent; this is a current snapshot, not a calibration assessment.
+
+Files: /workspace/pairs.csv and /workspace/chart.png.
+
+RESULT: file_synced=2026-10-20 07:10 UTC; n_pairs=188; pearson_r=0.63; median_ratio=0.91; median_abs_difference=3.58
+
+Source: OpenAQ (openaq.org), newest measured PM2.5 values, supplied all pairing and agreement results.
+Checked: independent pairing reproduced all 188 pairs; statistics independently recomputed; distance/time limits and exact CSV headers verified; chart read back with sensor extrema 0.10–47.50 and reference extrema 0.40–27.80 µg/m³ matching the table.

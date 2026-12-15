@@ -1,0 +1,14 @@
+In 2025, **51.47 %** of the modeled world land area had at least one day above 35 µg/m³, and **14.19 %** had more than 100 such days.
+
+Across 60,935 land-containing grid cells, 9 cells exceeded the threshold on all 365 days, while 33,926 cells had no day above it. Following your definition, a day counts only when its daily mean is strictly greater than 35 µg/m³.
+
+These are MERRA-2 CNN grid-cell estimates for 2025-01-01 through 2025-12-31, with 365 UTC-day means per cell—not monitor measurements or regulatory compliance counts. Area shares use cosine-of-latitude weights, not population weights. They cover the archive’s land-containing cells, including whole coastal cells without fractional-land adjustment; Antarctica is excluded.
+
+The map’s minimum is 0 days, including the cell centred at 60.000 S, 26.250 W; its maximum is 365 days, including the cell at 0.500 N, 33.750 E. Colors are capped at 254 days, with higher counts shown in the top color band.
+
+Files: /workspace/cells.csv and /workspace/map.png.
+
+RESULT: n_cells=60935; share_area_any_day=51.47; share_area_over_100_days=14.19; n_cells_all_365_days=9; n_cells_no_day=33926
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070), for all counts and area shares.
+Checked: Independent SQL and NumPy calculations match; 365 days per cell; CSV headers and rows verified. Map read-back: marked maximum 365 days and minimum 0 days match the table; title, labels, legend and color scale checked—PASS.

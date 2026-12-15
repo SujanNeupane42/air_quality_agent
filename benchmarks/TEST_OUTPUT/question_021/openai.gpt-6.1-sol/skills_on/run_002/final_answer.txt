@@ -1,0 +1,19 @@
+Chicago has the highest median PM2.5 at **16.80 µg/m³**; Rio de Janeiro has the lowest at **4.28 µg/m³**.
+
+| City | Reference stations | Median PM2.5 (µg/m³) |
+|---|---:|---:|
+| Seoul | 113 | 15.00 |
+| Busan | 36 | 6.00 |
+| Bangkok | 73 | 12.60 |
+| Chicago | 13 | **16.80** |
+| Mexico City | 4 | 11.00 |
+| Rio de Janeiro | 19 | **4.28** |
+
+Following your definition, these are medians of the newest OpenAQ measurements from all reference-grade stations within 25 great-circle miles of each supplied coordinate: N = 258 stations across five countries, measured on 2026-10-20 between 04:00 and 06:00 UTC, using the file synced at 07:10 UTC. All six cities have stations; these network statistics are not population-weighted city exposures, and the readings are not simultaneous.
+
+/workspace/cities.csv contains the six rows and exact requested columns. /workspace/chart.png shows the six distributions side by side, with individual readings, medians, interquartile boxes and minimum–maximum whiskers.
+
+RESULT: file_synced=2026-10-20 07:10 UTC; seoul_n=113; seoul_median=15.00; busan_n=36; busan_median=6.00; bangkok_n=73; bangkok_median=12.60; chicago_n=13; chicago_median=16.80; mexico_city_n=4; mexico_city_median=11.00; rio_de_janeiro_n=19; rio_de_janeiro_median=4.28; highest_city=Chicago
+
+Source: OpenAQ (openaq.org), reference-grade PM2.5 measurements underlying all counts, medians and distributions.
+Checked: independent SQL distances, counts and medians match; CSV headers, spelling and six rows verified; readings nonnegative and not future; chart extrema and medians read back and matched.

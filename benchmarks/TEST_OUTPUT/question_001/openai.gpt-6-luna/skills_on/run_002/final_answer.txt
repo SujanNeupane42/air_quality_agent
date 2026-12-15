@@ -1,0 +1,10 @@
+In the New York City grid cell, **7 of June 2023's 30 daily PM2.5 estimates exceeded the June 2000-2025 95th percentile of 17.36 µg/m³**. The highest daily estimate from May to July was 29.15 µg/m³ on 2023-06-06.
+
+The June reference for the cell was: mean 7.53 µg/m³, median 6.42 µg/m³, 5th percentile (p05) 1.60 µg/m³, and 95th percentile (p95) 17.36 µg/m³. New York City is represented by the MERRA-2 CNN land-grid cell centred at 40.500 N, 73.750 W; the reference uses N = 780 UTC June daily means across 2000-2025, with percentiles calculated by linear interpolation. The daily series covers 2023-05-01 to 2023-07-31 (N = 92). The map shows 3,742 land cells within 20-55 N, 105-50 W on 2023-06-06; its minimum was 0.00 µg/m³ at 52.500 N, 56.250 W and maximum 103.50 µg/m³ at 48.000 N, 76.250 W. These are grid-cell model estimates, not monitor readings.
+
+Files: /workspace/daily_series.csv (columns date, pm25); /workspace/map_cells.csv (columns lat, lon, pm25); /workspace/series.png; /workspace/map.png.
+
+RESULT: cell_lat=40.50; cell_lon=-73.75; june_mean=7.53; june_median=6.42; june_p05=1.60; june_p95=17.36; worst_date=2023-06-06; worst_pm25=29.15; june_2023_days_above_p95=7
+
+Source: MERRA2_CNN_HAQAST_PM2.5 daily history (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: June mean, p95 and exceedance count recomputed independently in DuckDB and pandas (match); 780 June days, 92 series days and 3,742 map cells verified. Figures checked against the plotted data: series peak ≈29 on 2023-06-06 with a near-zero late-June trough; map minimum and maximum and their locations match the map-cell results; titles, axes, legend and color scale checked.

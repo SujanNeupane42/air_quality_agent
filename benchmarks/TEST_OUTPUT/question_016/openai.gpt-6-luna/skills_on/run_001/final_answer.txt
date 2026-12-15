@@ -1,0 +1,11 @@
+Across the 49 qualifying African countries, the combined 2025 mean was **21.55 µg/m³**. Uganda ranked highest at **45.24 µg/m³**, followed by the Democratic Republic of the Congo at **33.30 µg/m³** and Burundi at **33.00 µg/m³**; Madagascar was lowest at **6.22 µg/m³**.
+
+This uses MERRA-2 CNN daily grid estimates for 2025: annual means were calculated for each cell and weighted by cell area (proportional to cos(latitude)). Cells were assigned to Natural Earth country borders by their centers; countries were included only if Natural Earth lists their continent as Africa, they have a two-letter ISO code other than `-99`, and they contain at least 5 cells. The combined mean covers 8,131 cells and is land-area-weighted, not population-weighted.
+
+Files: /workspace/countries.csv and /workspace/chart.png
+
+RESULT: n_countries=49; n_cells_total=8131; top1_iso=UG; top1_pm25=45.24; top2_iso=CD; top2_pm25=33.30; top3_iso=BI; top3_pm25=33.00; lowest_iso=MG; lowest_pm25=6.22; africa_mean=21.55
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+
+Checked: CSV headers and 49 rows match the request; the combined mean recomputed directly from daily values matches the annual-cell calculation to 2 decimals; chart read-back maximum (UG, 45.24) and minimum (MG, 6.22) match the ranking, and title, labels and method note were checked.

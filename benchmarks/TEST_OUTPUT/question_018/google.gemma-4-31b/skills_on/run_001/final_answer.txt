@@ -1,0 +1,3 @@
+Among the countries with at least 10 reference-grade monitors, **Poland** currently has the highest median PM2.5. There were a total of 2719 reference-grade stations reporting globally, with 24 countries qualifying for the ranking. The top country is Poland (PL) with a median of 22.95 µg/m³, and the lowest is Ireland (IE) with a median of 2.18 µg/m³ (OpenAQ reference monitors, newest readings synced at 2026-10-26 23:10 UTC). Countries were ranked by the median PM2.5 of their stations, with ties broken by the mean. 
+
+RESULT: file_synced=2026-10-26 23:10 UTC; n_stations_total=2719; n_countries_ranked=24; top_country=PL; top_median=22.95; lowest_country=IE; lowest_median=2.18

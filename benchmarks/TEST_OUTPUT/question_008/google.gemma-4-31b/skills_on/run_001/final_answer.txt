@@ -1,0 +1,13 @@
+January is the most common month for peak PM2.5 across the land cells of Africa and the Middle East. Among the 11,143 land cells within the specified box (35 S-40 N, 20 W-60 E), January is the peak month for **2,405** cells (21.58 %), and September is the second most common peak month for 1,553 cells (13.94 %). 11,143 land cells from the MERRA-2 CNN daily means (history) archive (2000-2025) were analysed; for each cell, the peak month was defined as the calendar month with the highest mean PM2.5 over the 26-year period. 11,143 cells were used (N = 11,143).
+
+The peak months for the specified cities are:
+- Kano: April
+- Johannesburg: July
+- Cairo: January
+- Riyadh: February
+
+Data for each cell and the monthly distribution are provided in /workspace/cells.csv and /workspace/peak_months.csv, and the spatial pattern is shown in /workspace/map.png.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+
+Checked: Total cells sum to 11,143; peak month distributions re-summed and shares verified; city indices (ilat, ilon) calculated and matched to the table; map extent and land masks visually checked against coordinates.

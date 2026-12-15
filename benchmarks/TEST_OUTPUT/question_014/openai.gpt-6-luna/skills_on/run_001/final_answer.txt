@@ -1,0 +1,26 @@
+The strongest weekend reduction was in **New York City, -2.35 %**; Friday was its lowest day, at 8.94 µg/m³. The weekend effect is (weekend mean - weekday mean) / weekday mean × 100; weekdays are Monday-Friday and weekends Saturday-Sunday.
+
+These are MERRA-2 CNN daily model estimates, not monitor measurements. Each city is represented by its containing grid cell: Los Angeles, center 34.000 N, 118.125 W (7.69 miles from the supplied coordinate); New York City, 40.500 N, 73.750 W (19.91 miles); Chicago, 42.000 N, 87.500 W (10.74 miles); Houston, 30.000 N, 95.625 W (22.53 miles); and Phoenix, 33.500 N, 111.875 W (12.01 miles). Each statistic uses 9,497 UTC daily means from 2000-01-01 through 2025-12-31.
+
+| City | Weekday mean (µg/m³) | Weekend mean (µg/m³) | Weekend effect |
+|---|---:|---:|---:|
+| Los Angeles | 13.59 | 13.73 | +0.99 % |
+| New York City | 9.24 | 9.02 | -2.35 % |
+| Chicago | 8.45 | 8.41 | -0.48 % |
+| Houston | 7.03 | 7.04 | +0.16 % |
+| Phoenix | 7.54 | 7.39 | -1.98 % |
+
+| City | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Los Angeles | 13.45 | 13.54 | 13.70 | 13.56 | 13.71 | 13.98 | 13.47 |
+| New York City | 9.19 | 9.33 | 9.42 | 9.31 | 8.94 | 8.96 | 9.08 |
+| Chicago | 8.62 | 8.81 | 8.62 | 8.20 | 8.02 | 8.27 | 8.55 |
+| Houston | 7.02 | 7.10 | 7.04 | 6.94 | 7.03 | 7.09 | 6.99 |
+| Phoenix | 7.28 | 7.46 | 7.62 | 7.75 | 7.59 | 7.30 | 7.48 |
+
+Files: /workspace/weekend.csv, /workspace/day_of_week.csv, /workspace/chart.png
+
+RESULT: los_angeles_effect_percent=+0.99 %; new_york_city_effect_percent=-2.35 %; chicago_effect_percent=-0.48 %; houston_effect_percent=+0.16 %; phoenix_effect_percent=-1.98 %; strongest_reduction_city=New York City; new_york_city_lowest_day=Friday
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: direct weekday/weekend aggregation matched the day-of-week aggregation to 2 decimals; 9,497 UTC days per city and CSV schemas/row counts checked. Chart readback matched the table: Los Angeles max 13.98 Saturday, min 13.45 Monday; New York City max 9.42 Wednesday, min 8.94 Friday; Chicago max 8.81 Tuesday, min 8.02 Friday; Houston max 7.10 Tuesday, min 6.94 Thursday; Phoenix max 7.75 Thursday, min 7.28 Monday.

@@ -1,0 +1,7 @@
+In 2025, **51.47 %** of the world's land area had at least one day where the daily mean PM2.5 exceeded the US EPA 24-hour standard of 35 µg/m³. Approximately 14.19 % of the land area exceeded this threshold for more than 100 days. Among the 60,935 land grid cells analyzed, 9 cells were above 35 µg/m³ on all 365 days of the year, while 33,926 cells had no such days. These results are based on MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026) daily means for 2025; land area shares were computed as area-weighted means using the cosine of the latitude for each cell. The distribution map (/workspace/map.png) shows a concentration of high-count cells in Southern Asia and parts of Africa, with the color scale capped at the 98th percentile (254 days).
+
+RESULT: n_cells=60935; share_area_any_day=51.47%; share_area_over_100_days=14.19%; n_cells_all_365_days=9; n_cells_no_day=33926
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070)
+
+Checked: land cell count (60,935) and area weights match archive land grid; shares recomputed as sum(w_filter)/sum(w_all); counts of 0 and 365 days verified from the aggregated table; figure /workspace/map.png read back: max ≈365 in SE Asia, min ≈0 in many regions, scale capped at 254, title and labels match data.

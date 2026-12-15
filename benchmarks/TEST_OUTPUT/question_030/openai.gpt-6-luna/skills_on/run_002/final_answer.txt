@@ -1,0 +1,11 @@
+Across the matched monitors, the forecast-minus-measured median was **+2.63 µg/m³**, with Pearson's r = 0.56 across 2,089 pairs.
+
+I paired 2,089 of the 2,700 reference-grade OpenAQ monitors to the nearest distinct GEOS-FP forecast point within 0.5 miles (maximum matched distance 0.49 miles), then used the forecast step nearest each measurement within 1.5 hours; equally near steps were averaged. Measurements were timestamped 2026-10-20 00:00-03:00 UTC. The latest file synced at 2026-10-20 03:10 UTC, 2.3 hours before the 05:28 UTC snapshot, so readings may lag; the forecast file synced at 2026-10-19 15:30 UTC and contains model run 2026-10-19. This compares monitor measurements with 3-hour model forecast values, so measurement/model method and averaging-time differences remain; this snapshot is not model validation. The CSV is /workspace/pairs.csv with columns station_id, measured_pm25, forecast_pm25.
+
+RESULT: file_synced=2026-10-20 03:10 UTC; model_run_date=2026-10-19; n_pairs=2089; median_difference=2.63; pearson_r=0.56
+
+Figure check /workspace/chart.png: forecast maximum ≈196.23 at measured 109.00, minimum ≈2.12 at measured 1.20 (table: 196.23, 2.12); title and time window, axes, legend, 1:1 line, and sync/method notes OK -> PASS.
+
+Source: OpenAQ measurements (openaq.org); GEOS-FP ML forecast, NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+
+Checked: nearest-point assignments matched brute force for 2,700/2,700 monitors; all 2,089 pairs met distance and time limits and had nonnegative values; median difference and Pearson's r recomputed independently; CSV headers verified; figure extrema read back and matched the table.

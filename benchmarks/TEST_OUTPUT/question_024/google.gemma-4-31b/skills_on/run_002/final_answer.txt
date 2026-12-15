@@ -1,0 +1,9 @@
+The newest forecast run indicates that air quality over the contiguous United States and its surroundings (box 24-50 N, 125-66 W) will be generally good on the UTC day after the model run, with a mean PM2.5 concentration of **5.81 µg/m³**. 
+
+For the UTC day of 2026-10-28 (day 2 of the 2026-10-27 GEOS-FP ML forecast model run), the analysis of 1,168 distinct forecast points within the bounding box shows a median day-2 mean of 5.53 µg/m³. The highest day-2 mean recorded at a single point was 19.46 µg/m³, and only 0.68% of the points had a daily mean exceeding 15 µg/m³. Each point's daily mean was computed as the average of its 8 forecast values for that UTC day.
+
+RESULT: model_run_date=2026-10-27; n_points=1168; day2_mean_of_points=5.81; day2_median_of_points=5.53; share_day2_above_15=0.68%; max_day2_mean=19.46
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1)
+
+Checked: Bounding box filters (24-50 N, 125-66 W) and day-2 date (2026-10-28) applied; 1,168 distinct points identified; mean and median recomputed from points_mean table; share (8/1168) matches 0.68%; figure /workspace/chart.png read back: max ≈20, min ≈0, matches table values.

@@ -1,0 +1,11 @@
+The **Pearson correlation was 0.58** across 182 matched pairs, indicating a positive but imperfect relationship. The median sensor/reference ratio was 0.93, and the median absolute difference was 3.44 µg/m³.
+
+These are newest OpenAQ station measurements from the file synced at 2026-10-20 03:10 UTC (4,508 low-cost sensors and 2,700 reference-grade monitors). Each sensor was matched to its nearest reference monitor within 1 mile and 60 minutes; 119 distinct reference monitors were used, so some were matched more than once. Paired measurements spanned 2026-10-20 01:00-03:00 UTC.
+
+Files: /workspace/pairs.csv, /workspace/chart.png
+
+RESULT: file_synced=2026-10-20 03:10 UTC; n_pairs=182; pearson_r=0.58; median_ratio=0.93; median_abs_difference=3.44
+
+Source: OpenAQ (openaq.org), which supplied the measurements used for the pairings and statistics.
+
+Checked: an independent all-pairs calculation reproduced all 182 sensor-reference selections; Pearson's r and both medians matched the second calculation; pair distances were 0.00-0.99 miles; CSV headers match the request. Figure check chart.png: sensor-axis min/max ≈0.10/40.10 µg/m³ (reference values 3.40/15.31), reference-axis min/max ≈0.60/23.00 (sensor values 7.32/19.21); these matched the table, and the title, axes, legend and 1:1 line checked OK.

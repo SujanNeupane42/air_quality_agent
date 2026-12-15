@@ -1,0 +1,9 @@
+For the 5-50 N, 60-140 E box, the MERRA-2 CNN daily grid-cell estimates give a **2.65 winter-to-summer ratio** over 2001-2025: the area-weighted winter mean is 43.62 µg/m³ and the summer mean is 16.49 µg/m³. Winters are labelled by their January year (December of the previous year plus January-February); summers are June-August. The means cover 7,824 land cells whose centres fall in the box, weighted by cos(latitude) as a cell-area proxy, not by population.
+
+The highest area-weighted winter mean was 47.01 µg/m³ in 2018. By cell count, 67.94 % of cells had a 2001-2025 winter/summer ratio above 2, and 12.55 % were above 5. The cell-ratio map ranges from 0.34 at 25.000 N, 60.000 E to 26.36 at 48.000 N, 107.500 E.
+
+The yearly regional values (25 rows), per-cell seasonal means and ratios (7,824 rows), and ratio map are in /workspace/seasons.csv, /workspace/cells.csv, and /workspace/map.png.
+
+RESULT: n_cells=7824; region_winter_mean=43.62; region_summer_mean=16.49; region_ratio=2.65; year_max_winter=2018; max_winter_mean=47.01; share_cells_ratio_above_2=67.94%; share_cells_ratio_above_5=12.55%
+Source: MERRA2_CNN_HAQAST_PM2.5 daily estimates (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: pooled area-weighted means recomputed from yearly means weighted by seasonal days (match within 0.00000000000001); 25 years and 7,824 complete cell ratios; CSV headers and row counts match the request; map read-back extrema and locations match the table, with title, labels, and scale checked.

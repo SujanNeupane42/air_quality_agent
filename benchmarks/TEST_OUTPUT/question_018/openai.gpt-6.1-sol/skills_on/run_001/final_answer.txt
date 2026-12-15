@@ -1,0 +1,12 @@
+The United Kingdom (GB) ranks highest at **24.10 µg/m³** across 17 reference-grade stations. Sweden (SE) ranks lowest at **1.93 µg/m³** across 10 stations.
+
+The latest OpenAQ file contains 2,654 reference-grade stations across 51 countries; 25 countries meet your minimum of 10 stations. The ranking uses each country’s station median, with the higher mean first when medians are equal, exactly as requested.
+
+These are statistics of reporting monitor networks, not countrywide exposure estimates. Readings were measured on 2026-10-20 between 04:00 and 07:00 UTC; the file was synced at 2026-10-20 07:10 UTC.
+
+Full ranking: /workspace/countries.csv  
+Ranking chart: /workspace/chart.png
+
+Source: OpenAQ (openaq.org), latest reference-grade PM2.5 measurements.
+Checked: independent SQL calculation matched all medians, means, ranks and counts; CSV headers and order verified; chart maximum 24.10 at GB and minimum 1.93 at SE matched the table, with title, labels and legend checked (PASS).
+RESULT: file_synced=2026-10-20 07:10 UTC; n_stations_total=2654; n_countries_ranked=25; top_country=GB; top_median=24.10; lowest_country=SE; lowest_median=1.93

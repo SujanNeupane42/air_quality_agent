@@ -1,0 +1,18 @@
+South Asia has the largest positive OLS slope (**+1.08 µg/m³ per decade**), while Western Europe has the largest negative slope (**-0.39**); the endpoint-period change is highest in Amazon (**+31.44%**) and lowest in Western Europe (**-8.24%**).
+
+Annual means use the land grid-cell centres inside the supplied boxes, weighted by cos(latitude) for cell area (not population-weighted). Slopes are OLS fits to the 26 annual means; period changes compare the mean of the five annual means in 2000-2004 with the five in 2021-2025.
+
+| Region | N cells | OLS slope per decade (95% CI), µg/m³ | Two-sided p | Change, 2000-2004 to 2021-2025 |
+|---|---:|---:|---:|---:|
+| South Asia | 1864 | +1.08 (-0.09 to 2.24) | 0.069 | +5.76% |
+| East Asia | 1807 | -0.28 (-1.35 to 0.80) | 0.598 | +1.23% |
+| Western Europe | 1813 | -0.39 (-0.61 to -0.16) | <0.01 | -8.24% |
+| Eastern United States | 1193 | -0.13 (-0.32 to 0.05) | 0.146 | -1.65% |
+| West Africa | 2020 | -0.19 (-0.65 to 0.28) | 0.416 | -0.91% |
+| Amazon | 1914 | +0.87 (0.29 to 1.45) | <0.01 | +31.44% |
+
+Only Western Europe and Amazon have statistically significant slopes at p < 0.05. The requested 156 annual means are in /workspace/annual_means.csv; the six trend rows and cell counts are in /workspace/trends.csv; the six-series chart is /workspace/chart.png.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: annual means independently recomputed by first averaging daily values within each cell-year then area-weighting; maximum difference was below 0.01 µg/m³. Verified 156 unique region-years, 26 years per region, and exact CSV headers. Chart read-back extrema matched the table: South Asia max 48.50 (2018), min 35.85 (2000); East Asia 35.54 (2007), 27.69 (2000); Western Europe 9.13 (2003), 6.91 (2016); Eastern United States 6.85 (2023), 5.40 (2013); West Africa 25.48 (2017), 21.97 (2014); Amazon 11.36 (2024), 5.56 (2000). Title, axes, legend and data note checked.
+RESULT: south_asia_slope=1.08; east_asia_slope=-0.28; western_europe_slope=-0.39; eastern_us_slope=-0.13; west_africa_slope=-0.19; amazon_slope=0.87; south_asia_change_percent=5.76%; east_asia_change_percent=1.23%

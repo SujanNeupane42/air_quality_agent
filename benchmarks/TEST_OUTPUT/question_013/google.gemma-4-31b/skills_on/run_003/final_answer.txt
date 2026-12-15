@@ -1,0 +1,9 @@
+Delhi's PM2.5 changes follow those in Lahore more closely than those in Mumbai, with both pairs showing the strongest coherence during the autumn-winter season (SON). 
+
+For the Delhi-Lahore pair, the overall Pearson correlation is **0.87**, with seasonal values of 0.74 (DJF), 0.49 (MAM), 0.79 (JJA), and 0.87 (SON). The joint-extreme share is 6.62 %.
+
+For the Delhi-Mumbai pair, the overall Pearson correlation is **0.78**, with seasonal values of 0.42 (DJF), 0.27 (MAM), 0.15 (JJA), and 0.80 (SON). The joint-extreme share is 4.73 %.
+
+These results are based on daily means from MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026) for the grid cells containing Delhi (237, 412), Lahore (243, 407), and Mumbai (218, 405) over the period 2000-2025 (N = 9,497 days), using the Pearson correlation coefficient (r) and a 90th percentile threshold for joint extremes (µg/m³).
+
+RESULT: delhi_lahore_r_all=0.87; delhi_mumbai_r_all=0.78; delhi_lahore_best_season=SON; delhi_lahore_best_season_r=0.87; delhi_mumbai_best_season=SON; delhi_mumbai_best_season_r=0.80; delhi_lahore_joint_extreme_percent=6.62; delhi_mumbai_joint_extreme_percent=4.73

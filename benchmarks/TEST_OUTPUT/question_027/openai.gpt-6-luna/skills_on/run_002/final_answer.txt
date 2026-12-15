@@ -1,0 +1,8 @@
+Niger (NE) ranks highest at **113.93 µg/m³** (N = 7 forecast points); Morocco (MA) is lowest at **9.00 µg/m³** (N = 41). In total, 34 countries meet the minimum of 5 points. The scores use the UTC day 2026-10-20, day 2 of the 2026-10-19 model run: each distinct forecast point's eight 3-hour values were averaged for the day, then those point means were averaged by country. The forecast file was synced 2026-10-19 15:30 UTC; country boundaries and two-letter codes follow Natural Earth.
+
+Files: /workspace/countries.csv and /workspace/chart.png
+
+RESULT: model_run_date=2026-10-19; n_countries=34; top_iso=NE; top_day2_mean=113.93; lowest_iso=MA; lowest_day2_mean=9.00
+
+Source: Forecast values are from the GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+Checked: independent spatial recomputation matched the top and lowest country means; CSV has the requested columns and 34 rows. Figure check chart.png: max ≈113.9 for NE and min ≈9.0 for MA (table: 113.93, 9.00); title, axes, legend and ranking labels checked -> PASS.

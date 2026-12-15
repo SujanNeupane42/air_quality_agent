@@ -1,0 +1,18 @@
+The average seasonal cycles are shown in the chart. Delhi has the highest monthly peak; Fresno has the lowest.
+
+| City | Peak month (1-12) | Peak PM2.5 (µg/m³) |
+|---|---:|---:|
+| Delhi | 12 | **231.92** |
+| Beijing | 11 | 75.40 |
+| Fresno | 1 | **12.35** |
+| Porto Velho | 9 | 17.98 |
+| Kano | 4 | 45.98 |
+
+Files: /workspace/seasonal_cycle.csv and /workspace/chart.png. The monthly values are means of all daily grid-cell estimates for each calendar month across 2000-2025 (N = 26 years); the five city points use the supplied coordinates and their containing MERRA-2 land cells, centered at Delhi 28.500 N, 77.500 E; Beijing 40.000 N, 116.250 E; Fresno 36.500 N, 120.000 W; Porto Velho 9.000 S, 63.750 W; and Kano 12.000 N, 8.750 E. These are cell-level model estimates, not monitor measurements.
+
+RESULT: delhi_peak_month=12; delhi_peak_pm25=231.92; beijing_peak_month=11; beijing_peak_pm25=75.40; fresno_peak_month=1; fresno_peak_pm25=12.35; porto_velho_peak_month=9; porto_velho_peak_pm25=17.98; kano_peak_month=4; kano_peak_pm25=45.98
+
+Figure check: chart maximum/minimum by city read from the plot—Delhi ≈231.92 in December / ≈36.12 in August; Beijing ≈75.40 in November / ≈37.50 in August; Fresno ≈12.35 in January / ≈3.74 in April; Porto Velho ≈17.98 in September / ≈2.77 in May; Kano ≈45.98 in April / ≈14.56 in July—match the checked monthly table; title, period, axes, units, legend and method notes are clear, all elements explained -> PASS.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: Independent SQL calculation reproduced all five peak months and values; CSV has the requested three headers and 60 city-month rows; figure extrema match the table.

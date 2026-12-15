@@ -1,0 +1,15 @@
+Across the 956 forecast points in the box, PM2.5 increases by **2.99 µg/m³ on average** from day 1, 2026-10-19, to day 3, 2026-10-21, of the newest run.
+
+- Points in the box: 956.
+- Rise: 313 points, using your strict definition, day-3 mean > 1.20 × day-1 mean.
+- Fall: 74 points, using your strict definition, day-3 mean < 0.80 × day-1 mean.
+- Largest increase: +44.60 µg/m³ at 13.583 N, 2.417 W, from 63.30 to 107.90 µg/m³.
+- Largest decrease: −55.53 µg/m³ at 14.900 N, 5.260 E, from 156.58 to 101.06 µg/m³.
+
+Every point’s coordinates, day-1 mean, day-3 mean and change are in /workspace/points.csv. The change map is /workspace/map.png; red indicates increases and blue decreases.
+
+The GEOS-FP machine-learning forecast, run 2026-10-19 and synced 2026-10-19 at 15:30 UTC, supplies eight three-hour values per point per UTC day, from 01:30 to 22:30. Bounds were inclusive; no points lay exactly on an edge. Duplicate labels were counted once by coordinates, retaining the first point-time record. The mean change gives each point equal weight, so it describes the forecast-point network—not Africa’s land-area average. Day 1 contains past forecast values, not measurements.
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+Checked: independent aggregation reproduced the mean and rise/fall counts; eight steps per point-day; CSV headers and coordinates verified; map extrema +44.60 and −55.53 match the table.
+RESULT: model_run_date=2026-10-19; n_points=956; n_rise=313; n_fall=74; mean_change=2.99

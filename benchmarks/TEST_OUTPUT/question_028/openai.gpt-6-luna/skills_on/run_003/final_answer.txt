@@ -1,0 +1,10 @@
+The 2026-10-19 run has **55 points** with at least 8 consecutive 3-hour forecasts at or above the US EPA 2024 Unhealthy threshold of 55.5 µg/m³; 338 points have at least one such value. The longest streak is 24 steps (72 hours), reached by 16 points, and the highest single forecast value is 261.45 µg/m³ at the forecast point in Old Delhi, India (28.636 N, 77.224 E).
+
+The complete 55-point list is in /workspace/sustained.csv; max_pm25 is each listed point's highest value across its 24 steps. The map shows the maxima for all 5,919 distinct forecast points. Its lowest point maximum is 2.68 µg/m³ at 17.099 S, 70.682 W, near Tala, Peru. The map color scale is capped at p98, 79.85 µg/m³, with values above that shown by the extension.
+
+I used all 24 values per distinct coordinate in the 2026-10-19 model run, from 2026-10-19 01:30 through 2026-10-21 22:30 UTC, averaging duplicate rows at the same coordinate and time. Each point had 24 steps. The forecast file was synced 2026-10-19 15:30 UTC; at 2026-10-20 05:10 UTC, 14 steps remained in the future. Earlier valid times in the run were included as requested; they remain forecast output, not measurements.
+
+RESULT: model_run_date=2026-10-19; n_points=5919; n_points_any_unhealthy=338; n_points_8_consecutive=55; longest_run=24; n_points_at_longest=16; max_pm25=261.45
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+Checked: all 5,919 points had 24 steps; an independent segment-based calculation matched the 338, 55, 24, and 16 streak counts; CSV header and 55 rows verified. Figure check /workspace/map.png: max ≈261.45 at 28.636 N, 77.224 E and min ≈2.68 at 17.099 S, 70.682 W (table: 261.45, 2.68); title period, units, color bar and legend checked; all elements explained -> PASS.

@@ -1,0 +1,9 @@
+September-October PM2.5 was highest in 2015: the area-weighted mean was **21.31 µg/m³**, compared with 17.40 µg/m³ in 2019 and a 26-year climatology of 12.62 µg/m³. The highest area-weighted daily mean in September-October 2015 was 29.33 µg/m³ on 2015-10-20; 2015 also had the most cell-days above 55.5 µg/m³, with 1,362.
+
+The 2015 and 2019 means were 68.84% and 37.82% above the climatology, respectively. These are MERRA-2 CNN daily grid-cell estimates, area-weighted by cos(latitude), over the 680 land-cell centres inside the specified box; 54 cell centres lie on the box edges and are included. Each annual mean combines the 61 September-October days; cell-days count daily cell values strictly above 55.5 µg/m³.
+
+Files: /workspace/haze.csv (26 rows; columns year, sep_oct_mean, cell_days_above_55p5) and /workspace/chart.png.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026), https://doi.org/10.1002/gdj3.70070.
+Checked: the 2015 annual mean recomputed from its 61 daily area-weighted means matched the annual aggregation; all 26 years had 680 cells. Figure check chart.png: mean maximum ≈21.31 in 2015 and minimum ≈7.90 in 2022; cell-days maximum 1,362 in 2015 and minimum 0 in 2022, matching the table; title, axes, legend and annotations checked -> PASS.
+RESULT: n_cells=680; mean_2015=21.31; mean_2019=17.40; climatology=12.62; ratio_2015_to_climatology=1.69; worst_date_2015=2015-10-20; worst_day_mean_2015=29.33; year_max_cell_days=2015; max_cell_days=1362

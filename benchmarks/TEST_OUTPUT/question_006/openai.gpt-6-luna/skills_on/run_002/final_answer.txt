@@ -1,0 +1,20 @@
+The 2000-2025 area-weighted annual means show mixed changes: South Asia and the Amazon rose by OLS, while the other four regions declined. The strongest increase in the 2021-2025 versus 2000-2004 comparison was in the Amazon; Western Europe had the largest decrease.
+
+| Region | N cells | OLS slope (µg/m³ per decade) | Change, 2000-2004 to 2021-2025 |
+|---|---:|---:|---:|
+| South Asia | 1,864 | +1.08 | +5.76 % |
+| East Asia | 1,807 | -0.28 | +1.23 % |
+| Western Europe | 1,813 | **-0.39** | **-8.24 %** |
+| Eastern United States | 1,193 | -0.13 | -1.65 % |
+| West Africa | 2,020 | -0.19 | -0.91 % |
+| Amazon | 1,914 | +0.87 | **+31.44 %** |
+
+The slopes are ordinary least squares on the 26 annual means. The percent change is from the mean of the five annual means in 2000-2004 to the mean of the five in 2021-2025. Annual PM2.5 values are daily MERRA-2 CNN model estimates, weighted by grid-cell land area (cosine of cell-centre latitude), not population-weighted. N is the number of land grid cells with data in each box.
+
+The 156 annual region-year means are in /workspace/annual_means.csv; the six-region summary is in /workspace/trends.csv; the chart is /workspace/chart.png.
+
+RESULT: south_asia_slope=1.08; east_asia_slope=-0.28; western_europe_slope=-0.39; eastern_us_slope=-0.13; west_africa_slope=-0.19; amazon_slope=0.87; south_asia_change_percent=5.76%; east_asia_change_percent=1.23%
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+
+Checked: the daily-row weighted means and the independent cell-first weighting route agree within 0.00000000005 µg/m³; OLS slopes match a separate polynomial-fit calculation to 2 decimals; CSV shapes and headers are 156 x 3 and 6 x 4. Chart read-back: South Asia max ≈48.5 (2018), min ≈35.8 (2000); East Asia max ≈35.5 (2007), min ≈27.7 (2000); Western Europe max ≈9.1 (2003), min ≈6.9 (2016); Eastern United States max ≈6.8 (2023), min ≈5.4 (2013); West Africa max ≈25.5 (2017), min ≈22.0 (2014); Amazon max ≈11.4 (2024), min ≈5.6 (2000), all matching the table; title period, axes, legends and explanatory note OK -> PASS.

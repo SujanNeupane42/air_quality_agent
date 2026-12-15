@@ -1,0 +1,19 @@
+Delhi tracked Lahore more closely than Mumbai overall and in every season: **r = 0.87** versus 0.78 overall. Both pairs were most closely aligned in SON.
+
+| Season | N days | Delhi-Lahore r | Delhi-Mumbai r |
+|---|---:|---:|---:|
+| all | 9497 | **0.87** | 0.78 |
+| DJF | 2347 | **0.74** | 0.42 |
+| MAM | 2392 | **0.49** | 0.27 |
+| JJA | 2392 | **0.79** | 0.15 |
+| SON | 2366 | **0.87** | 0.80 |
+
+Using each cell's own full-period 90th percentile and counting days when both were strictly above it, the joint-extreme share was 6.62 % for Delhi-Lahore (629 days) and 4.73 % for Delhi-Mumbai (449 days). The p90 thresholds were 225.94 µg/m³ for Delhi, 195.05 µg/m³ for Lahore, and 81.72 µg/m³ for Mumbai.
+
+These are Pearson correlations of daily MERRA-2 CNN grid-cell means, not monitor readings: the cells containing Delhi (28.6139 N, 77.2090 E; centre 28.500 N, 77.500 E), Lahore (31.5204 N, 74.3587 E; centre 31.500 N, 74.375 E), and Mumbai (19.0760 N, 72.8777 E; centre 19.000 N, 73.125 E), for 2000-01-01 through 2025-12-31 (N = 9,497 days per pair). Seasonal bins follow the stated month-based definition, including January-February 2000 and December 2025 in DJF; days are UTC days. The table is in /workspace/coherence.csv, and the scatterplot is /workspace/chart.png.
+
+RESULT: delhi_lahore_r_all=0.87; delhi_mumbai_r_all=0.78; delhi_lahore_best_season=SON; delhi_lahore_best_season_r=0.87; delhi_mumbai_best_season=SON; delhi_mumbai_best_season_r=0.80; delhi_lahore_joint_extreme_percent=6.62; delhi_mumbai_joint_extreme_percent=4.73
+
+Source: MERRA2_CNN_HAQAST_PM2.5 daily grid-cell estimates for the correlations, joint-extreme shares, and chart (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+
+Checked: pandas and independent DuckDB Pearson r match to 2 decimals; 9,497 days per pair and seasonal counts sum correctly; joint counts are 629 and 449. Figure read-back matches the data: Delhi-Lahore maxima Delhi 459.2 (2010-12-18), Lahore 443.2 (2018-01-01), minima Delhi 11.8 (2001-10-02), Lahore 10.9 (2002-05-21); Delhi-Mumbai maxima Delhi 459.2 (2010-12-18), Mumbai 171.5 (2018-01-01), minima Delhi 11.8 (2001-10-02), Mumbai 4.3 (2008-05-21); chart title, axes, units, annotations, and legend checked -> PASS.

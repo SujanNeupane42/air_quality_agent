@@ -1,0 +1,9 @@
+Across the 956 distinct forecast points in the box, the mean day-3 minus day-1 change was **+2.99 µg/m³**; 313 points rose by more than 20%, and 74 fell by more than 20%. The per-point day-1 mean, day-3 mean, and change are in /workspace/points.csv; the spatial map is /workspace/map.png.
+
+These are GEOS-FP model forecasts from run 2026-10-19, not measurements: daily means average the eight 3-hour steps on UTC dates 2026-10-19 and 2026-10-21. Duplicate labels at the same coordinates were averaged per timestamp, then each of the 956 distinct points was weighted equally in the summary. The largest increase was 44.60 µg/m³ at 13.583 N, 2.417 W; the largest decrease was -55.53 µg/m³ at 14.900 N, 5.260 E. The file was synced 2026-10-19 15:30 UTC.
+
+RESULT: model_run_date=2026-10-19; n_points=956; n_rise=313; n_fall=74; mean_change=2.99
+
+Source: Forecast: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+
+Checked: mean change recomputed independently as day-3 mean minus day-1 mean across points (both routes 2.99); 956 points lie within the stated bounds and have 8 steps per day; CSV header and row count verified. Figure check /workspace/map.png: visual maximum increase near 13.583 N, 2.417 W and maximum decrease near 14.900 N, 5.260 E match the table (+44.60 and -55.53); title, UTC period, map labels, and color bar checked -> PASS.

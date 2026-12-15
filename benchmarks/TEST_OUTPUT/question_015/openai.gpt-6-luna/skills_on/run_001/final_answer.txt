@@ -1,0 +1,18 @@
+All seven cities have 26 annual MERRA-2 CNN grid-cell means for 2000-2025. The five-year-block comparison ranges from **Male (+28.95 %)** to **Los Angeles (-10.90 %)**; Los Angeles was the only city to decline. Values are model estimates for grid cells, not station measurements. Using the supplied city points, each annual mean averages the daily estimates in that cell (365 or 366 daily values per year). Male's containing cell has no history data, so its nearest cell with data was used: 2.000, 73.750, 151.23 miles from the point.
+
+| City | Cell centre (lat, lon) | Distance (miles) | Change, 2000-2004 to 2021-2025 |
+|---|---:|---:|---:|
+| Delhi | 28.500, 77.500 | 19.33 | +1.88 % |
+| Beijing | 40.000, 116.250 | 10.65 | +2.35 % |
+| Los Angeles | 34.000, -118.125 | 7.69 | -10.90 % |
+| Lagos | 6.500, 3.125 | 17.53 | +8.49 % |
+| Sao Paulo | -23.500, -46.875 | 15.70 | +0.85 % |
+| Jakarta | -6.000, 106.875 | 14.57 | +12.98 % |
+| Male | 2.000, 73.750 | 151.23 | +28.95 % |
+
+Delhi's highest annual mean was in 2018; Jakarta's was in 2019. All 182 city-year values, in µg/m³, are in /workspace/annual_means.csv; the seven cell locations and distances are in /workspace/cells.csv; the series chart is /workspace/chart.png.
+
+RESULT: delhi_change_percent=1.88; beijing_change_percent=2.35; los_angeles_change_percent=-10.90; lagos_change_percent=8.49; sao_paulo_change_percent=0.85; jakarta_change_percent=12.98; male_change_percent=28.95; male_cell_lat=2.00; male_cell_lon=73.75; male_distance_miles=151.23; delhi_year_max=2018.00; jakarta_year_max=2019.00
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: CSV shapes and requested headers verified (182 rows and 7 rows); all cities have 26 years with 365/366 daily values; percent changes recomputed by a second SQL aggregation (match). Figure check chart.png: panel max ≈124.36 at Delhi in 2018, min ≈4.36 at Male in 2000 (matches table); period, axes, legend and notes OK -> PASS.

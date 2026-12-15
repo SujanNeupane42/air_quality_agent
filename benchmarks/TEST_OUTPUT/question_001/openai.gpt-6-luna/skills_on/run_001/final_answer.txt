@@ -1,0 +1,10 @@
+At the MERRA-2 CNN grid cell representing New York City, **7 days in June 2023 exceeded the June 95th percentile**. The May-July series peaks on 2023-06-06 at 29.15 µg/m³. The data show elevated PM2.5 but cannot establish that wildfire smoke caused it.
+
+For the cell centred at 40.500 N, 73.750 W, the June normal uses all 780 daily means from June 2000-2025: mean 7.53, median 6.42, p05 1.60 and p95 17.36 µg/m³. The map shows daily grid-cell estimates on 2023-06-06 over the requested bounds (N = 3,742 land cells): minimum 0.00 µg/m³ at 52.500 N, 56.250 W; maximum 103.50 µg/m³ at 48.000 N, 76.250 W. The map colour scale is capped at its p98, so the maximum is saturated.
+
+The daily series and its June reference statistics are shown in /workspace/series.png; its 92 daily rows are in /workspace/daily_series.csv. The map is /workspace/map.png, with its 3,742 cell-centre values in /workspace/map_cells.csv. The figures and files use MERRA-2 CNN daily grid-cell estimates, not monitor readings.
+
+RESULT: cell_lat=40.50; cell_lon=-73.75; june_mean=7.53; june_median=6.42; june_p05=1.60; june_p95=17.36; worst_date=2023-06-06; worst_pm25=29.15; june_2023_days_above_p95=7
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: the June mean recomputed in SQL matches the daily-value calculation; 780 baseline days, 92 series days and 3,742 map cells; seven exceedances and the June 6 maximum confirmed. Figures read back: series max ≈29.15 on June 6 and min ≈0.86 on June 24 match the table; map max is saturated at the p98 cap at 48.000 N, 76.250 W and min ≈0.00 at 52.500 N, 56.250 W, both matching the table; titles, labels, legend and colour bar checked.

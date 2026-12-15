@@ -1,0 +1,10 @@
+**51.47 %** of the world's land area had at least one day above 35 µg/m³ in 2025; 14.19 % had more than 100 such days. Nine cells exceeded the level on all 365 days, while 33,926 had no exceedance.
+
+These are 2025 UTC daily means from MERRA-2 CNN grid estimates, covering 60,935 land cells. I used strictly above 35 µg/m³, the US EPA 24-hour level specified in the question; land-area shares are weighted by cos(latitude). The maximum was 365 days at 0.50 N, 33.750 E; the minimum was 0 days, including at 60.00 S, 26.250 W.
+
+Files: /workspace/cells.csv (columns `lat`, `lon`, `days_above_35`) and /workspace/map.png.
+
+RESULT: n_cells=60935; share_area_any_day=51.47 %; share_area_over_100_days=14.19 %; n_cells_all_365_days=9; n_cells_no_day=33926
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070) produced the daily grid estimates and counts.
+Checked: independent SQL recomputation matched both area shares and cell counts; all 60,935 cells had 365 days. Figure check map.png: highest color class (>254 days) in East/Central Africa (table maximum 365 at 0.50 N, 33.750 E); minimum class 0 (table minimum 0 at 60.00 S, 26.250 W); title, period, labels and color scale checked -> PASS.

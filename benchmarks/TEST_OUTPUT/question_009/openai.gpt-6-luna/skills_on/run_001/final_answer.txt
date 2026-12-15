@@ -1,0 +1,8 @@
+The estimated land area with daily-mean PM2.5 above 35 µg/m³ peaked at **499,439.58 km² on 2023-06-22**, covering 208 grid cells. The 30-day mean affected area was 146,524.22 km²; the model data identify threshold exceedances, not their cause, so these values do not independently attribute the exceedances to wildfire smoke.
+
+Across the box 20-55 N, 105-50 W, 3,742 land grid cells were represented. I applied the requested strict >35 µg/m³ threshold (the US EPA 24-hour standard), counted exceedance cells for each UTC day in June 2023, and summed their latitude-adjusted grid-cell areas. There were 6 days above 250,000 km² and 1,765 cell-days above 35. The daily series is in /workspace/daily_area.csv, and the chart is in /workspace/chart.png.
+
+RESULT: n_cells_in_box=3742; worst_date=2023-06-22; worst_area_km2=499439.58; worst_n_cells=208; days_over_250000_km2=6; total_cell_days_above_35=1765; mean_area_km2=146524.22
+
+Source: MERRA2_CNN_HAQAST_PM2.5 daily grid estimates (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: 30 daily rows and requested CSV headers verified; peak area independently recomputed from the 208 qualifying cells (499,439.58 km², matching); chart readback max ≈499,000 km² on 2023-06-22 and min ≈6,000 km² on 2023-06-11, matching the table values of 499,439.58 and 5,969.56 km²; chart labels and legend checked.

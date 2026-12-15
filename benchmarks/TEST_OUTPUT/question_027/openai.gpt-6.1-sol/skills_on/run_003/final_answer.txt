@@ -1,0 +1,10 @@
+**34 countries** qualify for the ranking. Niger (NE) is highest at **113.93 µg/m³** from 7 forecast points; Morocco (MA) is lowest at **9.00 µg/m³** from 41 points.
+
+Following your definition, day 2 is 2026-10-20 UTC for the newest model run, 2026-10-19. Each distinct forecast point contributes the mean of all eight 3-hour steps, then points receive equal weight within each country. Natural Earth records classified as Africa with valid two-letter ISO codes were included, and countries needed at least 5 points; the ranked countries contain 807 points. Repeated point-time records were counted once, retaining the first value. These are forecast-network statistics, not land-area or population-weighted country means; the file was synced at 2026-10-19 15:30 UTC.
+
+The complete descending ranking is in /workspace/countries.csv, with exactly the columns `iso`, `n_points`, `day2_mean`. The ranking chart is /workspace/chart.png.
+
+RESULT: model_run_date=2026-10-19; n_countries=34; top_iso=NE; top_day2_mean=113.93; lowest_iso=MA; lowest_day2_mean=9.00
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1); Natural Earth country borders.
+Checked: country means independently recomputed from the deduplicated 3-hour steps, matching to 2 decimals; point counts, eight steps per point, CSV headers and descending order verified; chart read back, with highest and lowest bars matching the table.

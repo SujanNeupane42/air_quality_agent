@@ -1,0 +1,7 @@
+The nearest reference monitor reports **16.00 µg/m³**, in the US EPA 2024 *Moderate* category (9.1-35.4 µg/m³). Station 2622837 (중구; Korea Air Ministry of Environment) is 0.17 miles from the provided central Seoul point, at 37.565 N, 126.976 E; its reading was measured at 2026-10-20 11:00 KST, 2.04 hours before the analysis. There were 114 reference-grade stations within 25 miles, with a median of 14.00 µg/m³. These are individual station readings, not a Seoul-wide average; the latest file was synced at 2026-10-20 03:10 UTC.
+
+Files: /workspace/stations.csv and /workspace/chart.png
+
+Source: OpenAQ measurements (openaq.org).
+Checked: nearest station, count and median matched independent recomputation; all 114 readings were reference-grade, within 25 miles and not future-dated; CSV has the requested 114 rows and exact columns. Figure check chart.png: maximum ≈27 µg/m³ at ≈21.10 miles and minimum ≈4 µg/m³ at ≈10.98 miles, matching the table; title, labels, legend and sync note OK -> PASS.
+RESULT: file_synced=2026-10-20 03:10 UTC; nearest_station_id=2622837; nearest_distance_miles=0.17; nearest_pm25=16.00; nearest_time_local=2026-10-20 11:00; nearest_category=Moderate; n_stations=114; median_pm25=14.00

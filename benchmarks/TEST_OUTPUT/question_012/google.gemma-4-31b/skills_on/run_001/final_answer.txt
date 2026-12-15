@@ -1,0 +1,17 @@
+Air quality in the grid cells for Delhi, Beijing, and Los Angeles shifted between 2015 and 2025, with Delhi showing a decrease in the proportion of the most polluted days and Beijing also seeing a reduction in unhealthy conditions. 2015 and 2025 each had 365 days. Data are MERRA-2 CNN daily means (Gupta et al., 2026) for the grid cells containing the cities: Delhi (28.50 N, 77.50 E), Beijing (40.00 N, 116.25 E), and Los Angeles (34.00 N, 118.125 W). Categories were assigned by truncating daily PM2.5 to one decimal and applying the 2024 US EPA scale. 2015 and 2025 were both non-leap years (N = 365 days each). 
+
+| City | Year | Good | Moderate | Unhealthy for Sensitive Groups | Unhealthy | Very Unhealthy | Hazardous |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Delhi | 2015 | 0 (0.00 %) | 25 (6.85 %) | 57 (15.62 %) | 163 (44.66 %) | 88 (24.11 %) | 32 (8.77 %) |
+| Delhi | 2025 | 0 (0.00 %) | 67 (18.36 %) | 55 (15.07 %) | 116 (31.78 %) | 78 (21.37 %) | 49 (13.42 %) |
+| Beijing | 2015 | 0 (0.00 %) | 106 (29.04 %) | 110 (30.14 %) | 129 (35.34 %) | 20 (5.48 %) | 0 (0.00 %) |
+| Beijing | 2025 | 0 (0.00 %) | 130 (35.62 %) | 124 (33.97 %) | 102 (27.95 %) | 9 (2.47 %) | 0 (0.00 %) |
+| Los Angeles | 2015 | 88 (24.11 %) | 277 (75.89 %) | 0 (0.00 %) | 0 (0.00 %) | 0 (0.00 %) | 0 (0.00 %) |
+| Los Angeles | 2025 | 83 (22.74 %) | 281 (76.99 %) | 1 (0.27 %) | 0 (0.00 %) | 0 (0.00 %) | 0 (0.00 %) |
+
+Chart of day counts by category is saved in /workspace/chart.png. 
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070)
+Checked: 365 days processed for each city and year; categories assigned using truncated 2024 EPA boundaries; sums for 'unhealthy or worse' match table; figure /workspace/chart.png read back: Delhi 2015 Hazardous ≈32, Beijing 2015 Unhealthy ≈129, LA 2015 Good ≈88 (all match table) -> PASS.
+
+RESULT: delhi_2015_hazardous_days=32; delhi_2025_hazardous_days=49; delhi_2015_unhealthy_or_worse_percent=77.53; delhi_2025_unhealthy_or_worse_percent=66.58; beijing_2015_unhealthy_or_worse_percent=40.82; beijing_2025_unhealthy_or_worse_percent=30.41; los_angeles_2015_good_percent=24.11; los_angeles_2025_good_percent=22.74

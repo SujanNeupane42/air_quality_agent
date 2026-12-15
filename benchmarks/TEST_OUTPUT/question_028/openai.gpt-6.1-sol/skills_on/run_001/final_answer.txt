@@ -1,0 +1,83 @@
+The newest forecast run predicts at least a full day of unhealthy air at **55 points across 18 countries**. At 16 points, all 24 forecast values are unhealthy—the longest possible run within this forecast window.
+
+- Total distinct forecast points: 5919.
+- Points with at least one unhealthy value: 338.
+- Points with at least 8 consecutive unhealthy values: 55.
+- Longest run worldwide: 24 consecutive values, representing 72 hours.
+- Points reaching that longest run: 16.
+- Highest single forecast value: **261.45 µg/m³**, at the forecast point at 28.64 N, 77.22 E in Delhi, India, for 2026-10-20 22:30 UTC.
+
+Following your definition, unhealthy means PM2.5 ≥55.5 µg/m³. These results use all 24 three-hour values per point from model run 2026-10-19, covering 2026-10-19 01:30 through 2026-10-21 22:30 UTC, including steps already past. Shared coordinate labels were counted once; their tiny replicate differences did not change unhealthy flags. These are model forecasts at fixed points, not measurements or countrywide exposure estimates; a run lasting all 24 values may continue beyond the available window. The forecast file was synced at 2026-10-19 15:30 UTC.
+
+### Points with at least 8 consecutive unhealthy values
+
+Longest run is measured in three-hour values; maximum is the highest of all 24 values, in µg/m³. Countries are assigned using Natural Earth borders. Coordinates are rounded here; nearby points remain separate, and the CSV preserves their original coordinates.
+
+| Country | Lat | Lon | Longest run | Maximum PM2.5 |
+|---|---:|---:|---:|---:|
+| Algeria | 31.95 | 5.32 | 10 | 108.78 |
+| Algeria | 33.10 | 6.07 | 8 | 122.25 |
+| Bangladesh | 23.80 | 90.42 | 24 | 168.48 |
+| Burkina Faso | 13.58 | -2.42 | 19 | 162.50 |
+| Burkina Faso | 13.08 | -1.08 | 15 | 153.44 |
+| Burkina Faso | 12.30 | -1.50 | 10 | 128.41 |
+| Burkina Faso | 12.37 | -1.53 | 10 | 128.36 |
+| Cameroon | 12.08 | 15.03 | 20 | 138.88 |
+| Chad | 12.11 | 15.04 | 20 | 138.88 |
+| Chad | 12.13 | 15.06 | 16 | 145.02 |
+| Chad | 12.13 | 15.06 | 16 | 145.02 |
+| China | 30.59 | 114.31 | 12 | 123.34 |
+| Egypt | 25.70 | 32.64 | 12 | 109.10 |
+| Egypt | 26.05 | 32.16 | 11 | 94.36 |
+| Egypt | 26.12 | 32.10 | 11 | 94.36 |
+| Ethiopia | 11.67 | 39.66 | 12 | 99.10 |
+| India | 28.64 | 77.22 | 24 | 261.45 |
+| India | 22.56 | 88.36 | 24 | 243.92 |
+| India | 19.07 | 72.88 | 24 | 133.52 |
+| Madagascar | -18.91 | 47.54 | 12 | 93.80 |
+| Madagascar | -18.91 | 47.52 | 12 | 93.49 |
+| Mali | 14.49 | -4.18 | 19 | 166.91 |
+| Niger | 14.90 | 5.26 | 24 | 216.70 |
+| Niger | 13.51 | 2.13 | 24 | 163.58 |
+| Niger | 13.52 | 2.12 | 24 | 163.55 |
+| Niger | 13.80 | 8.98 | 24 | 149.73 |
+| Niger | 15.12 | 2.00 | 19 | 237.06 |
+| Niger | 13.50 | 7.10 | 12 | 147.98 |
+| Nigeria | 9.92 | 8.89 | 24 | 174.65 |
+| Nigeria | 11.52 | 7.32 | 24 | 170.20 |
+| Nigeria | 11.80 | 7.62 | 24 | 168.23 |
+| Nigeria | 12.25 | 7.50 | 24 | 159.63 |
+| Nigeria | 11.07 | 7.70 | 24 | 152.01 |
+| Nigeria | 10.27 | 13.27 | 15 | 157.08 |
+| Nigeria | 10.50 | 10.00 | 15 | 155.66 |
+| Nigeria | 13.08 | 5.25 | 12 | 189.69 |
+| Nigeria | 12.92 | 13.57 | 12 | 158.48 |
+| Nigeria | 12.88 | 10.45 | 8 | 135.31 |
+| Pakistan | 33.73 | 73.12 | 24 | 214.73 |
+| Pakistan | 33.72 | 73.12 | 24 | 214.73 |
+| Pakistan | 31.56 | 74.34 | 24 | 205.99 |
+| Pakistan | 34.01 | 71.54 | 12 | 147.31 |
+| Pakistan | 24.84 | 67.01 | 11 | 76.48 |
+| Thailand | 13.43 | 100.02 | 12 | 104.29 |
+| Thailand | 13.83 | 100.06 | 12 | 100.82 |
+| Thailand | 13.52 | 99.81 | 11 | 86.24 |
+| Uganda | 0.44 | 32.60 | 19 | 140.90 |
+| Uganda | 0.38 | 32.92 | 19 | 136.80 |
+| Uganda | 0.30 | 32.59 | 19 | 135.08 |
+| Uganda | 0.31 | 32.58 | 19 | 134.83 |
+| Uganda | 0.36 | 32.53 | 19 | 134.83 |
+| Uganda | 0.40 | 32.04 | 19 | 130.54 |
+| Zambia | -12.98 | 28.70 | 11 | 100.90 |
+| Zambia | -12.97 | 28.63 | 11 | 100.90 |
+| Zimbabwe | -18.97 | 32.63 | 12 | 99.35 |
+
+### Files
+
+/workspace/sustained.csv — 55 qualifying points, with exactly the columns lat, lon, longest_run, max_pm25.
+
+/workspace/map.png — world map of every point’s highest forecast value. The lowest point maximum is 2.68 µg/m³ at 17.10 S, 70.68 W; the highest is 261.45 µg/m³ in Delhi. Colours are capped at p98 = 79.85 µg/m³, with higher values shown in the top colour.
+
+RESULT: model_run_date=2026-10-19; n_points=5919; n_points_any_unhealthy=338; n_points_8_consecutive=55; longest_run=24; n_points_at_longest=16; max_pm25=261.45
+
+Source: All concentrations and run statistics use the GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+Checked: Independently recomputed every longest run and all counts; verified 24 values per point, three-hour spacing and nonnegative values; CSV headers, rows and coordinates checked; map read back with maximum 261.45 and minimum 2.68 µg/m³ matching the table, with readable labels and legend.

@@ -1,0 +1,17 @@
+Among 2,700 reference-grade OpenAQ monitors across 49 valid country codes, Good was the largest category (1,537 stations); Asia had the highest continent median at **11.00 µg/m³**. These are newest station readings in the file synced 2026-10-20 03:10 UTC; station measurement times vary. EPA 2024 categories follow the requested concentration truncation to one decimal place: Good 1,537; Moderate 1,140; Unhealthy for Sensitive Groups 19; Unhealthy 4; Very Unhealthy 0; Hazardous 0.
+
+| Continent | N stations | Median PM2.5 (µg/m³) |
+|---|---:|---:|
+| Asia | 834 | **11.00** |
+| Europe | 870 | 9.13 |
+| Oceania | 15 | 6.20 |
+| Africa | 46 | 5.89 |
+| North America | 912 | 5.70 |
+| South America | 22 | **4.97** |
+
+The continent mapping uses the largest Natural Earth country record for each country code; the one station coded '-99' has no continent and is excluded. Medians describe the monitor network, not area-weighted exposure. Across plotted readings, the minimum rounds to 0.00 µg/m³ at 24.034 N, 104.645 W and the maximum is 109.00 µg/m³ at 28.636 N, 77.224 E. Files: /workspace/categories.csv; /workspace/continents.csv. The map is documented in the figure check below.
+
+RESULT: file_synced=2026-10-20 03:10 UTC; n_stations=2700; n_good=1537; n_moderate=1140; n_unhealthy_for_sensitive_groups=19; n_unhealthy=4; n_very_unhealthy=0; n_hazardous=0; top_continent=Asia; top_continent_median=11.00
+
+Source: OpenAQ newest reference-monitor measurements (openaq.org).
+Checked: category counts independently recomputed and sum to 2,700; continent medians independently checked; CSV schemas and row counts match the requested files. Figure check /workspace/map.png: global station placement and all six EPA legend entries visible; maximum ≈109.00 at 28.636 N, 77.224 E and minimum ≈0.00 at 24.034 N, 104.645 W (table: 109.00, rounds to 0.00); title, source line and category colors OK -> PASS.

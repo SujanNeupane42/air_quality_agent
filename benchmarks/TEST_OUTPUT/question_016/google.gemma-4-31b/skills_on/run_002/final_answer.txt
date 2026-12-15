@@ -1,0 +1,16 @@
+Uganda had the highest PM2.5 levels in Africa in 2025, and Madagascar had the lowest. 49 African countries with at least 5 land cells were ranked using the area-weighted mean of their 2025 annual means, derived from MERRA2_CNN_HAQAST_PM2.5 (history) across 8131 cells (2025-01-01 to 2025-12-31). The overall area-weighted mean for these ranked countries was 21.55 µg/m³. 2025 annual means were computed as the mean of all daily values in the year, with weights proportional to the cosine of the latitude of each cell. 53 countries from the Natural Earth borders (continent Africa) with valid ISO two-letter codes were considered. Results are sorted by concentration in /workspace/countries.csv and /workspace/chart.png.
+
+| iso | pm25_2025 |
+| :--- | :--- |
+| **UG** | **45.24** |
+| CD | 33.30 |
+| BI | 33.00 |
+| ... | ... |
+| **MG** | **6.22** |
+
+Units: µg/m³.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: 2025 annual means recomputed from daily rows; 8131 cells in ranked countries; figure /workspace/chart.png read back: max ≈ 45 in UG, min ≈ 6 in MG (table: 45.24, 6.22); title period, labels, legend OK; every element explained in the figure -> PASS.
+
+RESULT: n_countries=49; n_cells_total=8131; top1_iso=UG; top1_pm25=45.24; top2_iso=CD; top2_pm25=33.30; top3_iso=BI; top3_pm25=33.00; lowest_iso=MG; lowest_pm25=6.22; africa_mean=21.55

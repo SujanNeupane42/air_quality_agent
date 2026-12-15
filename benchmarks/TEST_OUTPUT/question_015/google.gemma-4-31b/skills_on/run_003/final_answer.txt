@@ -1,0 +1,17 @@
+Between 2000 and 2025, PM2.5 annual means for the seven cities showed diverse trajectories, with Jakarta and Male experiencing the most significant increases, while Los Angeles saw a notable decrease. 2025 concentrations in most cities remained above WHO guidelines. 5.00 years of data from 2000-2004 and 2021-2025 were used for comparison. In the case of Male, the island is too small for the MERRA-2 grid, so the nearest land cell was used (151.23 miles away). All other cities were represented by their containing grid cells. Data are MERRA-2 CNN daily means (Gupta et al., 2026). 5.00 years were averaged for each period to calculate the percent change. 
+
+| City | Cell Lat | Cell Lon | Distance (mi) | 2000-2004 Mean | 2021-2025 Mean | % Change |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Delhi | 28.50 | 77.50 | 19.33 | 64.12 | 65.33 | 1.88 % |
+| Beijing | 40.00 | 116.25 | 10.65 | 51.36 | 52.56 | 2.35 % |
+| Los Angeles | 34.00 | -118.13 | 7.69 | 13.51 | 12.03 | -10.90 % |
+| Lagos | 6.50 | 3.13 | 17.53 | 23.47 | 25.47 | 8.49 % |
+| Sao Paulo | -23.50 | -46.88 | 15.70 | 11.55 | 11.65 | 0.85 % |
+| Jakarta | -6.00 | 106.88 | 14.57 | 27.17 | 30.74 | 12.98 % |
+| Male | 2.00 | 73.75 | 151.23 | 12.73 | 16.41 | 28.95 % |
+
+For Delhi, the highest annual mean occurred in 2018; for Jakarta, the highest was in 2019. 
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+
+Checked: annual means extracted for all 7 cities (N=182 rows), a second route confirmed means for 2000-2004 and 2021-2025, Male's missing land cell handled by nearest cell search, figure /workspace/chart.png read back: trend for LA downwards, Jakarta upwards, consistency with annual_means.csv PASS.

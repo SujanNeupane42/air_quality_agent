@@ -1,0 +1,9 @@
+**Asia had the highest continental median, 11.00 µg/m³.** Across 2,700 reference-grade OpenAQ station readings, EPA 2024 categories (concentrations truncated to one decimal first) were Good: 1,537; Moderate: 1,140; Unhealthy for Sensitive Groups: 19; Unhealthy: 4; Very Unhealthy: 0; Hazardous: 0.
+
+The continent counts and station medians were Africa: 46, 5.89 µg/m³; Asia: 824, 11.00 µg/m³; Europe: 866, 9.13 µg/m³; North America: 911, 5.70 µg/m³; Oceania: 15, 6.20 µg/m³; South America: 22, 4.97 µg/m³. These are medians of the monitor network, not area- or population-weighted values. Assignment used Natural Earth country codes, selecting the largest-area record for duplicate codes; -99 and 15 other unmatched stations had no continent assignment.
+
+The map is of each station's newest measurement, synced 2026-10-20 03:10 UTC; measurement timestamps span 2026-10-20 00:00-03:00 UTC. The maximum was 109.00 µg/m³ at the New Delhi AirNow station (28.636 N, 77.224 E); the minimum rounds to 0.00 µg/m³ at station ITD, reported by Sinaica Mexico (24.034 N, 104.645 W). Files: /workspace/map.png, /workspace/categories.csv, /workspace/continents.csv.
+
+RESULT: file_synced=2026-10-20 03:10 UTC; n_stations=2700; n_good=1537; n_moderate=1140; n_unhealthy_for_sensitive_groups=19; n_unhealthy=4; n_very_unhealthy=0; n_hazardous=0; top_continent=Asia; top_continent_median=11.00
+Source: OpenAQ measurements (openaq.org).
+Checked: Category counts independently reclassified and sum to 2,700; Asia's median independently recomputed as 11.00; CSV schemas and row counts match the request; map read-back shows the highest category over India and Good-category stations in Mexico, consistent with the tabulated extrema and locations.

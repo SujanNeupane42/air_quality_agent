@@ -1,0 +1,9 @@
+Bangkok's nearest forecast point gives a **36.30 µg/m³** mean for UTC day 2, with a minimum of 23.43 and maximum of 51.15 µg/m³. The maximum occurs at 02:30 on 2026-10-21 Indochina Time (UTC+7); the feed's daily AQI is 103.
+
+Day 2 follows the 2026-10-19 model run, so it is 2026-10-20 UTC. The forecast point is at 13.76 N, 100.50 E, 0.57 miles from Bangkok's supplied coordinates; it is model output, not a monitor reading. These statistics use all 8 three-hour values for that UTC day, although the first two steps had passed by the stated current time of 2026-10-20 04:40 UTC. The file was synced 2026-10-19 15:30 UTC. The 24 ordered values are in /workspace/steps.csv, and the requested chart is /workspace/chart.png.
+
+RESULT: model_run_date=2026-10-19; point_lat=13.76; point_lon=100.50; distance_miles=0.57; day2_mean=36.30; day2_min=23.43; day2_max=51.15; day2_max_time_local=02:30; daily_aqi_day2=103
+
+Source: Forecast values and feed daily AQI: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+
+Checked: day-2 mean recalculated as both the mean and sum/8 (both 36.30); all 8 day-2 rows and 24 ordered CSV rows verified, with required headers and timestamp format. Chart read-back: maximum ≈64.67 at 2026-10-22 05:30 ICT and minimum ≈16.10 at 2026-10-19 14:30 ICT, matching the table; title, axes, legend, units, period and highlighted day-2 maximum checked -> PASS.

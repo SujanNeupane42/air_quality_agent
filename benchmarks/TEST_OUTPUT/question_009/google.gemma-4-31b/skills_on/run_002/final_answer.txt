@@ -1,0 +1,6 @@
+The largest area of land within the specified box was affected by wildfire smoke on June 22, 2023, with **499,439.58 km²** exceeding the 35 µg/m³ threshold. Over the 30 days of June 2023, the affected area exceeded 250,000 km² on 6 days, with a mean affected area of 146,524.22 km². In total, there were 1,765 cell-days above 35 µg/m³. These values are based on MERRA-2 CNN daily means (N = 3,742 land cells) within the bounding box 20-55 N, 105-50 W. The area for each cell was computed using the cosine of its center latitude. An affected day is defined as any day where the daily mean PM2.5 is strictly above 35 µg/m³. The daily land area and the trend are shown in /workspace/chart.png.
+
+RESULT: n_cells_in_box=3742; worst_date=2023-06-22; worst_area_km2=499439.58; worst_n_cells=208; days_over_250000_km2=6; total_cell_days_above_35=1765; mean_area_km2=146524.22
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070)
+Checked: Bounding box indices (ilat 220-290, ilon 120-208) match coordinates; daily means for all 30 days of June 2023 processed; cell areas weighted by cos(lat); figure /workspace/chart.png read back: peak ≈500,000 km² on 2023-06-22, matches table.

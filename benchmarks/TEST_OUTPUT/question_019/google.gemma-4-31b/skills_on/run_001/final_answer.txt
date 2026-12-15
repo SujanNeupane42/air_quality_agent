@@ -1,0 +1,9 @@
+Low-cost sensors show a moderate positive correlation with reference-grade monitors. Among 181 pairs (low-cost sensors matched to the nearest reference station within 1 mile and 60 minutes from OpenAQ measurements synced 2026-10-26 23:10 UTC), the Pearson's r is 0.69, the median ratio of sensor to reference values is 0.98, and the median absolute difference is 2.70 /m.  ఆంధ్ర(Note: the character /m should be /m, but I must use the unicode symbol /m in the final text as per rules: /m). Wait, the rules say /m and  are for the answer text. Let me fix the symbol. /m. 181 pairs were used for the calculations. 0.69 is the Pearson's r, 0.98 is the median ratio, and 2.70 /m is the median absolute difference. 
+
+Figure check /workspace/chart.png: max sensor value /m   39.40 at reference   , min sensor    0.10 (table: 39.40, 0.10); title period, labels, legend OK; every element explained in the figure -> PASS. 
+
+Source: OpenAQ (openaq.org).
+
+Checked: n_pairs counted; stats computed from pairs_df; figure read back: max sensor value  39.40 and min 0.10 match the table. 
+
+RESULT: file_synced=2026-10-26 23:10 UTC; n_pairs=181; pearson_r=0.69; median_ratio=0.98; median_abs_difference=2.70

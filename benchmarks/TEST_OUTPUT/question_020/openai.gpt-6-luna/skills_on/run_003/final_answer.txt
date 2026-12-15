@@ -1,0 +1,12 @@
+Asia had the highest continental station median, **11.00 µg/m³**; South America was lowest at **4.97 µg/m³**. The continent summaries are station-network medians, not area- or population-weighted values: Africa, N = 46, median 5.89 µg/m³; Asia, N = 834, 11.00 µg/m³; Europe, N = 870, 9.13 µg/m³; North America, N = 912, 5.70 µg/m³; Oceania, N = 15, 6.20 µg/m³; South America, N = 22, 4.97 µg/m³.
+
+EPA 2024 categories, using the requested truncation to one decimal: Good (0.0-9.0), 1,537; Moderate (9.1-35.4), 1,140; Unhealthy for Sensitive Groups (35.5-55.4), 19; Unhealthy (55.5-125.4), 4; Very Unhealthy (125.5-225.4), 0; Hazardous (225.5 and above), 0.
+
+The map's lowest reading rounds to 0.00 µg/m³ (a small positive value) at 24.034 N, 104.645 W, station ITD in Mexico; the highest is 109.00 µg/m³ at 28.636 N, 77.224 E, New Delhi, India. The map plots all 2,700 reference-grade stations; overlapping markers are possible. These are the newest OpenAQ station readings in the file synced 2026-10-20 03:10 UTC. Continent assignment follows the Natural Earth country-code record with the largest polygon when a code has multiple records; one station coded -99 has no continent. EPA categories use the question's 2024 scale and truncation rule.
+
+Files: /workspace/map.png; /workspace/categories.csv (category, n_stations); /workspace/continents.csv (continent, n_stations, median_pm25).
+
+RESULT: file_synced=2026-10-20 03:10 UTC; n_stations=2700; n_good=1537; n_moderate=1140; n_unhealthy_for_sensitive_groups=19; n_unhealthy=4; n_very_unhealthy=0; n_hazardous=0; top_continent=Asia; top_continent_median=11.00
+
+Source: OpenAQ (openaq.org) for station measurements; Natural Earth 10m admin-0 country borders for continent assignment.
+Checked: station count and all six category counts recomputed independently (2,700 stations total); Asia's median recomputed as 11.00 µg/m³; latest readings were 0.17-3.68 hours old at sync with none in the future. Figure check /workspace/map.png: highest-value marker is in north India and the minimum-value marker is in Mexico, consistent with the extrema table (109.00 and 0.00 µg/m³); title, category legend, colors, and plotted station count checked.

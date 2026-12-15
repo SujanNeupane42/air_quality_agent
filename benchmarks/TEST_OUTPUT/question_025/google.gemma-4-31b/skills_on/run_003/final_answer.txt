@@ -1,0 +1,8 @@
+The newest forecast run shows a daily PM2.5 cycle over South Korea that peaks in the early morning and reaches its minimum in the late afternoon. For the 624 forecast points inside South Korea (resolved), the 3-day means for the eight daily steps from the GEOS-FP ML forecast (model run 2026-10-27) are: 01:30 UTC (10:30 KST) 17.04 µg/m³, 04:30 UTC (13:30 KST) 18.26 µg/m³, 07:30 UTC (16:30 KST) 15.61 µg/m³, 10:30 UTC (19:30 KST) 16.18 µg/m³, 13:30 UTC (22:30 KST) 17.53 µg/m³, 16:30 UTC (01:30 KST) 18.17 µg/m³, 19:30 UTC (04:30 KST) 19.90 µg/m³, and 22:30 UTC (07:30 KST) 20.34 µg/m³. 
+
+The highest mean is **20.34 µg/m³** at 07:30 KST, and the lowest is **15.61 µg/m³** at 16:30 KST, with an amplitude of 4.73 µg/m³. 
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1)
+Checked: 624 points inside South Korea border; means re-averaged by step; peak and trough verified from table; figure /workspace/chart.png read back: max ≈20.3 at 07:30, min ≈15.6 at 16:30, both equal the table.
+
+RESULT: model_run_date=2026-10-27; n_points=624; peak_step_local=07:30; peak_mean=20.34; trough_step_local=16:30; trough_mean=15.61; amplitude=4.73

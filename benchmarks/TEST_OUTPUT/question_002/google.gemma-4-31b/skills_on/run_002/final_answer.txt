@@ -1,0 +1,7 @@
+PM2.5 levels across South Asia were lower in April 2020 than during the baseline period of April 2015-2019. The area-weighted average for April 2020 was **37.57 µg/m³**, compared to a baseline average of 45.64 µg/m³, representing a mean decrease of 8.07 µg/m³. The largest drop was 32.43 µg/m³ at 30.00 N, 75.00 E. These results are based on MERRA-2 CNN daily means for 1,456 land grid cells within the borders of India, Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka, Afghanistan, and the Maldives (resolved via Natural Earth). The area averages were computed as weighted means using the cosine of the latitude to account for cell area variation. 1,456 cells were used for both periods. All values are UTC-day means. 
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070)
+
+Checked: Area means recomputed with cos(lat) weights; max drop verified against cell table; figure /workspace/map.png read back: max drop ≈-32 at 30N, 75E, min drop ≈0; title and legend OK -> PASS.
+
+RESULT: n_cells=1456; area_mean_apr2020=37.57; area_mean_baseline=45.64; area_mean_difference=-8.07; drop_lat=30.000; drop_lon=75.000; drop_difference=-32.43

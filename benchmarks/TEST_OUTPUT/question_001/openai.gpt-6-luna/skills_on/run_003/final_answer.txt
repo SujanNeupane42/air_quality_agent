@@ -1,0 +1,10 @@
+In the New York City history grid cell, **7 of 30 days** in June 2023 exceeded the June 2000-2025 95th percentile of 17.36 µg/m³. June 2023's mean was 10.52 µg/m³ versus the June-normal mean of 7.53 µg/m³; the highest day from May through July was 2023-06-06 at 29.15 µg/m³. The seven days above p95 were June 1, 2, 6, 7, 8, 9, and 30. The daily model record cannot establish that these high values were caused by wildfire smoke.
+
+The June normal was mean 7.53, median 6.42, p05 1.60, and p95 17.36 µg/m³, calculated from 780 June UTC-day estimates in 2000-2025 using linearly interpolated percentiles. These are MERRA-2 CNN model estimates for the land grid cell centred at 40.500 N, 73.750 W, which contains the geocoded New York City point; they are not monitor readings. The map shows 3,742 land-cell centres within the requested 20-55 N, 105-50 W bounds on 2023-06-06. Its maximum was 103.50 µg/m³ at 48.000 N, 76.250 W, and its minimum was 0.00 µg/m³ at 52.500 N, 56.250 W; the map colour scale is capped at its p98 of 39.61 µg/m³.
+
+Files: /workspace/daily_series.csv (date, pm25); /workspace/map_cells.csv (lat, lon, pm25); /workspace/series.png; /workspace/map.png.
+
+RESULT: cell_lat=40.50; cell_lon=-73.75; june_mean=7.53; june_median=6.42; june_p05=1.60; june_p95=17.36; worst_date=2023-06-06; worst_pm25=29.15; june_2023_days_above_p95=7
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026), https://doi.org/10.1002/gdj3.70070.
+Checked: the June statistics matched when recomputed from all 780 daily values; 92 daily-series rows and 3,742 map cells and CSV headers were checked. Read-back figure extrema matched the tables: series max 29.15 on 2023-06-06 and min 0.86 on 2023-06-24; map max 103.50 and min 0.00 at the coordinates above. Figure titles, units, legend/color scale, period and map bounds checked.

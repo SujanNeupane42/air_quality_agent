@@ -1,0 +1,10 @@
+Delhi’s grid-cell estimate had 32 Hazardous days in 2015 and 49 in 2025; days classified Unhealthy or worse were 77.53 % and 66.58 %, respectively. The complete counts and percentages for all six categories are in the CSV, with the chart showing their day counts.
+
+I used the MERRA-2 CNN daily mean for the containing grid cell at each supplied coordinate: Delhi (cell centre 28.500 N, 77.500 E), Beijing (40.000 N, 116.250 E), and Los Angeles (34.000 N, 118.125 W). Each city-year has 365 UTC daily means. EPA 2024 categories were assigned after truncating concentrations to one decimal: Good through 9.0, Moderate 9.1-35.4, Unhealthy for Sensitive Groups 35.5-55.4, Unhealthy 55.5-125.4, Very Unhealthy 125.5-225.4, and Hazardous from 225.5 µg/m³.
+
+Files: /workspace/categories.csv and /workspace/chart.png
+
+RESULT: delhi_2015_hazardous_days=32; delhi_2025_hazardous_days=49; delhi_2015_unhealthy_or_worse_percent=77.53%; delhi_2025_unhealthy_or_worse_percent=66.58%; beijing_2015_unhealthy_or_worse_percent=40.82%; beijing_2025_unhealthy_or_worse_percent=30.41%; los_angeles_2015_good_percent=24.11%; los_angeles_2025_good_percent=22.74%
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070) produced the grid-cell daily means and category counts.
+Checked: both classification routes matched; all six city-year totals are 365 days; CSV has 36 rows with the requested columns. Chart read-back matched: Delhi maximum segment 163 Unhealthy days (2015), Beijing 130 Moderate days (2025), Los Angeles 281 Moderate days (2025); zero-category segments also matched the counts. Labels, legend, title, and period checked.

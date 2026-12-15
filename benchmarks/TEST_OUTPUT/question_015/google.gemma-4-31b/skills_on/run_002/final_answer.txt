@@ -1,0 +1,20 @@
+The long-term PM2.5 levels in the seven cities show diverse trajectories, with Jakarta and Male experiencing the largest increases and Los Angeles the most significant decrease between the start and end of the period. 2000-2025 annual means from MERRA-2 CNN grid cells are plotted in /workspace/chart.png. For most cities, the representative land cell is within 20 miles of the city centre; however, Male's coordinates fall on a cell with no land data, so the nearest land cell was used, located 151.23 miles away. 
+
+Percent changes in annual means from the 2000-2004 period to the 2021-2025 period are: 
+- Delhi: +1.88 %
+- Beijing: +2.35 %
+- Los Angeles: -10.90 %
+- Lagos: +8.49 %
+- Sao Paulo: +0.85 %
+- Jakarta: +12.98 %
+- Male: +28.95 %
+
+The highest annual means occurred in 2018 for Delhi and 2019 for Jakarta.
+
+Provenance: the seven cities were represented by the nearest land grid cells from the MERRA2_CNN_HAQAST_PM2.5 dataset (Gupta et al., 2026), using daily means from 2000-01-01 to 2025-12-31 (N = 26 years per city). Annual means were computed as the mean of all daily values in each calendar year. Distances are great-circle distances from the city point to the cell centre.
+
+RESULT: delhi_change_percent=1.88; beijing_change_percent=2.35; los_angeles_change_percent=-10.90; lagos_change_percent=8.49; sao_paulo_change_percent=0.85; jakarta_change_percent=12.98; male_change_percent=28.95; male_cell_lat=2.000; male_cell_lon=73.750; male_distance_miles=151.23; delhi_year_max=2018; jakarta_year_max=2019
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070)
+
+Checked: annual means recomputed (match to 2 decimals); percent changes verified by calculating the mean of the five corresponding years for each period; figure check /workspace/chart.png: series match the annual_means.csv data; cell coordinates and distances verified using haversine formula.

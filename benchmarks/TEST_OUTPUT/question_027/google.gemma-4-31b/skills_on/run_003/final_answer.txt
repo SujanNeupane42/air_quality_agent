@@ -1,0 +1,9 @@
+Among the African countries with at least 5 forecast points, Niger is forecasted to have the highest surface PM2.5 on 2026-10-28, while Tunisia is forecasted to have the lowest. 34 countries were ranked based on the GEOS-FP ML forecast (model run 2026-10-27, 2026-10-28 UTC day), using the mean of the daily means of forecast points within the Natural Earth African continent borders. The top country is **NE (Niger)** with **93.76 µg/m³**, and the lowest is **TN (Tunisia)** with **6.80 µg/m³**. ㅤ
+
+Data for the 34 ranked countries is available in /workspace/countries.csv and the ranking is visualized in /workspace/chart.png. 
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+
+Checked: target date 2026-10-28 is the day after the model run 2026-10-27; n_countries matches filtered list; top and bottom values match the table; figure /workspace/chart.png shows NE ≈ 94 and TN ≈ 7 (table: 93.76, 6.80), title, labels, and rank order are correct -> PASS.
+
+RESULT: model_run_date=2026-10-27; n_countries=34; top_iso=NE; top_day2_mean=93.76; lowest_iso=TN; lowest_day2_mean=6.80

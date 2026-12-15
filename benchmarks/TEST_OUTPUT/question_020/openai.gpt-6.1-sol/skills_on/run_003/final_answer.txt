@@ -1,0 +1,29 @@
+Asia has the highest median among qualifying continents, at **10.00 µg/m³**. Of 2,654 reference-grade stations reporting, 1,569 fall in Good and 1,067 in Moderate.
+
+The map plots every station using the US EPA 2024 concentration categories, after truncating concentrations to one decimal:
+- Good: 1,569 stations
+- Moderate: 1,067 stations
+- Unhealthy for Sensitive Groups: 14 stations
+- Unhealthy: 3 stations
+- Very Unhealthy: 1 station
+- Hazardous: 0 stations
+
+| Continent | Stations | Median PM2.5 (µg/m³) |
+|---|---:|---:|
+| Asia | 831 | **10.00** |
+| Africa | 44 | 9.00 |
+| Europe | 804 | 8.70 |
+| North America | 918 | 5.90 |
+| Oceania | 30 | 5.00 |
+| South America | 26 | **4.65** |
+
+South America has the lowest median. Following the question’s definition, continents come from each country code’s largest Natural Earth record; the one station coded −99 has no continent and remains on the map and in category counts. All six represented continents meet the 10-station minimum.
+
+These are OpenAQ monitor measurements from 51 country codes, measured on 2026-10-20 between 04:00 and 07:00 UTC and synced at 07:10 UTC—not simultaneous readings or land-area averages. Uneven station coverage limits worldwide comparisons. The maximum is 138.00 µg/m³ at Mumbai (19.073 N, 72.883 E); the minimum rounds to 0.00 µg/m³ at ITD, Mexico (24.034 N, 104.645 W), but is positive in the feed.
+
+Files: /workspace/map.png, /workspace/categories.csv, /workspace/continents.csv.
+
+RESULT: file_synced=2026-10-20 07:10 UTC; n_stations=2654; n_good=1569; n_moderate=1067; n_unhealthy_for_sensitive_groups=14; n_unhealthy=3; n_very_unhealthy=1; n_hazardous=0; top_continent=Asia; top_continent_median=10.00
+
+Source: OpenAQ (openaq.org), station measurements; Natural Earth, country-to-continent assignments.
+Checked: categories independently recounted; continent medians independently recomputed; CSV headers and eligibility verified; timestamps valid; map maximum 138.00 and minimum ≈0.00 matched the table.

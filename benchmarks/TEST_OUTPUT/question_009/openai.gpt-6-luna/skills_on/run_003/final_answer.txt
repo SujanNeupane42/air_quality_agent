@@ -1,0 +1,11 @@
+The affected area peaked on 2023-06-22 at **499,439.58 km²**, represented by 208 cells. Across June, six days exceeded 250,000 km²; there were 1,765 cell-days above the threshold, and the mean affected area was 146,524.22 km².
+
+These are MERRA-2 CNN modeled UTC daily grid-cell means, not an attribution of pollution to wildfire smoke. I counted cells in the specified box whose daily mean was strictly above 35 µg/m³, following the requested US EPA 24-hour threshold, and summed their latitude-adjusted land-cell areas. The box contains 3,742 land cells; this is land area, not population-weighted exposure.
+
+Files: /workspace/daily_area.csv and /workspace/chart.png.
+
+RESULT: n_cells_in_box=3742; worst_date=2023-06-22; worst_area_km2=499439.58; worst_n_cells=208; days_over_250000_km2=6; total_cell_days_above_35=1765; mean_area_km2=146524.22
+
+Source: MERRA-2 CNN daily means, MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+
+Checked: 30 UTC daily rows and 3,742 box cells; the mean recomputed directly from thresholded cell areas matched to 2 decimals. Figure check chart.png: max ≈499,440 km² on June 22 and min ≈5,970 km² on June 11 (table: 499,439.58 and 5,969.56); title, period, labels and legend OK, all elements explained -> PASS. CSV header and 30 rows verified.

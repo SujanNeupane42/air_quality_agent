@@ -1,0 +1,9 @@
+The newest forecast predicts sustained unhealthy air at 65 points, with 13 points expected to remain Unhealthy or worse for the entire 72-hour forecast period (24 consecutive 3-hour steps). The highest concentration predicted during these longest runs is **213.15 µg/m³**. █
+
+Among the 5,922 distinct forecast points in the GEOS-FP machine-learning PM2.5 forecast (model run 2026-10-27), 362 points have at least one value classified as Unhealthy or worse (≥ 55.5 µg/m³). The longest run of consecutive unhealthy values is 24 steps, reached by 13 points. 65 points have at least one run of 8 or more consecutive unhealthy values, which represents at least one full day of sustained unhealthy air. These points are listed in /workspace/sustained.csv. 
+
+The world map (/workspace/map.png) displays the overall highest value predicted for every forecast point.
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+
+Checked: longest runs recomputed using a loop over the 24-step series per point; total points matched distinct coordinates (N = 5,922); max value 213.15 µg/m³ verified as the peak within the 24-step runs; map read back: high-value hotspots correspond to the 13 points with the longest runs.

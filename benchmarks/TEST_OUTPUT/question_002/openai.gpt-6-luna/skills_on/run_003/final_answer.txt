@@ -1,0 +1,8 @@
+Across the 1,456 South Asia land grid cells, April 2020 averaged 37.57 µg/m³ versus 45.64 µg/m³ for the April 2015-2019 baseline. The area-average difference (April 2020 minus baseline) was **-8.07 µg/m³**. The largest drop was in the cell centered at 30.000 N, 75.000 E, reverse-geocoded to Mahi Nangal in Punjab, India: -32.43 µg/m³. The largest increase was +11.53 µg/m³ at 26.500 N, 92.500 E.
+
+These are MERRA-2 CNN daily model estimates; the baseline pools daily means from the five Aprils, and the area averages weight cells by land area (cosine of latitude), not population. Cells were selected by center within the eight named countries. The requested files are /workspace/cells.csv and /workspace/map.png.
+
+RESULT: n_cells=1456; area_mean_apr2020=37.57; area_mean_baseline=45.64; area_mean_difference=-8.07; drop_lat=30.00; drop_lon=75.00; drop_difference=-32.43
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: area means independently recomputed from daily rows and matched to 2 decimals; 1,456 distinct cells with finite values; an independent per-cell query confirmed the largest drop. Figure check /workspace/map.png: minimum about -32.43 at 30.000 N, 75.000 E and maximum about +11.53 at 26.500 N, 92.500 E, both matching the table; title, labels, scale and plotted pattern checked -> PASS.

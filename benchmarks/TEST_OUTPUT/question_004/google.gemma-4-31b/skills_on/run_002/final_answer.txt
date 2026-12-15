@@ -1,0 +1,7 @@
+About **51.47 %** of the world's land area experienced at least one day in 2025 with a daily mean PM2.5 concentration above the US EPA 24-hour standard of 35 /m. 14.19 % of the land area had more than 100 such days. Among the 60,935 land grid cells analyzed, 9 cells were above 35 /m on every one of the 365 days of the year, while 33,926 cells had no such day at all. 14.19 % of the land area had more than 100 such days. This analysis used MERRA-2 CNN daily means (Gupta et al., 2026) on the global land grid (0.5 latitude x 0.625 longitude). Land area shares were calculated as area-weighted means using the cosine of the latitude. The count of days and cell coordinates are provided in /workspace/cells.csv. 
+
+RESULT: n_cells=60935; share_area_any_day=51.47%; share_area_over_100_days=14.19%; n_cells_all_365_days=9; n_cells_no_day=33926
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070)
+
+Checked: Daily counts for 2025T (365 days) computed for all 60,935 land cells; area shares recomputed via sum(weight * mask)/sum(weight) match to 2 decimals; figure /workspace/map.png read back: max values concentrated in South Asia and Africa, min values (0 days) in remote ocean/polar regions; match to table -> PASS.

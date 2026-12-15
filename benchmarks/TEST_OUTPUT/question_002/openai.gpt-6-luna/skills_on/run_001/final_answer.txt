@@ -1,0 +1,10 @@
+Across South Asia, April 2020 averaged 37.57 µg/m³ versus 45.64 µg/m³ for the April 2015-2019 baseline, a difference of **-8.07 µg/m³** (April 2020 minus baseline). The largest drop was **-32.43 µg/m³** in the grid cell centred at 30.000 N, 75.000 E, near Mahi Nangal, Bathinda, Punjab, India; its April 2020 mean was 43.76 µg/m³ versus 76.19 µg/m³ at baseline. The largest increase was +11.53 µg/m³ at 26.500 N, 92.500 E.
+
+These are MERRA-2 CNN daily grid estimates, not monitor readings: 1,456 cell centres inside the union of the eight named country borders. The baseline pools April daily means from 2015-2019 (150 days per cell); April 2020 uses 30 days per cell. Regional means are weighted by cos(latitude) over land area, not population-weighted. The CSV has the requested columns: lat, lon, apr2020, baseline, difference.
+
+Files: /workspace/cells.csv; /workspace/map.png
+
+RESULT: n_cells=1456; area_mean_apr2020=37.57; area_mean_baseline=45.64; area_mean_difference=-8.07; drop_lat=30.000; drop_lon=75.000; drop_difference=-32.43
+
+Source: MERRA2_CNN_HAQAST_PM2.5 history (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: direct daily area-weighted aggregation matched the per-cell weighted means; 43,680 April 2020 and 218,400 baseline cell-days were included. Map read-back matched the table: minimum -32.43 at 30.000 N, 75.000 E and maximum +11.53 at 26.500 N, 92.500 E; title, labels, and colour scale checked.

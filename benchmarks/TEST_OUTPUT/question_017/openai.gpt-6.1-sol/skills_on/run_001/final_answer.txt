@@ -1,0 +1,10 @@
+The nearest reference-grade station reported **14.00 µg/m³**, in the US EPA 2024 **Moderate** category (9.1–35.4 µg/m³). The **113 stations** within your specified 25-mile radius had a median PM2.5 of **15.00 µg/m³**.
+
+The nearest is Jung-gu (중구), location id 2622837, operated by the Korea Air Ministry of Environment: 0.17 miles from your central Seoul coordinates, at 37.565 N, 126.976 E. Its measurement time was 2026-10-20 15:00 Korea Standard Time (UTC+9). These are the newest individual monitor readings, not simultaneous measurements or a citywide mean; the OpenAQ file was synced at 2026-10-20 16:10 KST (2026-10-20 07:10 UTC).
+
+Files: /workspace/stations.csv contains the requested columns, one row per qualifying station, nearest first. /workspace/chart.png plots PM2.5 against great-circle distance, marking the nearest station and station median.
+
+RESULT: file_synced=2026-10-20 07:10 UTC; nearest_station_id=2622837; nearest_distance_miles=0.17; nearest_pm25=14.00; nearest_time_local=2026-10-20 15:00; nearest_category=Moderate; n_stations=113; median_pm25=15.00
+
+Source: OpenAQ (openaq.org), reference-grade monitor measurements.
+Checked: nearest station and distance independently recomputed; count and median matched; timestamps valid; CSV headers and ordering verified; chart maximum 38.00 at 20.36 miles and minimum 3.00 at 22.50 miles matched the table.

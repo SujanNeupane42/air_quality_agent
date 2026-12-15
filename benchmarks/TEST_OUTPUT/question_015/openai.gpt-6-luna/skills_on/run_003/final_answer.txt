@@ -1,0 +1,20 @@
+Among the represented grid cells, **Male** has the largest increase (+28.95 %), while **Los Angeles** is the only city with a decrease (-10.90 %). These are MERRA-2 CNN estimates for individual grid cells, not citywide averages; annual means are computed from daily means for 2000-2025 (365 or 366 UTC days per year).
+
+The 182 annual values in µg/m³ are in /workspace/annual_means.csv, with the requested columns city, year, pm25; the chart is /workspace/chart.png. Changes compare the mean of the five annual means in 2000-2004 with the mean of the five annual means in 2021-2025. Cell centres and great-circle distances from the supplied city points are:
+
+| City | Cell centre (lat, lon) | Distance (miles) | Change | Highest annual-mean year |
+|---|---:|---:|---:|---:|
+| Delhi | 28.500, 77.500 | 19.33 | 1.88 % | 2018 |
+| Beijing | 40.000, 116.250 | 10.65 | 2.35 % | - |
+| Los Angeles | 34.000, -118.125 | 7.69 | -10.90 % | - |
+| Lagos | 6.500, 3.125 | 17.53 | 8.49 % | - |
+| Sao Paulo | -23.500, -46.875 | 15.70 | 0.85 % | - |
+| Jakarta | -6.000, 106.875 | 14.57 | 12.98 % | 2019 |
+| Male | 2.000, 73.750 | 151.23 | 28.95 % | - |
+
+For Male, the containing cell has no land-history data; the table and series use the nearest land cell, 151.23 miles from the supplied point. The exact requested cell list is also in /workspace/cells.csv.
+
+RESULT: delhi_change_percent=1.88; beijing_change_percent=2.35; los_angeles_change_percent=-10.90; lagos_change_percent=8.49; sao_paulo_change_percent=0.85; jakarta_change_percent=12.98; male_change_percent=28.95; male_cell_lat=2.00; male_cell_lon=73.75; male_distance_miles=151.23; delhi_year_max=2018; jakarta_year_max=2019
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026), https://doi.org/10.1002/gdj3.70070, supplied the daily grid-cell estimates and all reported annual means.
+Checked: 182 rows, 7 cities and 26 years per city; every annual mean covers 365 or 366 days. Percent changes recomputed independently from daily history match to 2 decimals. Male's nearest land cell was checked across the land grid. Figure check /workspace/chart.png: max ≈124.36 at Delhi in 2018, min ≈4.36 at Male in 2000 (both match the table); title, period, axes, units and legend checked; all elements explained -> PASS.

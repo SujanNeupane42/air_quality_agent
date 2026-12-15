@@ -1,0 +1,10 @@
+The nearest reference-grade OpenAQ monitor to the supplied central-Seoul point is station 2622837 (중구): **16.00 µg/m³**, in the US EPA 2024 Moderate category (9.1-35.4 µg/m³).
+
+There are 114 reference-grade stations within 25 miles; their median is 14.00 µg/m³. The other 113 readings range from 4.00 to 27.00 µg/m³. Station 2622837 is at 37.565 N, 126.976 E, 0.17 miles from the point; its reading was measured 2026-10-20 11:00 KST (UTC+09:00), about 2 hours before now. These are newest OpenAQ monitor readings from a file synced at 2026-10-20 03:10 UTC.
+
+Files: /workspace/stations.csv and /workspace/chart.png.
+
+RESULT: file_synced=2026-10-20 03:10 UTC; nearest_station_id=2622837; nearest_distance_miles=0.17; nearest_pm25=16.00; nearest_time_local=2026-10-20 11:00; nearest_category=Moderate; n_stations=114; median_pm25=14.00
+
+Source: OpenAQ latest measurements (openaq.org).
+Checked: nearest distance independently recomputed (0.17 miles); median independently matched at 14.00; all 114 stations are within 25 miles and have nonfuture readings 1.99-3.99 hours old; CSV columns and row count verified. Chart read-back: maximum ≈27.00 at 21.10 miles and minimum ≈4.00 at 10.98 miles, matching the table; title, labels, legend and median line checked.

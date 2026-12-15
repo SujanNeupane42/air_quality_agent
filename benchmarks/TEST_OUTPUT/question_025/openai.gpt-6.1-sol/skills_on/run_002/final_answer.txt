@@ -1,0 +1,21 @@
+The newest run peaks at 10:30 Korea Standard Time with **23.25 µg/m³**, and reaches its lowest mean at 16:30 with **16.05 µg/m³**. The peak-to-trough amplitude is **7.20 µg/m³**.
+
+| Step UTC | Step KST (UTC+09:00) | Mean PM2.5 (µg/m³) |
+|---|---|---:|
+| 01:30 | 10:30 | 23.25 |
+| 04:30 | 13:30 | 16.78 |
+| 07:30 | 16:30 | 16.05 |
+| 10:30 | 19:30 | 21.69 |
+| 13:30 | 22:30 | 23.00 |
+| 16:30 | 01:30 | 20.69 |
+| 19:30 | 04:30 | 18.24 |
+| 22:30 | 07:30 | 20.43 |
+
+Following your definition, these are equal-weight means across 624 distinct forecast points inside South Korea’s Natural Earth borders and all three UTC days, 2026-10-19 through 2026-10-21, of model run 2026-10-19—including elapsed forecast steps. Each mean uses 1,872 point-day values; duplicate labels at identical coordinates were counted only once. These are forecast-network statistics, not measurements or land-area-weighted national means. The file was synced at 2026-10-20 00:30 KST (UTC+09:00).
+
+/workspace/cycle.csv contains the eight rows in UTC order with the exact requested columns. /workspace/chart.png charts the cycle in chronological KST order.
+
+RESULT: model_run_date=2026-10-19; n_points=624; peak_step_local=10:30; peak_mean=23.25; trough_step_local=16:30; trough_mean=16.05; amplitude=7.20
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1); Natural Earth country borders.
+Checked: Independent point-first averaging matched every step; 624 points × 24 steps = 14,976 values; CSV headers, row count and UTC order verified. Figure read-back: maximum ≈23.25 at 10:30 and minimum ≈16.05 at 16:30 matched the table; title period, axes, legend and all elements explained—PASS.

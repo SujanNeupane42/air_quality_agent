@@ -1,0 +1,18 @@
+Regional changes diverged: South Asia had the steepest upward OLS trend (**+1.08 µg/m³ per decade**), while the largest 2000-04 to 2021-25 percentage increase was in Amazon (**+31.44 %**); Western Europe had the largest decrease (-8.24 %).
+
+| Region | N cells | OLS slope (µg/m³ per decade) | Change, 2000-04 to 2021-25 |
+|---|---:|---:|---:|
+| South Asia | 1864 | +1.08 | +5.76 % |
+| East Asia | 1807 | -0.28 | +1.23 % |
+| Western Europe | 1813 | -0.39 | -8.24 % |
+| Eastern United States | 1193 | -0.13 | -1.65 % |
+| West Africa | 2020 | -0.19 | -0.91 % |
+| Amazon | 1914 | +0.87 | +31.44 % |
+
+The 156 annual area-weighted means (one row per region and year; columns `region, year, pm25`) are in /workspace/annual_means.csv. The six-region trend summary is in /workspace/trends.csv. These are MERRA-2 CNN daily grid-cell estimates for 2000-2025, aggregated over the specified boxes using cell centres within the inclusive bounds and area weights proportional to cos(latitude); the means describe land area, not population-weighted exposure. N is the number of grid cells with data in each box. Slopes are OLS fits to the 26 annual means; percentage change compares the mean of the five annual means in 2021-2025 with the corresponding mean in 2000-2004.
+
+RESULT: south_asia_slope=1.08; east_asia_slope=-0.28; western_europe_slope=-0.39; eastern_us_slope=-0.13; west_africa_slope=-0.19; amazon_slope=0.87; south_asia_change_percent=5.76%; east_asia_change_percent=1.23%
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070) produced the annual means and trends.
+
+Checked: annual means recomputed from daily area-weighted means (maximum difference 0.00 µg/m³ at 2 decimals); OLS slopes and period changes independently recomputed from that route; 156 annual rows, 26 years per region, and 365/366 days per year. Figure check /workspace/chart.png: image max ≈48.5 in South Asia in 2018 and min ≈5.4 in Eastern United States in 2013, matching the table (48.50, 5.40); title, axes, legend and weighting note checked -> PASS.

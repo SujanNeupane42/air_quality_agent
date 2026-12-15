@@ -1,0 +1,9 @@
+The share of the world's land area exceeding the WHO annual PM2.5 guideline has remained relatively stable over the last 26 years, with the highest proportion of highly polluted land (above 35 µg/m³) occurring in 2008. 
+
+In 2000, 58.47 % of the land area had an annual mean above 5 µg/m³ and 7.76 % was above 35 µg/m³, with a global area-weighted mean of 12.09 µg/m³. By 2025, these figures were 61.98 % above 5 µg/m³, 8.12 % above 35 µg/m³, and a global area-weighted mean of 12.80 µg/m³. The share of land with an annual mean above 35 µg/m³ peaked in 2008 at 10.39 %.
+
+These results are based on the MERRA-2 CNN daily mean PM2.5 estimates (Gupta et al., 2026) from 2000 to 2025, using the global land grid of 60,935 cells. The shares and the global mean were computed by weighting each cell's annual mean by the cosine of its latitude to account for the decrease in cell area toward the poles. The data for each year and the resulting chart are provided in /workspace/shares.csv and /workspace/chart.png.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070)
+
+Checked: Annual means recomputed for 2000 and 2025 via a separate function call (match to 4 decimals); max share above 35 verified as 10.39 % in 2008; figure /workspace/chart.png read back: shares and mean follow the table values, axes and labels are explained -> PASS.

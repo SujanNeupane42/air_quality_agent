@@ -1,0 +1,39 @@
+January is the most common peak month: **2,405 cells (21.58 %)**. September is second, with 1,553 cells (13.94 %). These are the most frequent cell-level peaks—not the peak of a box-wide average.
+
+Following your definition, each cell’s peak is the calendar month with the highest mean of all its daily PM2.5 estimates over 2000–2025. The MERRA-2 CNN box contains 11,143 land cells, selected by centres within 35° S–40° N, 20° W–60° E, with edges included (136 cells on an edge). Shares count cells equally, not land area; all land within the box is included, even outside Africa and the Middle East. There were no tied peaks.
+
+| Peak month | Cells | Share of box cells |
+|---|---:|---:|
+| 1 — January | 2,405 | 21.58 % |
+| 2 — February | 472 | 4.24 % |
+| 3 — March | 1,237 | 11.10 % |
+| 4 — April | 992 | 8.90 % |
+| 5 — May | 1,135 | 10.19 % |
+| 6 — June | 214 | 1.92 % |
+| 7 — July | 974 | 8.74 % |
+| 8 — August | 1,026 | 9.21 % |
+| 9 — September | 1,553 | 13.94 % |
+| 10 — October | 258 | 2.32 % |
+| 11 — November | 307 | 2.76 % |
+| 12 — December | 570 | 5.12 % |
+
+Using your supplied city coordinates, the containing cells have these peaks. Concentrations are modelled peak-month means in µg/m³, not monitor readings.
+
+| Place | Cell-centre lat | Cell-centre lon | Peak month | Peak mean (µg/m³) |
+|---|---:|---:|---|---:|
+| Kano, Nigeria | 12.000 | 8.750 | 4 — April | 45.98 |
+| Johannesburg, South Africa | -26.000 | 28.125 | 7 — July | 42.87 |
+| Cairo, Egypt | 30.000 | 31.250 | 1 — January | 66.72 |
+| Riyadh, Saudi Arabia | 24.500 | 46.875 | 2 — February | 55.15 |
+
+Across the mapped cells, peak-month means range from 2.22 µg/m³ at 22.000 S, 55.625 E to 122.97 µg/m³ at 4.000 N, 26.250 E; both peak in January. Each grid estimate represents the whole cell and its surroundings.
+
+Files written with the requested names and columns:
+- /workspace/cells.csv
+- /workspace/peak_months.csv
+- /workspace/map.png
+
+RESULT: n_cells=11143; most_common_month=1; most_common_share=21.58; second_month=9; second_share=13.94; kano_peak_month=4; johannesburg_peak_month=7; cairo_peak_month=1; riyadh_peak_month=2
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070), for all monthly means, peak months and counts.
+Checked: independent sum/count aggregation and SQL ranking reproduced every monthly count; 9,497 days per cell and 12 months per cell; CSV headers and row counts verified. Map city peaks matched the table; figure bars showed January maximum 2,405 and June minimum 214; labels and legend passed.

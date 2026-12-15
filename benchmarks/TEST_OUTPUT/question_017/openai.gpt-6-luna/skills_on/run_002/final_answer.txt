@@ -1,0 +1,10 @@
+The nearest reference-grade reading is **16.00 µg/m³**, in the US EPA 2024 Moderate category. There are 114 reference-grade stations within 25 miles; their median reading is 14.00 µg/m³.
+
+For the supplied central Seoul point (37.5665 N, 126.9780 E), the nearest is station 2622837 (Korea Air Ministry of Environment), at 37.564639 N, 126.975961 E, 0.17 miles away. It measured 16.00 µg/m³ at 2026-10-20 11:00 Korea Standard Time (UTC+9), two hours before the stated current time. Moderate is 9.1-35.4 µg/m³. These are newest station readings, not an area-wide average; the file was synced 2026-10-20 03:10 UTC.
+
+Files: /workspace/stations.csv and /workspace/chart.png
+
+RESULT: file_synced=2026-10-20 03:10 UTC; nearest_station_id=2622837; nearest_distance_miles=0.17; nearest_pm25=16.00; nearest_time_local=2026-10-20 11:00; nearest_category=Moderate; n_stations=114; median_pm25=14.00
+
+Source: OpenAQ newest reference-station PM2.5 measurements (openaq.org), synced 2026-10-20 03:10 UTC.
+Checked: independently sorted reference-station distances and recomputed the within-25-mile count and median; nearest reading is two hours old. Chart check: max 27.00 at 21.10 miles and min 4.00 at 10.98 miles match the plotted station data; title, axes, legend and sync note are present.

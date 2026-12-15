@@ -1,0 +1,8 @@
+The land-area share above 35 µg/m³ was highest in **2008, at 10.39 %**. The requested year-by-year shares and area-weighted global means are in /workspace/shares.csv, with the chart in /workspace/chart.png.
+
+For 2000 to 2025, these are annual means of MERRA-2 CNN daily grid-cell estimates across 60,935 land cells per year. I applied the question's strict-above thresholds to each cell's annual mean, weighted cell areas proportional to cos(latitude), and calculated the global mean with the same area weights; this is land-area coverage, not population-weighted exposure. The share above 5 µg/m³ uses the WHO 2021 annual guideline. The global mean was 12.09 µg/m³ in 2000 and 12.80 µg/m³ in 2025.
+
+RESULT: share_above_5_2000=58.47%; share_above_5_2025=61.98%; share_above_35_2000=7.76%; share_above_35_2025=8.12%; year_max_share_above_35=2008; max_share_above_35=10.39%; global_mean_2000=12.09; global_mean_2025=12.80
+
+Source: MERRA-2 CNN daily means, MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: 26 years and 60,935 cells per year; 2008 maximum independently recomputed from daily rows (10.39 %, match); CSV headers and 2000/2025 rows verified; chart read back: shares peak at 66.28 % (2024) and 10.39 % (2008), lows 58.47 % (2000) and 7.71 % (2020); mean peaks at about 13.68 µg/m³ (2008) and bottoms at 12.09 µg/m³ (2000), matching the table.

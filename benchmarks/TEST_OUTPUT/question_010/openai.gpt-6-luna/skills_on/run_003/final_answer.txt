@@ -1,0 +1,9 @@
+The land-area-weighted global mean increased from 12.74 µg/m³ in 2000-2004 to 13.28 µg/m³ in 2021-2025, a **4.20% increase** overall. Change varied by location: 33,446 of the 60,935 land cells worsened and 27,489 improved.
+
+Each cell's values are five-year means of MERRA-2 CNN daily grid estimates; change is (late - early) / early × 100. The global means weight cells by cos(latitude), so they represent land area, not population-weighted exposure. The largest increase was **+211.50%** in the cell centred at 44.500 N, 113.750 W (Lemhi County, Idaho); the largest decrease was **-66.33%** at 64.000 N, 170.625 E (Chukotka, Russia). The map's color scale is capped at +/-61.08%, so more extreme changes are saturated.
+
+The per-cell table is /workspace/cells.csv (columns: lat, lon, early, late, change_percent); the world map is /workspace/map.png.
+
+RESULT: n_cells=60935; global_early=12.74; global_late=13.28; global_change_percent=4.20%
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: global means and percent change recomputed directly from daily values and matched the cell-weighted route; 60,935 unique cells and CSV columns verified. map.png read back: strongest red in the western US and strongest blue in far eastern Russia, consistent with the table extrema (Idaho +211.50%; Chukotka -66.33%); color clipping, title, labels and legend checked.

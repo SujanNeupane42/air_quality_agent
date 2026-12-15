@@ -1,0 +1,12 @@
+Across 2,098 matched reference-grade stations, the forecast was typically higher: median forecast minus measured was **+2.14 µg/m³**. Pearson’s r was 0.47 (p = 1.71 × 10⁻¹¹⁶), indicating moderate association but substantial scatter around the 1:1 line.
+
+The comparison follows your pairing definition exactly: nearest distinct forecast point within 0.50 mile, nearest forecast step within 1.50 hours, and the mean of equally near steps. Of 2,654 reference stations, 556 lacked a qualifying nearby point; none of the spatially matched stations lacked a qualifying time step. The 2,098 pairs span 46 countries; 1,310 pairs average two equally near steps.
+
+Measurements cover 2026-10-20 04:00–07:00 UTC, paired with forecast steps at 04:30–07:30 UTC from the 2026-10-19 model run. The OpenAQ file was synced at 2026-10-20 07:10 UTC; its sync is more than two hours behind, so these are the newest available readings, not live measurements. The forecast file was synced at 2026-10-19 15:30 UTC. This is a snapshot comparison of generally hourly measurements with 3-hour model output—not a forecast validation or an isolated estimate of model error.
+
+Files: /workspace/pairs.csv contains the exact requested columns and one row per pair; /workspace/chart.png plots all pairs on matching logarithmic axes with the 1:1 line.
+
+RESULT: file_synced=2026-10-20 07:10 UTC; model_run_date=2026-10-19; n_pairs=2098; median_difference=2.14; pearson_r=0.47
+
+Source: Measurements—OpenAQ (openaq.org); forecast—NASA GSFC AERONET GEOS-FP machine-learning PM2.5 forecast, Seo et al. (2026), https://doi.org/10.1038/s41612-026-01437-1.
+Checked: All-point haversine matching and independent SQL temporal pairing agree; median and r independently recomputed; CSV headers and 2,098 unique station rows verified. Chart read back: forecast max 115.74 and min 1.28 µg/m³, measured max 138.00 and min 0.10 µg/m³, matching the table; labels and 1:1 line passed.

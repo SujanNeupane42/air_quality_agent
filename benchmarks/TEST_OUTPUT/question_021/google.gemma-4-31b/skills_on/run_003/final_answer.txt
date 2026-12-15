@@ -1,0 +1,12 @@
+Seoul has the highest median PM2.5 among the cities with available reference-grade monitors. 
+
+- Seoul: 114 stations, median **17.00 µg/m³**
+- Bangkok: 71 stations, median 15.10 µg/m³
+- Busan: 34 stations, median 11.00 µg/m³
+- Chicago: 13 stations, median 3.70 µg/m³
+- Rio de Janeiro: 19 stations, median 3.10 µg/m³
+- Mexico City: no stations
+
+These values are medians from OpenAQ reference-grade stations within 25 miles of the specified coordinates for each city, using measurements synced on 2026-10-26 23:10 UTC.
+
+RESULT: file_synced=2026-10-26 23:10 UTC; seoul_n=114; seoul_median=17.00; busan_n=34; busan_median=11.00; bangkok_n=71; bangkok_median=15.10; chicago_n=13; chicago_median=3.70; mexico_city_n=0; mexico_city_median=nan; rio_de_janeiro_n=19; rio_de_janeiro_median=3.10; highest_city=Seoul

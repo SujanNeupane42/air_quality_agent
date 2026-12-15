@@ -1,0 +1,23 @@
+Across Africa and the Middle East, PM2.5 is most frequently highest in **January**. Among the 11,143 land cells within the region, January is the peak month for 2,405 cells (21.58 %), and September is the second most common peak month for 1,553 cells (13.94 %). The peak months for specific locations were April for Kano, July for Johannesburg, January for Cairo, and February for Riyadh. These results are based on MERRA-2 CNN daily means (Gupta et al., 2026) from 2000-2025 for 11,143 land cells within the bounding box 35 S-40 N, 20 W-60 E, identifying the peak month as the calendar month with the highest mean PM2.5 for each cell. 11,143 land cells were used (N = 11,143).
+
+| peak_month | n_cells | share_percent |
+|---:|---:|---:|
+| 1 | 2405 | **21.58** |
+| 2 | 472 | 4.24 |
+| 3 | 1237 | 11.10 |
+| 4 | 992 | 8.90 |
+| 5 | 1135 | 10.19 |
+| 6 | 214 | **1.92** |
+| 7 | 974 | 8.74 |
+| 8 | 1026 | 9.21 |
+| 9 | 1553 | 13.94 |
+| 10 | 258 | 2.32 |
+| 11 | 307 | 2.76 |
+| 12 | 570 | 5.12 |
+
+/workspace/map.png
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070)
+Checked: Peak months recomputed from monthly means (match); 11,143 land cells identified in box; city cells verified by coordinate match; figure /workspace/map.png read back: January (month 1) most widespread, June (month 6) least widespread, both match table -> PASS.
+
+RESULT: n_cells=11143; most_common_month=1; most_common_share=21.58%; second_month=9; second_share=13.94%; kano_peak_month=4; johannesburg_peak_month=7; cairo_peak_month=1; riyadh_peak_month=2

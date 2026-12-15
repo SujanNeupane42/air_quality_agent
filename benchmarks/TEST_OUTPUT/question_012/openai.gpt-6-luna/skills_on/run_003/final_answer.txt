@@ -1,0 +1,31 @@
+Delhi's hazardous-day count rose from **32** in 2015 to **49** in 2025, while its combined Unhealthy-or-worse share went from **77.53 %** to **66.58 %**.
+
+For the supplied coordinates, geocoding resolved the places as Delhi, Beijing, and Los Angeles. These are MERRA-2 CNN model estimates for their containing grid cells (centres: Delhi 28.500 N, 77.500 E; Beijing 40.000 N, 116.250 E; Los Angeles 34.000 N, 118.125 W), not monitor readings. Each value is a UTC daily mean; N = 365 days per city-year. I truncated each daily concentration to one decimal before applying the 2024 EPA PM2.5 categories; Unhealthy or worse combines Unhealthy, Very Unhealthy, and Hazardous.
+
+| City | Category | 2015 days (percent) | 2025 days (percent) |
+|---|---|---:|---:|
+| Delhi | Good | 0 (0.00 %) | 0 (0.00 %) |
+| Delhi | Moderate | 25 (6.85 %) | 67 (18.36 %) |
+| Delhi | Unhealthy for Sensitive Groups | 57 (15.62 %) | 55 (15.07 %) |
+| Delhi | Unhealthy | 163 (44.66 %) | 116 (31.78 %) |
+| Delhi | Very Unhealthy | 88 (24.11 %) | 78 (21.37 %) |
+| Delhi | Hazardous | 32 (8.77 %) | 49 (13.42 %) |
+| Beijing | Good | 0 (0.00 %) | 0 (0.00 %) |
+| Beijing | Moderate | 106 (29.04 %) | 130 (35.62 %) |
+| Beijing | Unhealthy for Sensitive Groups | 110 (30.14 %) | 124 (33.97 %) |
+| Beijing | Unhealthy | 129 (35.34 %) | 102 (27.95 %) |
+| Beijing | Very Unhealthy | 20 (5.48 %) | 9 (2.47 %) |
+| Beijing | Hazardous | 0 (0.00 %) | 0 (0.00 %) |
+| Los Angeles | Good | 88 (24.11 %) | 83 (22.74 %) |
+| Los Angeles | Moderate | 277 (75.89 %) | 281 (76.99 %) |
+| Los Angeles | Unhealthy for Sensitive Groups | 0 (0.00 %) | 1 (0.27 %) |
+| Los Angeles | Unhealthy | 0 (0.00 %) | 0 (0.00 %) |
+| Los Angeles | Very Unhealthy | 0 (0.00 %) | 0 (0.00 %) |
+| Los Angeles | Hazardous | 0 (0.00 %) | 0 (0.00 %) |
+
+Files: /workspace/categories.csv and /workspace/chart.png.
+
+RESULT: delhi_2015_hazardous_days=32; delhi_2025_hazardous_days=49; delhi_2015_unhealthy_or_worse_percent=77.53%; delhi_2025_unhealthy_or_worse_percent=66.58%; beijing_2015_unhealthy_or_worse_percent=40.82%; beijing_2025_unhealthy_or_worse_percent=30.41%; los_angeles_2015_good_percent=24.11%; los_angeles_2025_good_percent=22.74%
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: 365 days per city-year; an independent SQL re-count matched the headline category totals. Figure check: Delhi's largest segment was Unhealthy, 163 days in 2015, and its Good segment was 0; Beijing's largest was Moderate, 130 days in 2025, and Good and Hazardous were 0; Los Angeles' largest was Moderate, 281 days in 2025, and several categories were 0. All match the table; title, axes, legend, and annotations are readable and explained.

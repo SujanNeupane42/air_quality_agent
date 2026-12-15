@@ -1,0 +1,7 @@
+The short-range reference-grade network shows a mean absolute PM2.5 difference of **3.60 µg/m³** and a positive station-to-neighbour correlation (Pearson's r = 0.68). The file contained 2,700 reference-grade stations; 1,518 stations had a nearest other reference-grade station within 10 miles. These are directed selections, one per station with a qualifying neighbour, so reciprocal selections can both appear. Each value is that station's newest reading at the sync time, and paired readings are not necessarily simultaneous.
+
+The mean absolute difference was lowest in the 0-1 mile bin (2.67 µg/m³) and highest in the 5-6 mile bin (4.57 µg/m³). The chart shows the mean and pair count for every 1-mile bin. Pair records are in /workspace/pairs.csv; the chart is /workspace/chart.png. These are OpenAQ monitor measurements, synced 2026-10-20 03:10 UTC; distances use great-circle miles.
+
+Source: OpenAQ measurements (openaq.org).
+Checked: the all-station haversine recomputation matched all 1,518 nearest-neighbour selections; the mean recomputed directly and from distance bins matched, as did Pearson's r via a second calculation. Figure check chart.png: maximum ≈4.57 µg/m³ in 5-6 miles and minimum ≈2.67 µg/m³ in 0-1 mile (both match the bin table); title, axes, counts and source note checked -> PASS.
+RESULT: file_synced=2026-10-20 03:10 UTC; n_stations=2700; n_pairs=1518; mean_abs_difference=3.60; pearson_r=0.68

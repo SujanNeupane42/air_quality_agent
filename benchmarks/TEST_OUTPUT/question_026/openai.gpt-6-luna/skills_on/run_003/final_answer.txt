@@ -1,0 +1,8 @@
+Across the box, the mean forecast change was **+2.99 µg/m³** from day 1 to day 3. Of 956 distinct forecast points, 313 rose by more than 20% and 74 fell by more than 20%, using the requested 1.2× and 0.8× thresholds.
+
+These are model forecasts at fixed points, not monitor readings: the newest GEOS-FP ML run is 2026-10-19 (file synced 2026-10-19 15:30 UTC). I used the inclusive box bounds, averaged the eight 3-hour values for each UTC day, and collapsed repeated labels at the same coordinates and time before averaging. Day 1 is 2026-10-19 and day 3 is 2026-10-21. The per-point day means and changes are in /workspace/points.csv; the map is /workspace/map.png.
+
+RESULT: model_run_date=2026-10-19; n_points=956; n_rise=313; n_fall=74; mean_change=2.99
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+Checked: 956 points and the requested CSV columns verified; mean change recomputed as mean(day 3) minus mean(day 1) = 2.9853 µg/m³, matching the mean of point changes. Map read-back: minimum ≈-55.53 µg/m³ at 14.900 N, 5.260 E and maximum ≈44.60 µg/m³ at 13.583 N, 2.417 W, matching the table; period, labels, legend and color scale checked.

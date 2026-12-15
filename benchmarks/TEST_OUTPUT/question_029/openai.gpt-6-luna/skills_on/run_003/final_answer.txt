@@ -1,0 +1,13 @@
+Seoul’s nearest reference monitor reported **16.00 µg/m³**; the forecast point’s October 20 mean is **33.01 µg/m³**. Both dates are 2026-10-20 UTC, so each has the same historical comparison: 20.79 µg/m³ in 2025 and a 35.90 µg/m³ mean across 2000-2025.
+
+The OpenAQ reference-grade station 중구 (Korea Air Ministry of Environment), 0.17 miles from the supplied city point at 37.565 N, 126.976 E, measured 16.00 µg/m³ at 02:00 UTC (11:00 +09:00) on 2026-10-20, about 3h24 ago. There were 113 other reference monitors within 25 miles, 1.07-24.68 miles away. The latest file synced at 2026-10-20 03:10 UTC, 2.2 hours before the stated current time, so readings may lag.
+
+The day-2 value is the mean of all 8 forecast steps on the UTC day 2026-10-20 (01:30-22:30 UTC), from the forecast point at 37.567 N, 126.978 E, 0.003 miles from the city point; model run 2026-10-19, file synced 2026-10-19 15:30 UTC. The history values are MERRA-2 CNN daily means for the grid cell centred at 37.500 N, 126.875 E (N = 26 years). The current station reading is below both the 2025 value and the historical mean; the day-2 forecast mean is below the historical mean but above the 2025 value. These differ in spatial support and method: a station reading, an 8-step forecast-point mean, and daily grid-cell estimates are not directly interchangeable, nor does their difference measure forecast error.
+
+Files: /workspace/history.csv (26 rows; columns year, now_date_pm25, day2_date_pm25) and /workspace/chart.png.
+
+RESULT: file_synced=2026-10-20 03:10 UTC; model_run_date=2026-10-19; now_pm25=16.00; now_date=2026-10-20; now_2025=20.79; now_mean_2000_2025=35.90; day2_mean=33.01; day2_date=2026-10-20; day2_2025=20.79; day2_mean_2000_2025=35.90
+
+Source: OpenAQ measurement 16.00 µg/m³ (openaq.org); GEOS-FP ML forecast 33.01 µg/m³ (NASA GSFC AERONET; Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1); MERRA2_CNN_HAQAST_PM2.5 historical values 20.79 and 35.90 µg/m³ (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+
+Checked: forecast mean recomputed from the 8 values (same to 2 decimals); nearest station independently confirmed; 26 historical daily values and the 2025 value and mean matched a second aggregate; CSV shape and headers verified; chart read back: both panels max ≈68.6 in 2015 and min ≈6.6 in 2024, matching the table (68.63, 6.61); title, labels, legends and annotations OK -> PASS.

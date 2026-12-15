@@ -1,0 +1,7 @@
+Across the forecast points in the box 35°S-38°N, 18°W-52°E, PM2.5 is forecast to increase slightly on average, although a significant number of points show contrasting trends. Out of 956 forecast points, 269 experienced a rise in PM2.5 (more than 20% increase) and 104 experienced a fall (more than 20% decrease), with a mean change of **0.84 µg/m³**. These values are based on the GEOS-FP machine-learning forecast from the model run of 2026-10-27, comparing the mean of the 8 forecast steps on Day 1 (2026-10-27) to the mean on Day 3 (2026-10-29). The change for each point is detailed in /workspace/points.csv and visualized in /workspace/map.png.  
+
+RESULT: model_run_date=2026-10-27; n_points=956; n_rise=269; n_fall=104; mean_change=0.84
+
+Source: the forecast is the GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+
+Checked: n_points, n_rise, and n_fall re-verified from the results table; mean_change re-computed (0.8386 rounds to 0.84); figure /workspace/map.png read back: max change ≈ 33.43, min change ≈ -32.77, extent and labels match the request -> PASS.

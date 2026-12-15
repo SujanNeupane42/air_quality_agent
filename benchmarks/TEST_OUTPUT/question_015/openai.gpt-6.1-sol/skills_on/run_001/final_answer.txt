@@ -1,0 +1,46 @@
+Los Angeles was the only series to decrease, by **10.90 %**; the other six increased. The largest increase, **28.95 %**, belongs to Male’s distant land-cell proxy—not a local estimate for Male.
+
+### Cells used
+
+Your supplied city coordinates were used exactly, rather than the geocoded city centres. Distances are great-circle distances from those points to the cell centres.
+
+| City | Cell latitude | Cell longitude | Distance (miles) |
+|---|---:|---:|---:|
+| Delhi | 28.500 | 77.500 | 19.33 |
+| Beijing | 40.000 | 116.250 | 10.65 |
+| Los Angeles | 34.000 | -118.125 | 7.69 |
+| Lagos | 6.500 | 3.125 | 17.53 |
+| Sao Paulo | -23.500 | -46.875 | 15.70 |
+| Jakarta | -6.000 | 106.875 | 14.57 |
+| Male | 2.000 | 73.750 | 151.23 |
+
+The first six cities use their containing grid cells. Male, Maldives, has no land cell in the archive at its supplied point, and none in the eight neighbouring cells. Its series therefore uses the nearest available land cell, centred at 2.000 N, 73.750 E, 151.23 miles away; it should not be interpreted as Male’s own historical PM2.5.
+
+### Long-term change
+
+Following your definition, each period value below is the equally weighted mean of its five annual means. Percent change is `(2021–2025 mean / 2000–2004 mean − 1) × 100`.
+
+| City | 2000–2004 mean (µg/m³) | 2021–2025 mean (µg/m³) | Change |
+|---|---:|---:|---:|
+| Delhi | 111.02 | 113.10 | +1.88 % |
+| Beijing | 50.84 | 52.04 | +2.35 % |
+| Los Angeles | 14.88 | 13.26 | -10.90 % |
+| Lagos | 18.76 | 20.36 | +8.49 % |
+| Sao Paulo | 17.86 | 18.01 | +0.85 % |
+| Jakarta | 28.65 | 32.37 | +12.98 % |
+| Male — proxy | 5.41 | 6.98 | +28.95 % |
+
+Delhi’s highest annual mean was 124.36 µg/m³ in 2018. Jakarta’s was 40.81 µg/m³ in 2019.
+
+These are MERRA-2 CNN grid-cell model estimates, not monitor measurements. Each annual mean weights all daily UTC means equally; each series contains N = 9,497 days and N = 26 years over 2000-01-01–2025-12-31. Grid-cell averages describe the city point and its surrounding cell, not variation within the city.
+
+### Files
+
+- /workspace/annual_means.csv — all 182 city-year annual means, with exactly `city, year, pm25`; concentrations retain full precision in µg/m³.
+- /workspace/cells.csv — 7 rows with exactly `city, cell_lat, cell_lon, distance_miles`.
+- /workspace/chart.png — all seven annual series on a shared, explicitly labelled logarithmic concentration axis.
+
+RESULT: delhi_change_percent=1.88; beijing_change_percent=2.35; los_angeles_change_percent=-10.90; lagos_change_percent=8.49; sao_paulo_change_percent=0.85; jakarta_change_percent=12.98; male_change_percent=28.95; male_cell_lat=2.00; male_cell_lon=73.75; male_distance_miles=151.23; delhi_year_max=2018; jakarta_year_max=2019
+
+Source: Annual means, changes and peak years from MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: All 182 annual means independently recomputed from monthly daily-value totals, with exact agreement; changes and peak years matched; distances checked independently; CSV headers, city spellings and row counts verified. Chart read back: maximum 124.36 in Delhi in 2018 and minimum 4.36 for Male’s proxy in 2000 matched the table; labels, legend and all seven series passed.

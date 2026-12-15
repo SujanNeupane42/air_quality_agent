@@ -1,0 +1,9 @@
+The day-2 forecast mean was highest for Niger (NE), **113.93 µg/m³** (N = 7 forecast points), and lowest for Morocco (MA), **9.00 µg/m³** (N = 41); **34 countries** met the at-least-5-point rule. These are model forecasts for 2026-10-20 UTC from the 2026-10-19 run, synced 2026-10-19 15:30 UTC—not monitor readings. Each distinct point's value is the mean of its eight 3-hour steps, and each country value is the unweighted mean across its points. Countries were selected using Natural Earth Africa borders and valid ISO two-letter codes; duplicate labels at identical coordinates were treated as one point.
+
+Files: /workspace/countries.csv (columns: iso, n_points, day2_mean) and /workspace/chart.png.
+
+RESULT: model_run_date=2026-10-19; n_countries=34; top_iso=NE; top_day2_mean=113.93; lowest_iso=MA; lowest_day2_mean=9.00
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1); run 2026-10-19, synced 2026-10-19 15:30 UTC.
+
+Checked: top and lowest values independently recomputed by sum/count (match); CSV headers, 34 ranked rows, and minimum N = 5 verified; chart.png read back, highest ≈113.9 at NE and lowest ≈9.0 at MA (matching table), with title, axes, and legend OK.

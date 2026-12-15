@@ -1,0 +1,29 @@
+Among the 2,654 reporting reference-grade stations, Asia had the highest continental median at **10.00 µg/m³**. Most stations fell in the Good or Moderate US EPA categories; none fell in Hazardous.
+
+Category counts, using the US EPA 2024 scale after truncating concentrations to one decimal:
+- Good: 1,569
+- Moderate: 1,067
+- Unhealthy for Sensitive Groups: 14
+- Unhealthy: 3
+- Very Unhealthy: 1
+- Hazardous: 0
+
+| Continent | Stations | Median PM2.5 (µg/m³) |
+|---|---:|---:|
+| Asia | 831 | **10.00** |
+| Africa | 44 | 9.00 |
+| Europe | 804 | 8.70 |
+| North America | 918 | 5.90 |
+| Oceania | 30 | 5.00 |
+| South America | 26 | **4.65** |
+
+These are network medians, not continent-wide exposure estimates. Following your definition, continents were assigned by country code using the largest Natural Earth record where codes repeat; one station with code -99 was plotted and included in category counts but assigned no continent. All six listed continents have at least 10 stations.
+
+The map includes every reference-grade station in the OpenAQ snapshot synced at 2026-10-20 07:10 UTC, with measurements from 2026-10-20 04:00–07:00 UTC across 50 identified country codes plus -99. The lowest reading rounded to 0.00 µg/m³ at 24.034 N, 104.645 W; the highest was 138.00 µg/m³ at 19.073 N, 72.883 E. These are newest monitor readings, generally hourly, not 24-hour means; unmonitored areas are not evidence of clean air.
+
+Files: /workspace/map.png; /workspace/categories.csv; /workspace/continents.csv.
+
+RESULT: file_synced=2026-10-20 07:10 UTC; n_stations=2654; n_good=1569; n_moderate=1067; n_unhealthy_for_sensitive_groups=14; n_unhealthy=3; n_very_unhealthy=1; n_hazardous=0; top_continent=Asia; top_continent_median=10.00
+
+Source: OpenAQ (openaq.org) for all PM2.5 readings, counts and medians; Natural Earth for country-code continent assignments.
+Checked: Station totals, category counts and continental medians independently recomputed; timestamps and coordinates valid; CSV names, headers and rows exact; map read back with minimum ≈0.00 and maximum ≈138.00 µg/m³ matching the table.

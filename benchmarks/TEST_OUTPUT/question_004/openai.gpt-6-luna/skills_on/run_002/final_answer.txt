@@ -1,0 +1,7 @@
+In 2025, **51.47 % of global land area** had at least one day with a daily mean above the US EPA 24-hour PM2.5 standard of 35 µg/m³; 14.19 % had more than 100 such days. Of 60,935 land grid cells, 9 were above the threshold on all 365 days, and 33,926 had no such day.
+
+These are MERRA-2 CNN model-estimated daily means for 2025 UTC days, applying the question's strict above-35 definition. Land-area shares are weighted by cell area (proportional to cos(latitude)), not population. The CSV has one row per land cell with the requested columns; the map shows the global count pattern. Files: /workspace/cells.csv and /workspace/map.png.
+
+RESULT: n_cells=60935; share_area_any_day=51.47%; share_area_over_100_days=14.19%; n_cells_all_365_days=9; n_cells_no_day=33926
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: 2025 counts recomputed independently in DuckDB; 60,935 cells each had 365 days, and weighted shares and counts matched. Figure check /workspace/map.png: max 365 at 0.500 N, 33.750 E and min 0 at 40.500 S, 148.750 E, matching the table; title, period, labels, color scale and legend checked.

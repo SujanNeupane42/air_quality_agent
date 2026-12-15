@@ -1,0 +1,26 @@
+The Amazon had the largest increase, **31.44 %**, between the five-year averages for 2000–2004 and 2021–2025; Western Europe had the largest decrease, **8.24 %**. The full-period OLS trends indicate a significant increase in the Amazon and decrease in Western Europe; the other four trends are not statistically significant.
+
+All concentrations below are PM2.5 in µg/m³; slopes and their 95 % confidence intervals are in µg/m³ per decade.
+
+| Region | N cells | 2000–2004 mean | 2021–2025 mean | OLS slope | 95 % CI | Change |
+|---|---:|---:|---:|---:|---:|---:|
+| South Asia | 1864 | 40.66 | 43.00 | +1.08 | −0.09 to +2.24 | +5.76 % |
+| East Asia | 1807 | 30.21 | 30.58 | −0.28 | −1.35 to +0.80 | +1.23 % |
+| Western Europe | 1813 | 8.17 | 7.49 | −0.39 | −0.61 to −0.16 | −8.24 % |
+| Eastern United States | 1193 | 6.29 | 6.19 | −0.13 | −0.32 to +0.05 | −1.65 % |
+| West Africa | 2020 | 24.29 | 24.07 | −0.19 | −0.65 to +0.28 | −0.91 % |
+| Amazon | 1914 | 6.55 | 8.61 | +0.87 | +0.29 to +1.45 | +31.44 % |
+
+East Asia illustrates why the two measures differ: annual PM2.5 rose to a peak in 2007 and then declined, yielding a negative full-period slope despite a slightly higher final five-year average.
+
+These are MERRA-2 CNN model estimates, not monitor measurements, for your exact coordinate boxes. Grid-cell centres inside the boxes, including edges, were selected on the 0.5° × 0.625° grid and weighted by cos(latitude); all UTC daily means within each year received equal weight. Cells with any land were included, including coastal cells, so these are land-grid-area statistics rather than population-weighted exposure. Edge-cell counts, in table order, are 112, 127, 109, 107, 146 and 154. Each trend uses N = 26 annual means; the percentage changes use the arithmetic mean of the five annual means in each specified period, exactly as requested.
+
+Files:
+- /workspace/annual_means.csv — all 156 region-year means, with columns region, year, pm25.
+- /workspace/trends.csv — 6 rows, with columns region, n_cells, slope_per_decade, change_percent.
+- /workspace/chart.png — the six annual series on a shared concentration scale.
+
+RESULT: south_asia_slope=1.08; east_asia_slope=-0.28; western_europe_slope=-0.39; eastern_us_slope=-0.13; west_africa_slope=-0.19; amazon_slope=0.87; south_asia_change_percent=5.76; east_asia_change_percent=1.23
+
+Source: All means, trends and changes use MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: Annual means independently recomputed from per-cell annual means; slopes and changes independently recalculated, matching to 2 decimals. Counts reconcile to 9,497 days per cell and 156 region-years; CSV read-back confirms exact headers, region names and row counts. Chart read-back confirms all six series’ peaks and troughs, including South Asia’s 48.50 in 2018 and the Eastern United States’ 5.40 in 2013, match the table.

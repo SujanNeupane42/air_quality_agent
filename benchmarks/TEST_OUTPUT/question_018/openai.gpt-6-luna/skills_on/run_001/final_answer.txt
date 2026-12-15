@@ -1,0 +1,8 @@
+Taiwan (TW) had the highest country median, **17.50 µg/m³**; Finland (FI) had the lowest, **2.62 µg/m³**. Of 2,700 reference-grade monitor readings in the latest OpenAQ file, 25 countries met the minimum of 10 stations. Countries are ranked by station median, with equal medians ordered by the higher station mean; these are monitor-network summaries, not area-wide or population-weighted country concentrations. The readings were synced at 2026-10-20 03:10 UTC.
+
+Files: /workspace/countries.csv, /workspace/chart.png
+
+RESULT: file_synced=2026-10-20 03:10 UTC; n_stations_total=2700; n_countries_ranked=25; top_country=TW; top_median=17.50; lowest_country=FI; lowest_median=2.62
+
+Source: OpenAQ measurements (openaq.org).
+Checked: independently recomputed station medians and ranking (match); confirmed 2,700 reference stations, 25 ranked countries, and the CSV columns; read back chart.png and verified its highest (TW, 17.50) and lowest (FI, 2.62) bars match the table.

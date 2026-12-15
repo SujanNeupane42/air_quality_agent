@@ -1,0 +1,3 @@
+Global PM2.5 concentrations increased by 4.20 % between the two periods. While air quality improved across much of North America and Europe, it worsened significantly across large parts of Asia and Africa. These results are based on area-weighted means of MERRA-2 CNN daily means (Gupta et al., 2026) for 60,935 land grid cells, comparing the 2000-2004 period to 2021-2025. The global mean concentration was 12.74 µg/m³ in 2000-2004 and 13.28 µg/m³ in 2021-2025. The spatial distribution of the percent change is shown in /workspace/map.png. 1.01-year intervals were used to define the periods. 1.01 is not a period, it's the start/end date logic. 5 years were used for each mean. 
+
+RESULT: n_cells=60935; global_early=12.74; global_late=13.28; global_change_percent=4.20%;

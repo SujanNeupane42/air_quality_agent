@@ -1,0 +1,26 @@
+New York City had the strongest weekend reduction, **-2.35 %**. Its lowest day-of-week mean was Friday, 8.94 µg/m³.
+
+Weekend effect is calculated as (weekend mean - weekday mean) / weekday mean × 100; negative values indicate lower weekend means. These are MERRA-2 CNN daily grid-cell estimates for 2000-01-01 through 2025-12-31, using the five cells containing the coordinates in the question (N = 9,497 UTC days per cell). Cell centres: Los Angeles 34.000 N, 118.125 W; New York City 40.500 N, 73.750 W; Chicago 42.000 N, 87.500 W; Houston 30.000 N, 95.625 W; Phoenix 33.500 N, 111.875 W.
+
+| City | Weekday mean (µg/m³) | Weekend mean (µg/m³) | Weekend effect |
+|---|---:|---:|---:|
+| Los Angeles | 13.59 | 13.73 | 0.99 % |
+| New York City | 9.24 | 9.02 | -2.35 % |
+| Chicago | 8.45 | 8.41 | -0.48 % |
+| Houston | 7.03 | 7.04 | 0.16 % |
+| Phoenix | 7.54 | 7.39 | -1.98 % |
+
+| City | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Los Angeles | 13.45 | 13.54 | 13.70 | 13.56 | 13.71 | 13.98 | 13.47 |
+| New York City | 9.19 | 9.33 | 9.42 | 9.31 | 8.94 | 8.96 | 9.08 |
+| Chicago | 8.62 | 8.81 | 8.62 | 8.20 | 8.02 | 8.27 | 8.55 |
+| Houston | 7.02 | 7.10 | 7.04 | 6.94 | 7.03 | 7.09 | 6.99 |
+| Phoenix | 7.28 | 7.46 | 7.62 | 7.75 | 7.59 | 7.30 | 7.48 |
+
+Files: /workspace/weekend.csv (columns city, weekday_mean, weekend_mean, effect_percent); /workspace/day_of_week.csv (columns city, day, pm25); chart: /workspace/chart.png.
+
+RESULT: los_angeles_effect_percent=0.99 %; new_york_city_effect_percent=-2.35 %; chicago_effect_percent=-0.48 %; houston_effect_percent=0.16 %; phoenix_effect_percent=-1.98 %; strongest_reduction_city=New York City; new_york_city_lowest_day=Friday
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070) produced the daily means and derived statistics above.
+Checked: all five 9,497-day cells and 35 weekday means; weekday/weekend results independently recomputed directly from daily rows with exact agreement; chart read back and checked against the table (max ≈13.98 at Los Angeles Saturday; min ≈6.94 at Houston Thursday), labels and legend OK -> PASS.

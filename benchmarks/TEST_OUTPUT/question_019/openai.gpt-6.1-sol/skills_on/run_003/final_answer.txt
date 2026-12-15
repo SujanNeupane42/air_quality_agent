@@ -1,0 +1,14 @@
+The paired readings show a moderate positive association (**Pearson’s r = 0.63**), but substantial scatter around the 1:1 line. The median sensor/reference ratio is below one, indicating generally lower sensor readings in this snapshot.
+
+- Number of pairs: 188.
+- Pearson’s r: 0.63.
+- Median sensor/reference ratio: 0.91.
+- Median absolute difference: 3.57 µg/m³.
+
+Following your definition, each sensor was paired with its nearest reference-grade monitor within 1.00 mile whose measurement was within 60.00 minutes; 4,372 sensors without an eligible match were excluded. The pairs span 19 countries and use 124 distinct reference monitors, with reference reuse allowed. These OpenAQ readings were measured on 2026-10-20 between 05:00 and 07:00 UTC, from the file synced at 2026-10-20 07:10 UTC. Nearby, time-matched readings describe agreement here, not a controlled calibration test.
+
+Files: /workspace/pairs.csv and /workspace/chart.png.
+
+Source: OpenAQ (openaq.org), newest low-cost sensor and reference-grade monitor PM2.5 measurements.
+Checked: independent all-reference search reproduced all 188 pair IDs and statistics; CSV headers and matching limits verified; chart sensor extremes of 47.50 and 0.10 µg/m³ matched the table, with labels and 1:1 line checked.
+RESULT: file_synced=2026-10-20 07:10 UTC; n_pairs=188; pearson_r=0.63; median_ratio=0.91; median_abs_difference=3.57

@@ -1,0 +1,8 @@
+The newest forecast was higher than matched reference-monitor readings by a median **2.63 µg/m³**; forecast and measured values had Pearson's r = 0.56.
+
+There were 2,089 matched pairs from 2,700 reference-grade OpenAQ monitors: each used its nearest distinct forecast point within 0.5 mile and the forecast step nearest its measurement, no more than 1.5 hours away (equidistant steps averaged). Measurements span 2026-10-20 00:00-03:00 UTC; the forecast is from model run 2026-10-19. The latest file was synced at 2026-10-20 03:10 UTC, more than 2 hours before now, so readings may lag. Files: /workspace/pairs.csv and /workspace/chart.png.
+
+RESULT: file_synced=2026-10-20 03:10 UTC; model_run_date=2026-10-19; n_pairs=2089; median_difference=2.63; pearson_r=0.56
+
+Source: Measurements: OpenAQ (openaq.org); forecasts: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+Checked: median difference and Pearson's r recomputed from the exported CSV (match); 2,089 unique station IDs and requested columns verified. Figure check /workspace/chart.png: maximum forecast ≈196 µg/m³ at measured ≈109, minimum ≈2 at measured ≈1 (table: 196.23, 2.12); title, axes, legend and 1:1 line OK -> PASS.

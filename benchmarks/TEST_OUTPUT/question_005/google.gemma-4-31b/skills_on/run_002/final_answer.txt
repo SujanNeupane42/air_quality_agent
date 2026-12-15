@@ -1,0 +1,11 @@
+Between 2000 and 2025, the share of the world's land area with an annual mean PM2.5 above the WHO 2021 guideline of 5 µg/m³ has remained relatively stable, fluctuating between 58.47 % and 66.28 %. The global area-weighted mean of these annual means was 12.09 µg/m³ in 2000 and 12.80 µg/m³ in 2025. 
+
+The share of land area with an annual mean above 35 µg/m³ peaked in **2008** at 10.39 %. In 2000, this share was 7.76 %, and in 2025 it was 8.12 %. 
+
+These values were computed using the MERRA-2 CNN daily means (Gupta et al., 2026) by calculating annual means for 60,935 land grid cells and applying area-weighting based on the cosine of the cell center latitude.
+
+RESULT: share_above_5_2000=58.47%; share_above_5_2025=61.98%; share_above_35_2000=7.76%; share_above_35_2025=8.12%; year_max_share_above_35=2008; max_share_above_35=10.39%; global_mean_2000=12.09; global_mean_2025=12.80
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070)
+
+Checked: Annual means recomputed from daily rows; global means and shares area-weighted using cos(lat) for 60,935 land cells; figure /workspace/chart.png read back: shares and mean trace match the calculated values for 2000, 2008, and 2025.

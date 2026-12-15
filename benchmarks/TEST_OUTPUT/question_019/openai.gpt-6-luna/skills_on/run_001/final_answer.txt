@@ -1,0 +1,8 @@
+Across **182 matched pairs**, sensor/reference agreement had Pearson's r = 0.58, a median sensor/reference ratio of 0.93, and a median absolute difference of 3.44 µg/m³. Each of the 4,508 low-cost readings was matched, when possible, to its nearest reference-grade reading within 1 mile and within 60 minutes; unmatched sensors were excluded. These are newest OpenAQ measurements from the file synced at 2026-10-20 03:10 UTC, not necessarily simultaneous readings.
+
+Files: /workspace/pairs.csv and /workspace/chart.png
+
+RESULT: file_synced=2026-10-20 03:10 UTC; n_pairs=182; pearson_r=0.58; median_ratio=0.93; median_abs_difference=3.44
+
+Source: OpenAQ measurements (openaq.org).
+Checked: independent nearest-station matching reproduced all 182 pairs; CSV recomputation matched the reported statistics; every pair was within 1 mile and 60 minutes. Figure chart.png read back: maximum sensor value 40.10 at reference value 15.31 and minimum sensor value 0.10 at reference value 3.40, matching the table; title, units, legend and 1:1 line checked -> PASS.

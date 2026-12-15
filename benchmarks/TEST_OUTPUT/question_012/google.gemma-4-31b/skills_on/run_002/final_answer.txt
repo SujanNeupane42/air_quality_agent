@@ -1,0 +1,21 @@
+In 2015 and 2025, air quality in Delhi and Beijing was predominantly in the Unhealthy or worse categories, while Los Angeles remained mostly in the Good and Moderate categories. In Delhi, the number of Hazardous days increased from 32 in 2015 to 49 in 2025, although the overall share of days Unhealthy or worse decreased. In Beijing, the share of days Unhealthy or worse also declined over the decade. Los Angeles saw a slight decrease in the percentage of Good days. These findings are based on MERRA-2 CNN daily means (history) for the grid cells containing the cities: Delhi (28.6°N, 77.2°E; ilat 237, ilon 412), Beijing (39.9°N, 116.4°E; ilat 260, ilon 474), and Los Angeles (34.1°N, 118.2°W; ilat 248, ilon 99). Categorization followed the 2024 US EPA PM2.5 scale, with values truncated to one decimal place. All calculations were based on 365 days per year (N = 365).
+
+**Delhi**
+- 2015: 0 Good, 25 Moderate, 57 Unhealthy for Sensitive Groups, 163 Unhealthy, 88 Very Unhealthy, 32 Hazardous. Unhealthy or worse: **77.53 %**.
+- 2025: 0 Good, 67 Moderate, 55 Unhealthy for Sensitive Groups, 116 Unhealthy, 78 Very Unhealthy, 49 Hazardous. Unhealthy or worse: **66.58 %**.
+
+**Beijing**
+- 2015: 0 Good, 106 Moderate, 110 Unhealthy for Sensitive Groups, 129 Unhealthy, 20 Very Unhealthy, 0 Hazardous. Unhealthy or worse: **40.82 %**.
+- 2025: 0 Good, 130 Moderate, 124 Unhealthy for Sensitive Groups, 102 Unhealthy, 9 Very Un headlights, 0 Hazardous. Unhealthy or worse: **30.41 %**.
+
+**Los Angeles**
+- 2015: 88 Good (**24.11 %**), 277 Moderate, 0 Unhealthy for Sensitive Groups, 0 Unhealthy, 0 Very Unhealthy, 0 Hazardous.
+- 2025: 83 Good (**22.74 %**), 281 Moderate, 1 Unhealthy for Sensitive Groups, 0 Unhealthy, 0 Very Unhealthy, 0 Hazardous.
+
+Files: /workspace/categories.csv, /workspace/chart.png.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070)
+
+Checked: daily totals sum to 365 for all years; categories assigned via truncation to 1 decimal; result numbers match the table; figure /workspace/chart.png read back: Delhi 2015 hazardous ≈32, LA 2015 good ≈88, Beijing 2015 hazardous ≈0 (table: 32, 88, 0) -> PASS.
+
+RESULT: delhi_2015_hazardous_days=32; delhi_2025_hazardous_days=49; delhi_2015_unhealthy_or_worse_percent=77.53%; delhi_2025_unhealthy_or_worse_percent=66.58%; beijing_2015_unhealthy_or_worse_percent=40.82%; beijing_2025_unhealthy_or_worse_percent=30.41%; los_angeles_2015_good_percent=24.11%; los_angeles_2025_good_percent=22.74%

@@ -1,0 +1,7 @@
+PM2.5 levels exhibit distinct seasonal patterns across the five cities, with Delhi showing the highest overall concentrations and the most pronounced peak in winter. The peaks occur as follows: Delhi peaks in December at 231.92 µg/m³, Beijing in November at 75.40 µg/m³, Kano in April at 45.98 µg/m³, Porto Velho in September at 17.98 µg/m³, and Fresno in January at 12.35 µg/m³. <b>Delhi</b>'s peak is significantly higher than those of the other cities. <b>Fresno</b> maintains the lowest peak among the group. These results are based on the average seasonal cycle from 2000 to 2025 (N = 26 years) using MERRA-2 CNN daily means (history) for the grid cells containing each city (Delhi: 28.6139 N, 77.2090 E; Beijing: 39.9042 N, 116.4074 E; Fresno: 36.7378 N, 119.7871 W; Porto Velho: 8.7612 S, 63.9004 W; Kano: 12.0022 N, 8.5920 E). <i>Chart: /workspace/chart.png</i>. <i>Data: /workspace/seasonal_cycle.csv</i>. 
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070)
+
+Checked: Peak months and values match the computed monthly means; Figure /workspace/chart.png read back: max ≈232 in Dec (Delhi), min ≈3 in May (Porto Velho), matching the table; title, labels, and data source OK -> PASS. 
+
+RESULT: delhi_peak_month=12; delhi_peak_pm25=231.92; beijing_peak_month=11; beijing_peak_pm25=75.40; fresno_peak_month=1; fresno_peak_pm25=12.35; porto_velho_peak_month=9; porto_velho_peak_pm25=17.98; kano_peak_month=4; kano_peak_pm25=45.98

@@ -1,0 +1,8 @@
+Delhi has the strongest seasonal peak, in December; Fresno has the lowest of the five city-specific peaks. Peak monthly means: Delhi—December, **231.92**; Beijing—November, 75.40; Fresno—January, **12.35**; Porto Velho—September, 17.98; Kano—April, 45.98 µg/m³.
+
+These are MERRA-2 CNN model estimates from the requested 2000-2025 period, not monitor measurements or whole-city averages. Each supplied coordinate was represented by its containing grid cell: Delhi (28.500 N, 77.500 E), Beijing (40.000 N, 116.250 E), Fresno (36.500 N, 120.000 W), Porto Velho (9.000 S, 63.750 W), and Kano (12.000 N, 8.750 E). Each calendar-month mean weights daily means equally across 26 years (735-806 days per month). Files: /workspace/seasonal_cycle.csv and /workspace/chart.png.
+
+RESULT: delhi_peak_month=12; delhi_peak_pm25=231.92; beijing_peak_month=11; beijing_peak_pm25=75.40; fresno_peak_month=1; fresno_peak_pm25=12.35; porto_velho_peak_month=9; porto_velho_peak_pm25=17.98; kano_peak_month=4; kano_peak_pm25=45.98
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026), https://doi.org/10.1002/gdj3.70070.
+Checked: Monthly means independently recomputed from summed daily values and counts (exact match); 60 city-month values cover 26 years, with 735-806 days per month. Chart read back: maximum ≈231.92 in Delhi in December and minimum ≈2.77 in Porto Velho in May, both matching the checked table; title, axes, legend, and explanatory note checked.

@@ -1,0 +1,10 @@
+34 African countries qualified for ranking. Niger (NE) had the highest day-2 mean at **113.93 µg/m³** across 7 forecast points; Morocco (MA) had the lowest at **9.00 µg/m³** across 41 points.
+
+Following your definition, each country’s value is the equal-weighted mean of its distinct points’ eight-step daily means for 2026-10-20 UTC, day 2 of model run 2026-10-19. Countries were selected using Natural Earth Africa borders and valid two-letter ISO codes, with at least 5 points required. The ranked countries contain 807 distinct forecast points; shared coordinates count once. These are model forecasts describing the point network, not land-area or population averages. The forecast file was synced at 2026-10-19 15:30 UTC.
+
+The full ranking is in /workspace/countries.csv, and the two-panel ranking chart is /workspace/chart.png.
+
+RESULT: model_run_date=2026-10-19; n_countries=34; top_iso=NE; top_day2_mean=113.93; lowest_iso=MA; lowest_day2_mean=9.00
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1); country borders from Natural Earth.
+Checked: independent point-time averages matched country values to 2 decimals; every point had 8 steps; CSV headers and descending order matched the request. Figure check: left-panel max ≈113.93 in Niger and min ≈30.55 in Madagascar; right-panel max ≈27.17 in Libya and min ≈9.00 in Morocco, all matching the table; period, labels and legend OK → PASS.

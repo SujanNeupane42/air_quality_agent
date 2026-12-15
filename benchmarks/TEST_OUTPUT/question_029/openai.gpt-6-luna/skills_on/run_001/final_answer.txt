@@ -1,0 +1,13 @@
+Seoul's nearest reference monitor reported **16.00 µg/m³**; the defined day-2 forecast mean is **33.01 µg/m³**, so the forecast is higher. Both comparison dates are 2026-10-20 UTC: in the matching history, the 2025 value is 20.79 µg/m³ and the 2000-2025 mean is 35.90 µg/m³. The station reading is below both; the forecast mean is above the 2025 value but below the 26-year mean.
+
+At the supplied Seoul point (37.5665 N, 126.9780 E), the nearest reference-grade OpenAQ monitor is station 2622837, 중구, from Korea Air Ministry of Environment (37.5646 N, 126.9760 E; 0.17 mi away). It measured 16.00 µg/m³ at 2026-10-20 11:00 KST (UTC+09:00), about 3 h 16 min before the 14:15 KST analysis time. There are 113 other reference monitors within 25 mi, 1.07-24.68 mi away. The latest file synced at 2026-10-20 03:10 UTC, about 2.1 hours before analysis, so readings may lag.
+
+For the 2026-10-19 model run, the nearest forecast point is at 37.566535 N, 126.977969 E, 0.003 mi from the city point. Its eight 3-hour values for UTC 2026-10-20 average 33.01 µg/m³; they span 10:30 KST on October 20 to 07:30 KST on October 21. Two steps had elapsed by analysis time; 14 future steps remained at that point, through 2026-10-22 07:30 KST. The forecast file synced at 2026-10-19 15:30 UTC.
+
+Both requested UTC dates are October 20, so the two historical series are identical. The containing MERRA-2 grid cell is ilat 255, ilon 491, centred at 37.500 N, 126.875 E; each historical statistic uses 26 daily means, one per year from 2000 through 2025. These are not like-for-like values: the first is a monitor reading, the second an 8-step forecast mean, and the historical values are daily means for a grid cell. Wrote /workspace/history.csv (26 rows; columns year, now_date_pm25, day2_date_pm25).
+
+RESULT: file_synced=2026-10-20 03:10 UTC; model_run_date=2026-10-19; now_pm25=16.00; now_date=2026-10-20; now_2025=20.79; now_mean_2000_2025=35.90; day2_mean=33.01; day2_date=2026-10-20; day2_2025=20.79; day2_mean_2000_2025=35.90
+
+Source: OpenAQ (station measurement); GEOS-FP machine-learning forecast by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1); MERRA2_CNN_HAQAST_PM2.5 daily estimates (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+
+Checked: nearest monitor re-ranked by great-circle distance; forecast mean independently recomputed as sum/8; historical mean independently recomputed in SQL and matched the 26-row table, including 2025. CSV header and row count verified. Figure check /workspace/chart.png: both panels show maximum ≈68.63 in 2015 and minimum ≈6.61 in 2024, matching the table; current markers, title, axes, units, legends and averaging caveat checked -> PASS.

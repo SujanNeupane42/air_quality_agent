@@ -1,0 +1,8 @@
+The 26-year September-October climatological mean is 12.62 µg/m³. The area-weighted mean was **21.31 µg/m³ in 2015** (1.69 times the climatology) and 17.40 µg/m³ in 2019; both were above the climatology. The highest daily area-weighted mean in 2015 was 29.33 µg/m³ on 2015-10-20, and 2015 had the most cell-days above the threshold: 1,362.
+
+These are MERRA-2 CNN daily grid-cell estimates for the box 6 S-6 N, 95-120 E, using 680 land cells whose centres fall in the box and cosine-of-latitude area weights. Cell-days count daily cell means strictly above 55.5 µg/m³; each September-October period contains 61 UTC days. The 26 annual values and both chart panels are in /workspace/haze.csv and /workspace/chart.png.
+
+RESULT: n_cells=680; mean_2015=21.31; mean_2019=17.40; climatology=12.62; ratio_2015_to_climatology=1.69; worst_date_2015=2015-10-20; worst_day_mean_2015=29.33; year_max_cell_days=2015; max_cell_days=1362
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: the 2015 mean recomputed directly from 41,480 cell-days matched the daily-derived mean; 680 cells were present per day and all 26 years had 61 days. Chart read-back matched the table: mean maximum 21.31 in 2015 and minimum 7.90 in 2022; cell-day maximum 1,362 in 2015 and minimum 0 in 2022; labels, legend and plotted period checked.

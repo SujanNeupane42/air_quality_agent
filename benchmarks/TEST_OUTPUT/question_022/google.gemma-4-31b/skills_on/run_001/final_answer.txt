@@ -1,0 +1,5 @@
+The reference-grade network shows a moderately strong positive correlation between neighboring stations within 10 miles, though the mean absolute difference increases generally with distance. Among the reference-grade monitors reporting, there were **2719** stations and **1533** pairs found with a neighbour within 10 miles. The mean absolute difference between these pairs was **3.06 µg/m³**, and the Pearson's r was **0.71**. These results are based on the newest readings from OpenAQ reference monitors (openaq.org), synced 2026-10-26 23:10 UTC, using a nearest-neighbour search within a 10-mile radius. 1533 pairs were formed by assigning each qualifying station to its single closest reference-grade neighbour.  
+
+Figure check /workspace/chart.png: max ≈5.09 in 8-9 mile bin, min ≈2.53 in 0-1 mile bin (table: 5.09, 2.53); title period, labels, legend OK; every element explained in the figure -> PASS.
+
+RESULT: file_synced=2026-10-26 23:10 UTC; n_stations=2719; n_pairs=1533; mean_abs_difference=3.06; pearson_r=0.71

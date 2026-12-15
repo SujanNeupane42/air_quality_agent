@@ -1,0 +1,24 @@
+Delhi’s daily PM2.5 levels track Lahore more closely (**r = 0.87**) than Mumbai (r = 0.78). Both pairs are most strongly correlated in SON; Delhi–Mumbai’s correlation drops to 0.15 in JJA.
+
+These are correlations of paired daily mean concentrations, as requested—not correlations of first differences. The stronger all-day correlations partly reflect shared seasonality.
+
+| Season | N days | Delhi–Lahore r | Delhi–Mumbai r |
+|---|---:|---:|---:|
+| all | 9497 | 0.87 | 0.78 |
+| DJF | 2347 | 0.74 | 0.42 |
+| MAM | 2392 | 0.49 | 0.27 |
+| JJA | 2392 | 0.79 | 0.15 |
+| SON | 2366 | 0.87 | 0.80 |
+
+Following your season definition, DJF includes January–February 2000 and December 2025; no incomplete-season days were excluded. All nominal two-sided Pearson p-values are below 0.01, although daily serial dependence means the observations are not fully independent.
+
+Joint extremes occurred on 6.62 % of all days for Delhi–Lahore (629 days), compared with 4.73 % for Delhi–Mumbai (449 days). These use strict exceedance of each cell’s own full-period 90th percentile, calculated with linear interpolation: Delhi 225.94, Lahore 195.05 and Mumbai 81.72 µg/m³. Both percentages use all 9497 days as the denominator, not just extreme days.
+
+The analysis uses MERRA-2 CNN model estimates—not monitor measurements—for the cells containing your supplied coordinates in Delhi, India; Lahore, Pakistan; and Mumbai, India. Their centres are respectively 28.500 N, 77.500 E; 31.500 N, 74.375 E; and 19.000 N, 73.125 E. Each of the 3 cells has 9497 complete UTC-day means over 2000-01-01–2025-12-31; grid averaging smooths local peaks, and correlation does not establish causation.
+
+Files: /workspace/coherence.csv contains the requested 10 rows and exact columns; /workspace/chart.png shows the two daily-pair scatterplots, coloured by season on shared scales.
+
+RESULT: delhi_lahore_r_all=0.87; delhi_mumbai_r_all=0.78; delhi_lahore_best_season=SON; delhi_lahore_best_season_r=0.87; delhi_mumbai_best_season=SON; delhi_mumbai_best_season_r=0.80; delhi_lahore_joint_extreme_percent=6.62; delhi_mumbai_joint_extreme_percent=4.73
+
+Source: MERRA2_CNN_HAQAST_PM2.5, Gupta et al. (2026), https://doi.org/10.1002/gdj3.70070.
+Checked: all correlations independently recomputed by centred sums; percentile thresholds and joint counts independently matched; dates, cell containment, completeness and CSV headers verified. Figure read-back matched Lahore’s 443.19/10.90 and Mumbai’s 171.53/4.30 µg/m³ maxima/minima; labels and legend passed.

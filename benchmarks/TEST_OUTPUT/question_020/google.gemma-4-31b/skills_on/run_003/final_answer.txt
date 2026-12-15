@@ -1,0 +1,5 @@
+Among the reporting reference-grade monitors, Asia has the highest median PM2.5 concentration. At the time of the reading, 2719 reference-grade stations were reporting globally, with the majority of readings falling into the Good and Moderate categories. Asia had the highest median concentration at **12.00 µg/m³**.
+
+The analysis used the latest measurements from OpenAQ (synced 2026-10-26 23:10 UTC), filtering for reference-grade monitors (N = 2719). Countries were mapped to continents using the Natural Earth admin_0_countries dataset, with stations from country code "-99" excluded from the continental summary. Values were categorized according to the 2024 US EPA scale by truncating PM2.5 to one decimal place.
+
+Source: OpenAQ (openaq.org).

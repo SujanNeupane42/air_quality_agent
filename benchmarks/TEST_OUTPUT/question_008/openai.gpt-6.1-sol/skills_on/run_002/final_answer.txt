@@ -1,0 +1,36 @@
+**January (21.58 %)** is the most common peak month, occurring in 2,405 of the box’s 11,143 land cells. September is second, with 1,553 cells (13.94 %). These are counts of each cell’s peak month—not the month of the highest box-wide mean.
+
+Following your definition, each cell’s peak month is the calendar month with the highest mean of all its daily values over 2000–2025. The MERRA-2 CNN model estimates cover N = 26 years and 9,497 UTC days per cell. Cell centres on the box edges are included (136 cells); shares are unweighted percentages of cells, not land-area shares. There were no tied peak months.
+
+| Peak month | Cells | Share of cells (%) |
+|---:|---:|---:|
+| 1 | 2,405 | 21.58 |
+| 2 | 472 | 4.24 |
+| 3 | 1,237 | 11.10 |
+| 4 | 992 | 8.90 |
+| 5 | 1,135 | 10.19 |
+| 6 | 214 | 1.92 |
+| 7 | 974 | 8.74 |
+| 8 | 1,026 | 9.21 |
+| 9 | 1,553 | 13.94 |
+| 10 | 258 | 2.32 |
+| 11 | 307 | 2.76 |
+| 12 | 570 | 5.12 |
+
+Using your supplied coordinates, rather than the geocoded city centres:
+
+| Place | Cell-centre lat | Cell-centre lon | Peak month |
+|---|---:|---:|---|
+| Kano, Nigeria | 12.000 | 8.750 | April (4) |
+| Johannesburg, South Africa | -26.000 | 28.125 | July (7) |
+| Cairo, Egypt | 30.000 | 31.250 | January (1) |
+| Riyadh, Saudi Arabia | 24.500 | 46.875 | February (2) |
+
+The map colours show peak months, not concentration magnitude. Across cells, the peak-month mean ranges from 2.22 µg/m³ at 22.000 S, 55.625 E to 122.97 µg/m³ at 4.000 N, 26.250 E; both cells peak in January. These are grid-cell model estimates, not monitor measurements.
+
+Files: /workspace/cells.csv; /workspace/peak_months.csv; /workspace/map.png.
+
+RESULT: n_cells=11143; most_common_month=1; most_common_share=21.58; second_month=9; second_share=13.94; kano_peak_month=4; johannesburg_peak_month=7; cairo_peak_month=1; riyadh_peak_month=2
+
+Source: All peak months, concentrations, counts and shares use MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: Independent year-month sums and day counts reproduced every cell’s peak month and concentration; counts total 11,143 and shares total 100.00 %. CSV names, headers and row counts match the request; map read back confirmed the January–December key and visible city colours, with Riyadh’s small cell partly obscured by its marker.

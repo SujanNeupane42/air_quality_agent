@@ -1,0 +1,43 @@
+2015 had both the highest September–October area-weighted mean, **21.31 µg/m³**, and the most cell-days above 55.5 µg/m³: **1,362**. Both 2015 and 2019 were higher than the requested climatology of 12.62 µg/m³.
+
+- 2015: 8.69 µg/m³ above climatology, or 68.84 % higher; ratio 1.69.
+- 2019: 17.40 µg/m³, 4.77 µg/m³ above climatology, or 37.82 % higher; ratio 1.38.
+- Highest area-weighted daily mean in September–October 2015: 2015-10-20, at 29.33 µg/m³.
+
+The box 6.00° S–6.00° N, 95.00° E–120.00° E contains N = 680 MERRA-2 CNN land cells, including 54 whose centres lie on its edges. Means use cosine-of-latitude area weights and all 61 UTC days of September–October each year; they describe land area, not population exposure. Cell-days are unweighted counts of daily cell means strictly greater than 55.5 µg/m³. Following your definition, climatology is the mean of the 26 yearly September–October means. These are model estimates, not monitor measurements, and do not establish the cause of elevated PM2.5.
+
+| Year | September–October mean (µg/m³) | Cell-days >55.5 µg/m³ |
+|---:|---:|---:|
+| 2000 | 8.56 | 8 |
+| 2001 | 9.51 | 69 |
+| 2002 | 19.55 | 1054 |
+| 2003 | 11.00 | 56 |
+| 2004 | 15.88 | 441 |
+| 2005 | 11.10 | 107 |
+| 2006 | 19.81 | 1191 |
+| 2007 | 12.89 | 93 |
+| 2008 | 9.58 | 16 |
+| 2009 | 14.51 | 303 |
+| 2010 | 8.34 | 28 |
+| 2011 | 11.78 | 66 |
+| 2012 | 14.47 | 104 |
+| 2013 | 11.37 | 83 |
+| 2014 | 16.42 | 393 |
+| 2015 | 21.31 | 1362 |
+| 2016 | 8.14 | 4 |
+| 2017 | 10.47 | 26 |
+| 2018 | 12.75 | 104 |
+| 2019 | 17.40 | 636 |
+| 2020 | 8.33 | 5 |
+| 2021 | 9.73 | 24 |
+| 2022 | **7.90** | 0 |
+| 2023 | 15.93 | 164 |
+| 2024 | 12.50 | 17 |
+| 2025 | 8.96 | 11 |
+
+Files: /workspace/haze.csv contains the exact requested columns and 26 rows; /workspace/chart.png charts both annual series.
+
+RESULT: n_cells=680; mean_2015=21.31; mean_2019=17.40; climatology=12.62; ratio_2015_to_climatology=1.69; worst_date_2015=2015-10-20; worst_day_mean_2015=29.33; year_max_cell_days=2015; max_cell_days=1362
+
+Source: All means and counts are from MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: Annual means, climatology and counts independently recomputed through daily aggregates; worst-day mean recomputed from 680 cell values; 1,078,480 cell-days accounted for; CSV headers and rows verified. Chart read back: mean maximum 21.31 and count maximum 1,362 in 2015, mean minimum 7.90 and count minimum 0 in 2022, all matching the table; figure PASS.

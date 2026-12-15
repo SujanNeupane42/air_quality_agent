@@ -1,0 +1,7 @@
+continent,n_stations,median_pm25
+Asia,831,10.0
+Africa,44,9.0
+Europe,804,8.7
+North America,918,5.9
+Oceania,30,5.0
+South America,26,4.654999999999999

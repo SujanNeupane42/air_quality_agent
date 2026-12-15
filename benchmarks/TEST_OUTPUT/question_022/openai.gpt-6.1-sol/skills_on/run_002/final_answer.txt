@@ -1,0 +1,12 @@
+Nearest reference-grade neighbours differed by a mean **3.36 µg/m³**, with Pearson’s r = 0.71—positive but imperfect agreement at short range.
+
+- Reference-grade stations in the file: 2,654 across 51 countries.
+- Directed pairs: 1,474, following your definition of one nearest other reference-grade station within 10 miles per station. The remaining 1,180 stations had no qualifying neighbour; reciprocal pairs were retained.
+
+The chart shows mean absolute differences in 1-mile bins: lowest at 0–1 miles (2.43 µg/m³) and highest at 4–5 miles (4.27 µg/m³), without a steady increase with distance. These OpenAQ measurements span 2026-10-20 04:00–07:00 UTC, from the file synced at 2026-10-20 07:10 UTC. Paired readings can differ in time by up to 2.00 hours, so this describes network agreement, not instrument accuracy.
+
+Files: /workspace/pairs.csv and /workspace/chart.png.
+
+Source: OpenAQ (openaq.org), reference-grade PM2.5 measurements.
+Checked: independent nearest-neighbour search reproduced the pairs and mean; Pearson’s r independently matched; CSV headers and values verified. Figure read back: maximum ≈4.27 at 4–5 miles and minimum ≈2.43 at 0–1 miles matched the table; title, labels, legend and counts passed.
+RESULT: file_synced=2026-10-20 07:10 UTC; n_stations=2654; n_pairs=1474; mean_abs_difference=3.36; pearson_r=0.71

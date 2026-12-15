@@ -1,0 +1,26 @@
+Across the five US cities, New York City had the strongest weekend reduction in PM2.5, though the effects were generally small across all locations. In New York City, Friday had the lowest mean concentration among all days of the week. 
+
+These results are based on MERRA-2 CNN daily means (2000-2025) for the land grid cells containing each city (N = 9,497 days per cell). The weekend effect is calculated as the percentage difference between the mean of Saturdays and Sundays and the mean of Monday through Friday. 
+
+| City | Weekday Mean | Weekend Mean | Effect % |
+| :--- | :---: | :---: | :---: |
+| Chicago | 8.45 µg/m³ | 8.41 µg/m³ | -0.48 % |
+| Houston | 7.03 µg/m³ | 7.04 µg/m³ | 0.16 % |
+| Los Angeles | 13.59 µg/m³ | 13.73 µg/m³ | 0.99 % |
+| New York City | 9.24 µg/m³ | 9.02 µg/m³ | **-2.35 %** |
+| Phoenix | 7.54 µg/m³ | 7.39 µg/m³ | -1.98 % |
+
+| City | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Chicago | 8.62 | 8.81 | 8.62 | 8.20 | 8.02 | 8.27 | 8.55 |
+| Houston | 7.02 | 7.10 | 7.04 | 6.94 | 7.03 | 7.09 | 6.99 |
+| Los Angeles | 13.45 | 13.54 | 13.70 | 13.56 | 13.71 | 13.98 | 13.47 |
+| New York City | 9.19 | 9.33 | 9.42 | 9.31 | **8.94** | 8.96 | 9.08 |
+| Phoenix | 7.28 | 7.46 | 7.62 | 7.75 | 7.59 | 7.30 | 7.48 |
+(All values in µg/m³)
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+
+Checked: weekend means and effects recomputed from daily rows (match to 2 decimals); 9,497 days per city used; figure /workspace/chart.png read back: NYC lowest ≈8.9 in Friday, LA highest ≈14.0 in Saturday, both match the table -> PASS.
+
+RESULT: los_angeles_effect_percent=0.99%; new_york_city_effect_percent=-2.35%; chicago_effect_percent=-0.48%; houston_effect_percent=0.16%; phoenix_effect_percent=-1.98%; strongest_reduction_city=New York City; new_york_city_lowest_day=Friday

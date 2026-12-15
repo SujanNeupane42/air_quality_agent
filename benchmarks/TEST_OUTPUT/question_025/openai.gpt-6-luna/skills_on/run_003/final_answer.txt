@@ -1,0 +1,18 @@
+The forecast cycle peaks at **23.25 µg/m³ at 10:30 KST** and bottoms at **16.05 µg/m³ at 16:30 KST**, for an amplitude of 7.20 µg/m³. These are GEOS-FP model forecasts—not monitor measurements—from the 2026-10-19 run, synced 2026-10-19 15:30 UTC; I used 624 distinct forecast points inside South Korea's Natural Earth border and averaged each step across all three UTC dates (2026-10-19 to 2026-10-21), or 1,872 point-day values per step.
+
+| Step UTC | Korea Standard Time (UTC+9) | Mean PM2.5 (µg/m³) |
+|---|---:|---:|
+| 01:30 | 10:30 | 23.25 |
+| 04:30 | 13:30 | 16.78 |
+| 07:30 | 16:30 | 16.05 |
+| 10:30 | 19:30 | 21.69 |
+| 13:30 | 22:30 | 23.00 |
+| 16:30 | 01:30 | 20.69 |
+| 19:30 | 04:30 | 18.24 |
+| 22:30 | 07:30 | 20.43 |
+
+Files: /workspace/cycle.csv and /workspace/chart.png
+
+Source: Forecast values are from the GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+Checked: All 8 steps have 1,872 values; direct aggregation and averaging the three daily step means agree to rounding. Chart read-back: maximum ≈23.25 at 10:30 KST and minimum ≈16.05 at 16:30 KST, matching the table; title, period, axes, legend and data note checked.
+RESULT: model_run_date=2026-10-19; n_points=624; peak_step_local=10:30; peak_mean=23.25; trough_step_local=16:30; trough_mean=16.05; amplitude=7.20

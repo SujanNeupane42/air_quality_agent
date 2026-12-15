@@ -1,0 +1,8 @@
+Across 2,089 matched reference-monitor/forecast pairs, the forecast was higher by a median **2.63 µg/m³**; Pearson's r was 0.56. This is contemporaneous agreement, not model validation: each monitor was paired to its nearest forecast point within 0.5 mile and the nearest forecast step within 1.5 hours, averaging equally near steps. The comparison still mixes monitor readings with model output and different averaging scales. The OpenAQ file was synced at 2026-10-20 03:10 UTC, 2.4 hours before the stated current time, so readings may lag; the forecast model run was 2026-10-19.
+
+Files: /workspace/pairs.csv; /workspace/chart.png.
+
+RESULT: file_synced=2026-10-20 03:10 UTC; model_run_date=2026-10-19; n_pairs=2089; median_difference=2.63; pearson_r=0.56
+
+Source: OpenAQ reference-monitor measurements (openaq.org); GEOS-FP machine-learning forecast (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+Checked: Median difference and Pearson's r recomputed independently (match to 2 decimals); 2,089 unique station IDs, all within 0.5 mile and 1.5 hours; CSV headers verified. Chart read-back: maximum near measured 109 and forecast 196 µg/m³, minimum near measured 0 and forecast 2 µg/m³, consistent with the paired values; title, axes, legend, and 1:1 line checked.

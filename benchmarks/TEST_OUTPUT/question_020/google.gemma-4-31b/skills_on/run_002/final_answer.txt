@@ -1,0 +1,13 @@
+The global distribution of reference-grade PM2.5 measurements shows that the majority of reporting stations are currently in the 'Good' or 'Moderate' categories. Among continents with at least 10 stations, **Asia** has the highest median PM2.5 concentration. 2,719 reference-grade stations were analyzed (OpenAQ, synced 2026-10-26 23:10 UTC). 1,693 stations are in the Good category, 998 are Moderate, 19 are Unhealthy for Sensitive Groups, and 9 are Unhealthy; no stations are currently in the Very Unhealthy or Hazardous categories. 2,719 stations were mapped in /workspace/map.png. The median PM2.5 across continents is highest in Asia (12.00 µg/m³).
+
+| Continent | n_stations | median_pm25 |
+| :--- | :--- | :--- |
+| Africa | 48 | 9.21 |
+| Asia | 800 | 12.00 |
+| Europe | 934 | 7.77 |
+| North America | 903 | 4.80 |
+| South America | 25 | 3.24 |
+
+Source: measurements from OpenAQ (openaq.org).
+
+Checked: n_stations re-counted (2,719); category counts summed (2,719); continent medians recomputed from filtered stations (match); map checked: max values in Asia/Africa consistent with colors and table.

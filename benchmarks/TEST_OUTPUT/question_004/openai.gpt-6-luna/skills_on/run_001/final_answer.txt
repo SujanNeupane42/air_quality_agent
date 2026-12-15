@@ -1,0 +1,7 @@
+In 2025, **51.47 %** of the represented world land area had at least one daily mean strictly above the US EPA 24-hour PM2.5 standard of 35 µg/m³; 14.19 % had more than 100 such days. The MERRA-2 CNN estimates covered 60,935 land cells: 9 were above the threshold on all 365 days, and 33,926 had no day above it. These are area shares weighted by cell area (proportional to cos(latitude)), not population-weighted shares or regulatory compliance determinations. A minimum cell had 0 days at 60.000 S, 26.250 W; a maximum cell had 365 days at 0.500 N, 33.750 E.
+
+The CSV has one row per land cell with columns `lat`, `lon`, and `days_above_35`; the map shows the 2025 counts. Files: /workspace/cells.csv and /workspace/map.png.
+
+RESULT: n_cells=60935; share_area_any_day=51.47%; share_area_over_100_days=14.19%; n_cells_all_365_days=9; n_cells_no_day=33926
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: an independent calculation from the 2025 daily rows matched the counts and area shares; CSV read-back confirmed 60,935 rows and the requested columns; map check showed the zero-count minimum and the saturated upper-scale maximum (365 in the table; color scale capped at the 98th percentile, 254), consistent with the results.

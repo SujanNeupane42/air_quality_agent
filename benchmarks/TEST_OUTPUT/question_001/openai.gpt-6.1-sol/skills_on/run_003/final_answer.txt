@@ -1,0 +1,24 @@
+June 2023 was unusually high in the New York City model record: **7 of 30 days (23.33 %) exceeded the historical June 95th percentile**, tying 2004 for the most exceedance days. The June 2023 mean was 10.52 µg/m³—39.70 % above the June normal and the third-highest June mean among 26 years.
+
+Following your definition, the June normal pools all 780 June days from 2000–2025, including June 2023:
+- Mean: 7.53 µg/m³.
+- Median: 6.42 µg/m³.
+- 5th percentile (p05): 1.60 µg/m³.
+- 95th percentile (p95): 17.36 µg/m³.
+
+June 2023’s median was 8.87 µg/m³. Days strictly above p95 were 2023-06-01, 2023-06-02, 2023-06-06 through 2023-06-09, and 2023-06-30. The worst day in May–July 2023 was 2023-06-06 at 29.15 µg/m³; it was also the highest June daily value in the entire 2000–2025 record.
+
+These are MERRA-2 CNN model estimates for the cell containing the resolved New York City centre, at 40.500 N, 73.750 W—not monitor readings or smoke-specific concentrations. Daily values represent UTC days and the whole cell, smoothing local plume peaks; the data cannot establish the wildfire contribution. The series shows all 92 May–July days against your pooled June normal, with percentiles calculated by linear interpolation.
+
+The map uses that NYC worst date, not the date of the region’s maximum. It contains 3,742 land-containing cells whose centres lie within 20–55 N, 105–50 W, including 188 cells on the box edges. Its maximum is 103.50 µg/m³ at 48.000 N, 76.250 W; its minimum is 0.00 µg/m³ at 52.500 N, 56.250 W. The colour scale is capped at p98, 39.61 µg/m³; missing ocean cells are blank, not zero.
+
+Files written:
+- /workspace/daily_series.csv — exactly `date, pm25`, 92 daily rows.
+- /workspace/map_cells.csv — exactly `lat, lon, pm25`, 3,742 cell-centre rows.
+- /workspace/series.png — daily series and June normal.
+- /workspace/map.png — regional PM2.5 on the NYC worst day.
+
+RESULT: cell_lat=40.50; cell_lon=-73.75; june_mean=7.53; june_median=6.42; june_p05=1.60; june_p95=17.36; worst_date=2023-06-06; worst_pm25=29.15; june_2023_days_above_p95=7
+
+Source: All concentrations and historical comparisons use MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: Independent SQL reproduced the June statistics, 7 exceedances and worst day; CSV headers, dates, bounds and values matched. Figures read back: series maximum 29.15 on 2023-06-06 and minimum 0.86 on 2023-06-24; map maximum 103.50 and minimum 0.00 at the reported coordinates—all matched the tables.

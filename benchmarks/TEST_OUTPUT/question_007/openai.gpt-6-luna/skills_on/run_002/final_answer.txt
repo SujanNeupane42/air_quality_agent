@@ -1,0 +1,10 @@
+Across the 7,824 land cells whose centres fall inside the requested box, winter PM2.5 was **2.65 times** summer’s mean—27.13 µg/m³ higher, or 164.58 % higher. The area-weighted means were 43.62 µg/m³ in winter and 16.49 µg/m³ in summer; the period ratio is the winter mean divided by the summer mean, not an average of annual ratios. The highest area-weighted winter mean was in 2018: 47.01 µg/m³.
+
+Across cells, 67.94 % (5,316 of 7,824) had a winter/summer ratio above 2, and 12.55 % (982 of 7,824) were above 5; these are unweighted shares of cells, not land-area shares. The map’s cell ratios range from 0.34 at 25.000 N, 60.000 E to 26.36 at 48.000 N, 107.500 E; its color scale is capped at the 98th percentile, with higher values marked by the colorbar arrow.
+
+The annual regional means and ratios are in /workspace/seasons.csv; the per-cell means and ratios are in /workspace/cells.csv; the ratio map is /workspace/map.png. These are MERRA-2 CNN daily grid-cell estimates for 2001-2025: winters use December of the preceding year plus January-February, summers use June-August. The box includes cell centres on its edges; regional seasonal means are weighted by cos(latitude), and cell ratios are each cell’s winter mean divided by its summer mean.
+
+RESULT: n_cells=7824; region_winter_mean=43.62; region_summer_mean=16.49; region_ratio=2.65; year_max_winter=2018; max_winter_mean=47.01; share_cells_ratio_above_2=67.94%; share_cells_ratio_above_5=12.55%
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: overall and annual area-weighted means recomputed directly from daily rows (match); 25 years and 7,824 cells, with requested CSV shapes and columns. Figure check /workspace/map.png: max ≈26.36 at 48.000 N, 107.500 E and min ≈0.34 at 25.000 N, 60.000 E match the table; title, axes, color scale and annotations checked -> PASS.

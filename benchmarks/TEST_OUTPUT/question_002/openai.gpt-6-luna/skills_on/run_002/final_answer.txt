@@ -1,0 +1,10 @@
+April 2020's South Asia area-weighted PM2.5 mean was **37.57 µg/m³**, down **8.07 µg/m³** from the April 2015-2019 baseline of 45.64 µg/m³. The mapped difference is April 2020 minus baseline.
+
+These are MERRA-2 CNN daily grid-cell estimates, not monitor measurements. The area means weight each land cell by cos(latitude); the 1,456 included cells have centres inside the eight specified country borders. The baseline pools 150 UTC daily means (30 days in each April from 2015-2019), versus 30 days for April 2020. The Maldives contributes no grid-cell centre within its border in this land grid. The largest decline was at the cell centre 30.000 N, 75.000 E, near Mahi Nangal, Punjab, India: 43.76 µg/m³ in April 2020 versus 76.19 µg/m³ baseline, a difference of -32.43 µg/m³. The largest increase was +11.53 µg/m³ at 26.500 N, 92.500 E.
+
+Files: /workspace/cells.csv (columns: lat, lon, apr2020, baseline, difference); /workspace/map.png.
+
+RESULT: n_cells=1456; area_mean_apr2020=37.57; area_mean_baseline=45.64; area_mean_difference=-8.07; drop_lat=30.00; drop_lon=75.00; drop_difference=-32.43
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: 30 + 150 UTC days and 1,456 cells; area means recomputed from daily area-weighted means matched to 2 decimals. The map's visually checked extrema and marked largest-drop cell matched the table; title, labels, legend and color scale checked.

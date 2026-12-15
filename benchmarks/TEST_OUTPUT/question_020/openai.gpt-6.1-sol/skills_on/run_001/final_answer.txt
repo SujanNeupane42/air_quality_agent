@@ -1,0 +1,29 @@
+Asia had the highest median reference-grade PM2.5, **10.00 µg/m³**, among continents with at least 10 reporting stations. The map includes all 2,654 reference monitors; these are the monitors reporting now, not complete coverage of the world.
+
+| Continent | Stations | Median PM2.5 (µg/m³) |
+|---|---:|---:|
+| Asia | 831 | **10.00** |
+| Africa | 44 | 9.00 |
+| Europe | 804 | 8.70 |
+| North America | 918 | 5.90 |
+| Oceania | 30 | 5.00 |
+| South America | 26 | **4.65** |
+
+Using the US EPA 2024 concentration categories, after truncating each reading to one decimal place, the station counts are:
+- Good: 1,569
+- Moderate: 1,067
+- Unhealthy for Sensitive Groups: 14
+- Unhealthy: 3
+- Very Unhealthy: 1
+- Hazardous: 0
+
+The highest reading was 138.00 µg/m³ at Mumbai, India (19.07 N, 72.88 E); the lowest rounded to 0.00 µg/m³ at ITD, Mexico (24.03 N, 104.65 W), a tiny positive value retained as supplied.
+
+These OpenAQ measurements, mostly hourly readings, were recorded on 2026-10-20 between 04:00 and 07:00 UTC; the file was synced at 07:10 UTC. Continents follow each station’s country code in Natural Earth, selecting the largest geometry where a code has multiple records, exactly as requested. One station with code ‘-99’ has no continent: it remains on the map and in the category counts but is excluded from the continental summaries. The medians describe the reporting network, not continent-wide exposure.
+
+Files: /workspace/map.png, /workspace/categories.csv, /workspace/continents.csv.
+
+RESULT: file_synced=2026-10-20 07:10 UTC; n_stations=2654; n_good=1569; n_moderate=1067; n_unhealthy_for_sensitive_groups=14; n_unhealthy=3; n_very_unhealthy=1; n_hazardous=0; top_continent=Asia; top_continent_median=10.00
+
+Source: OpenAQ (openaq.org), station measurements and category counts; Natural Earth, country-code-to-continent assignments.
+Checked: continental medians independently recomputed and matched; category counts independently checked and total 2,654; coordinates and timestamps valid; CSV headers and row counts match the request. Figure read-back: maximum ≈138.00 at Mumbai and minimum ≈0.00 at ITD match the table; period, category colours, legend and annotations are correct—PASS.

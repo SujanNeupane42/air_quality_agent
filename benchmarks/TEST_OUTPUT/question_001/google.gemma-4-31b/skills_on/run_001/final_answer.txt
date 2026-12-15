@@ -1,0 +1,11 @@
+The June 2023 wildfire smoke in New York City was highly unusual, with 7 days exceeding the 95th percentile of daily PM2.5 means for all Junes from 2000 to 2025. The peak occurred on 2023-06-06, with a daily mean of 29.15 µg/m³, which falls in the Moderate category (9.1-35.4 µg/m³).
+
+For the grid cell representing New York City (centre 40.50 N, 73.75 W), the June normal from 2000 to 2025 (N = 780 days) is as follows:
+- Mean: 7.53 µg/m³
+- Median: 6.42 µg/m³
+- 5th percentile (p05): 1.60 µg/m³
+- 95th percentile (p95): 17.36 µg/m³
+
+The daily series for May to July 2023 is shown in /workspace/series.png, and the spatial distribution of PM2.5 across North America on the worst day (2023-06-06) is mapped in /workspace/map.png. This data is based on MERRA2_CNN_HAQAST_PM2.5 model estimates.
+
+RESULT: cell_lat=40.5; cell_lon=-73.75; june_mean=7.53; june_median=6.42; june_p05=1.60; june_p95=17.36; worst_date=2023-06-06; worst_pm25=29.15; june_2023_days_above_p95=7

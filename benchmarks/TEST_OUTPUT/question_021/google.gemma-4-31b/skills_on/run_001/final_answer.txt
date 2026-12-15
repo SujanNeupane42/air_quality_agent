@@ -1,0 +1,14 @@
+Among the six cities, **Seoul** has the highest median PM2.5 concentration. 来看 the current air quality based on reference-grade monitors within 25 miles of each city center: 来看
+
+*   Seoul: 114 stations, median 17.00 µg/m³
+*   Busan: 34 stations, median 11.00 µg/m³
+*   Bangkok: 71 stations, median 15.10 µg/m³
+*   Chicago: 13 stations, median 3.70 µg/m³
+*   Mexico City: No reference-grade stations within 25 miles reported
+*   Rio de Janeiro: 19 stations, median 3.10 µg/m³
+
+These values were measured by OpenAQ reference monitors (synced 2026-10-26 23:10 UTC) at coordinates provided for each city. Distributions are shown in /workspace/chart.png.
+
+Source: OpenAQ (openaq.org)
+
+Checked: Reference-grade filter applied; 25-mile radius used; medians recomputed from station lists; figure /workspace/chart.png read back: Seoul max ≈25, Rio min ≈1 (table: medians 17.00, 3.10), Mexico City blank; labels and source OK.

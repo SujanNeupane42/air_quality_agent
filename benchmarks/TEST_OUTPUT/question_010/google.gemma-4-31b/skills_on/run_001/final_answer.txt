@@ -1,0 +1,5 @@
+Global surface PM2.5 levels have increased slightly between the two periods, with an area-weighted global mean rising from 12.74 µg/m³ to 13.28 µg/m³. The global change is an increase of 4.20 %. The spatial distribution of these changes is shown in the map, where blue areas indicate improvements (decreases) and red areas indicate worsening conditions (increases). 2000-2004 and 2021-2025 means and their percent changes were computed for every land grid cell and saved to /workspace/cells.csv. (MERRA-2 CNN daily means, Gupta et al., 2026, 60,935 land grid cells, area-weighted means). 
+
+Figure check /workspace/map.png: Robinson projection, global extent, coastlines and borders present; colorbar centered at 0 with label 'PM2.5 percent change (2000-2004 to 2021-2025) (%)'; title and data source included; data corresponds to the calculated percent changes (diverging red-blue) -> PASS
+
+RESULT: n_cells=60935; global_early=12.74; global_late=13.28; global_change_percent=4.20%;

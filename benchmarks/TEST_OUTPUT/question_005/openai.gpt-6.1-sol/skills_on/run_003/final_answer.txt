@@ -1,0 +1,39 @@
+The land-area share with an annual mean above 35 µg/m³ was largest in **2008, at 10.39 %**. The share above the WHO annual guideline of 5 µg/m³ increased from 58.47 % in 2000 to 61.98 % in 2025; the area-weighted global mean increased from 12.09 to 12.80 µg/m³.
+
+These are MERRA-2 CNN model estimates for N = 60,935 land-containing grid cells each year, not monitor measurements or population-weighted exposure. Following your definition, each cell’s annual mean gives every UTC day equal weight, and ‘above’ means strictly greater than 5 or 35 µg/m³. Both shares and the global mean use cell-area weights proportional to cos(latitude). The denominator is the area represented by these land-containing cells: Antarctica is excluded, and coastal cells can include water, so this is not an exact coastline-clipped measure of all the world’s land.
+
+| Year | Share above 5 (%) | Share above 35 (%) | Global mean (µg/m³) |
+|---|---:|---:|---:|
+| 2000 | 58.47 | 7.76 | 12.09 |
+| 2001 | 61.56 | 8.04 | 12.67 |
+| 2002 | 63.03 | 7.82 | 12.84 |
+| 2003 | 64.19 | 8.43 | 13.01 |
+| 2004 | 63.69 | 9.06 | 13.12 |
+| 2005 | 63.18 | 9.11 | 13.15 |
+| 2006 | 63.58 | 8.74 | 13.14 |
+| 2007 | 64.08 | 9.75 | 13.64 |
+| 2008 | 62.44 | 10.39 | 13.68 |
+| 2009 | 63.17 | 9.64 | 13.41 |
+| 2010 | 62.09 | 9.86 | 13.53 |
+| 2011 | 63.98 | 9.45 | 13.51 |
+| 2012 | 64.90 | 9.30 | 13.60 |
+| 2013 | 61.09 | 9.03 | 12.98 |
+| 2014 | 63.21 | 8.26 | 12.98 |
+| 2015 | 64.68 | 8.80 | 13.30 |
+| 2016 | 62.91 | 8.11 | 12.93 |
+| 2017 | 63.90 | 8.92 | 13.35 |
+| 2018 | 64.47 | 9.29 | 13.68 |
+| 2019 | 64.85 | 8.08 | 13.17 |
+| 2020 | 64.70 | 7.71 | 12.94 |
+| 2021 | 65.17 | 9.09 | 13.55 |
+| 2022 | 63.36 | 9.11 | 13.41 |
+| 2023 | 66.18 | 8.12 | 13.20 |
+| 2024 | 66.28 | 7.84 | 13.42 |
+| 2025 | 61.98 | 8.12 | 12.80 |
+
+Files: /workspace/shares.csv contains the requested columns and percentages at higher precision; /workspace/chart.png charts both shares and the global mean in two panels.
+
+RESULT: share_above_5_2000=58.47; share_above_5_2025=61.98; share_above_35_2000=7.76; share_above_35_2025=8.12; year_max_share_above_35=2008; max_share_above_35=10.39; global_mean_2000=12.09; global_mean_2025=12.80
+
+Source: All annual means and land-area shares: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: Independent latitude-band calculations matched all results to 2 decimals; every cell-year had 365 or 366 days; CSV headers and 26 rows verified. Chart read-back matched both shares’ maxima/minima (66.28/58.47 % and 10.39/7.71 %) and the global mean’s maximum/minimum (13.68/12.09 µg/m³).

@@ -1,0 +1,23 @@
+Delhi’s unhealthy-or-worse share fell from **77.53 % to 66.58 %**, but its Hazardous days increased from 32 to 49. Beijing’s unhealthy-or-worse share also fell, from 40.82 % to 30.41 %; Los Angeles’s Good share declined from 24.11 % to 22.74 %.
+
+Each entry below is **days (percent of 365 days)**. USG means Unhealthy for Sensitive Groups.
+
+| City | Year | Good | Moderate | USG | Unhealthy | Very Unhealthy | Hazardous |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Delhi | 2015 | 0 (0.00 %) | 25 (6.85 %) | 57 (15.62 %) | 163 (44.66 %) | 88 (24.11 %) | 32 (8.77 %) |
+| Delhi | 2025 | 0 (0.00 %) | 67 (18.36 %) | 55 (15.07 %) | 116 (31.78 %) | 78 (21.37 %) | 49 (13.42 %) |
+| Beijing | 2015 | 0 (0.00 %) | 106 (29.04 %) | 110 (30.14 %) | 129 (35.34 %) | 20 (5.48 %) | 0 (0.00 %) |
+| Beijing | 2025 | 0 (0.00 %) | 130 (35.62 %) | 124 (33.97 %) | 102 (27.95 %) | 9 (2.47 %) | 0 (0.00 %) |
+| Los Angeles | 2015 | 88 (24.11 %) | 277 (75.89 %) | 0 (0.00 %) | 0 (0.00 %) | 0 (0.00 %) | 0 (0.00 %) |
+| Los Angeles | 2025 | 83 (22.74 %) | 281 (76.99 %) | 1 (0.27 %) | 0 (0.00 %) | 0 (0.00 %) | 0 (0.00 %) |
+
+These are MERRA-2 CNN model estimates, not monitor measurements, for the cells containing your supplied coordinates in Delhi, India; Beijing, China; and Los Angeles, California, United States. Their centres are respectively 28.500 N, 77.500 E; 40.000 N, 116.250 E; and 34.000 N, 118.125 W. The analysis uses 365 UTC-day means per city-year, N = 2,190 daily values across three cells and two years.
+
+Following your requested US EPA 2024 scale, daily PM2.5 was truncated to one decimal before classification: Good 0.0–9.0, Moderate 9.1–35.4, Unhealthy for Sensitive Groups 35.5–55.4, Unhealthy 55.5–125.4, Very Unhealthy 125.5–225.4, and Hazardous ≥225.5 µg/m³. Unhealthy or worse combines the last three categories. Grid-cell daily means smooth local peaks; these counts do not establish regulatory compliance. Rounded percentages may not sum exactly to 100.00 %.
+
+Files: /workspace/categories.csv and /workspace/chart.png.
+
+RESULT: delhi_2015_hazardous_days=32; delhi_2025_hazardous_days=49; delhi_2015_unhealthy_or_worse_percent=77.53; delhi_2025_unhealthy_or_worse_percent=66.58; beijing_2015_unhealthy_or_worse_percent=40.82; beijing_2025_unhealthy_or_worse_percent=30.41; los_angeles_2015_good_percent=24.11; los_angeles_2025_good_percent=22.74
+
+Source: All counts and percentages use MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: All 36 counts matched independent SQL classification; combined counts matched direct daily thresholds; CSV headers and 365 unique days per city-year verified. Chart read back: largest shares 44.66 %, 35.62 % and 76.99 %, respectively, matched the table; zero segments, labels and legend checked.

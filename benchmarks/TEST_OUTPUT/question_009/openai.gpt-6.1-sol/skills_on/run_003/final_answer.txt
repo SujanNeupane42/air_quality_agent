@@ -1,0 +1,15 @@
+The largest above-threshold area was **499,439.58 km² on 2023-06-22**, covering 208 cells. This follows your definition of daily mean PM2.5 strictly above 35 µg/m³; the dataset cannot determine how much of that pollution came specifically from Canadian wildfire smoke.
+
+- Cells in the box: 3,742.
+- Days with affected area strictly above 250,000 km²: 6.
+- Total cell-days above 35 µg/m³ during June: 1,765.
+- Mean affected area over all 30 days: 146,524.22 km².
+
+The daily counts and areas for every date from 2023-06-01 through 2023-06-30 are in /workspace/daily_area.csv, with exactly the requested columns: `date`, `n_cells_above_35`, `area_km2`. The daily area chart is /workspace/chart.png.
+
+These are MERRA-2 CNN model estimates for UTC days, using land-containing grid cells whose centres fall within 20–55 N, 105–50 W, including 188 cells on the box edges. Each affected cell contributes `(0.5 × 111.32) × (0.625 × 111.32) × cos(latitude)` km². This counts full grid-cell areas, including coastal cells—not coastline-clipped land or a directly observed smoke footprint.
+
+RESULT: n_cells_in_box=3742; worst_date=2023-06-22; worst_area_km2=499439.58; worst_n_cells=208; days_over_250000_km2=6; total_cell_days_above_35=1765; mean_area_km2=146524.22
+
+Source: All counts and areas use MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: Independent latitude-band aggregation matched every daily count and area; all 30 CSV dates and exact headers verified. Chart read-back matched the maximum of 499,439.58 km² on 2023-06-22 and minimum of 5,969.56 km² on 2023-06-11; labels and legend passed.

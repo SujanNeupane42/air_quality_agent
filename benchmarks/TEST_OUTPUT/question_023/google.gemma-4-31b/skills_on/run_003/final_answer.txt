@@ -1,0 +1,15 @@
+The GEOS-FP machine-learning forecast predicts a PM2.5 mean of **30.75 µg/m³** for Bangkok on the day after the model run date. 13.764 N, 100.499 E, 0.57 miles from the city center, the forecast point for the model run of 2026-10-27 provides the following values for 2026-10-28 UTC (N = 8 steps):
+
+- Mean: 30.75 µg/m³
+- Minimum: 25.81 µg/m³
+- Maximum: 34.59 µg/m³
+- Time of maximum: 02:30 (Indochina Time, 2026-10-29)
+- Daily AQI: 91
+
+Figure check /workspace/chart.png: max ≈34.6 at 10-29 02:30, min ≈25.8 at 10-28 11:30 (table: 34.59, 25.81); title period, labels, legend OK; every element explained in the figure -> PASS.
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1)
+
+Checked: Day 2 stats (mean, min, max) recomputed from the 8 forecast steps; max time converted from UTC to ICT (UTC+7); distance calculated via haversine formula; figure read back matches the table.
+
+RESULT: model_run_date=2026-10-27; point_lat=13.76; point_lon=100.50; distance_miles=0.57; day2_mean=30.75; day2_min=25.81; day2_max=34.59; day2_max_time_local=02:30; daily_aqi_day2=91

@@ -1,0 +1,27 @@
+**January** is the most common peak month across the box: 2,405 of 11,143 land cells (21.58 %). September is second, with 1,553 cells (13.94 %).
+
+Using the stated box (35 S-40 N, 20 W-60 E), I used MERRA-2 CNN daily grid estimates from 2000-01-01 through 2025-12-31. For each land-cell centre inside the box, peak month is the calendar month with the highest mean of its daily PM2.5 values over the full period; shares are percentages of the box's land cells by count, not area-weighted. The mapped month is a grid-cell estimate, not a monitor reading; peak_pm25 in the cell file is the corresponding monthly mean concentration in µg/m³.
+
+| Month | Cells | Share |
+|---:|---:|---:|
+| 1 | 2,405 | 21.58 % |
+| 2 | 472 | 4.24 % |
+| 3 | 1,237 | 11.10 % |
+| 4 | 992 | 8.90 % |
+| 5 | 1,135 | 10.19 % |
+| 6 | 214 | 1.92 % |
+| 7 | 974 | 8.74 % |
+| 8 | 1,026 | 9.21 % |
+| 9 | 1,553 | 13.94 % |
+| 10 | 258 | 2.32 % |
+| 11 | 307 | 2.76 % |
+| 12 | 570 | 5.12 % |
+
+The cells containing Kano (12.000 N, 8.750 E) peak in April; Johannesburg (26.000 S, 28.125 E) in July; Cairo (30.000 N, 31.250 E) in January; and Riyadh (24.500 N, 46.875 E) in February.
+
+Files: /workspace/cells.csv (one row per cell), /workspace/peak_months.csv (12 month counts and shares), and /workspace/map.png.
+
+RESULT: n_cells=11143; most_common_month=1; most_common_share=21.58 %; second_month=9; second_share=13.94 %; kano_peak_month=4; johannesburg_peak_month=7; cairo_peak_month=1; riyadh_peak_month=2
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: 133,716 cell-month means formed 11,143 cells with 12 months each; independent pivot/idxmax counts matched the ranking; city cells and CSV headers/row counts checked. Figure check /workspace/map.png: month colorbar, title, axes, box outline and 11,143 plotted cells checked against the table; scalar extrema are not applicable to categorical month values -> PASS.

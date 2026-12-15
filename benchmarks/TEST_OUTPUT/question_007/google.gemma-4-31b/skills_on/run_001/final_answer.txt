@@ -1,0 +1,20 @@
+PM2.5 concentrations in South and East Asia are significantly higher in winter than in summer, with the regional average being **2.65** times higher. 2018 was the most polluted winter in the study period. Over two-thirds of the region's land cells (67.94 %) exhibit a winter-to-summer PM2.5 ratio greater than 2, while 12.55 % exceed a ratio of 5. 
+
+Across the 2001-2025 period, the area-weighted regional means were 43.62 µg/m³ in winter and 16.49 µg/m³ in summer. The highest regional winter mean occurred in 2018, reaching 47.01 µg/m³. 
+
+These results are based on MERRA-2 CNN daily means (history dataset) for 7,824 land grid cells within the bounding box 5-50 N, 60-140 E. Seasonal means were calculated for winter (December to February) and summer (June to August) from 2001 to 2025. Regional values were computed as area-weighted means using the cosine of latitude as the weight. 
+
+- Regional winter mean: 43.62 µg/m³
+- Regional summer mean: 16.49 µg/m³
+- Regional ratio: 2.65
+- Highest regional winter: 2018 (47.01 µg/m³)
+- Share of cells with ratio > 2: 67.94 %
+- Share of cells with ratio > 5: 12.55 %
+
+Files: /workspace/seasons.csv, /workspace/cells.csv, /workspace/map.png.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070)
+
+Checked: Regional means were recomputed using cell-weighted sums (match to 2 decimals); 7,824 land cells identified in the box; figure /workspace/map.png shows the expected spatial pattern of winter-to-summer ratios across South and East Asia, with values correctly mapped to the p98 capped scale. 
+
+RESULT: n_cells=7824; region_winter_mean=43.62; region_summer_mean=16.49; region_ratio=2.65; year_max_winter=2018; max_winter_mean=47.01; share_cells_ratio_above_2=67.94; share_cells_ratio_above_5=12.55

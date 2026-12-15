@@ -1,0 +1,9 @@
+Of 5,919 distinct forecast points, 338 had at least one 3-hour value at or above 55.5 µg/m³, and 55 had at least 8 consecutive unhealthy values. The longest run was **24 consecutive 3-hour steps (72 hours)**, reached by 16 points; its highest value was 261.45 µg/m³ at 28.635760 N, 77.224450 E.
+
+I applied the question's US EPA 2024 threshold (≥55.5 µg/m³) to all 24 steps in order, including steps already elapsed at the time stated; these remain forecasts, not observations. All 55 qualifying points, with longest_run and each point's 24-step maximum, are listed in /workspace/sustained.csv. The map shows the 24-step maximum at every point; its color scale is capped at p98. The values are from the GEOS-FP ML forecast, run 2026-10-19, in the file synced 2026-10-19 15:30 UTC; identical coordinate/time aliases were combined by their mean, with differences below 0.0001 µg/m³.
+
+RESULT: model_run_date=2026-10-19; n_points=5919; n_points_any_unhealthy=338; n_points_8_consecutive=55; longest_run=24; n_points_at_longest=16; max_pm25=261.45
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+
+Checked: a second vectorized calculation matched the per-point streak results; all points had 24 values at 3-hour intervals. Figure check /workspace/map.png: brightest area includes northern India, matching the table maximum 261.45 at 28.635760 N, 77.224450 E; the darkest point is on the western South American coast, matching the minimum point maximum 2.68 at 17.099430 S, 70.681922 W. Title, coordinates, color bar, period and p98 cap checked; PASS.

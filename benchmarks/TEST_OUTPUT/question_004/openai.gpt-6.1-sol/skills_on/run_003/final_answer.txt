@@ -1,0 +1,12 @@
+In 2025, **51.47 %** of the world’s modeled land-grid area had at least one daily PM2.5 mean above 35 µg/m³, and 14.19 % had more than 100 such days. Of 60,935 land cells, 9 were above the threshold on all 365 days, while 33,926 had no such day.
+
+Counts follow your definition exactly: daily mean strictly greater than 35 µg/m³. They cover 2025-01-01 through 2025-12-31, using 365 UTC-day model estimates per cell from MERRA-2 CNN, not monitor measurements or regulatory compliance assessments. Area shares use cosine-of-latitude weights across the archive’s land-containing cells; whole coastal cells count, and Antarctica is excluded.
+
+The map ranges from 0 days—for example, at 60.000 S, 26.250 W—to 365 days—for example, at 0.500 N, 33.750 E. Its colour scale is capped at 254 days, with higher counts shown in the upper colour extension and all nine maximum cells marked.
+
+Files: /workspace/cells.csv contains exactly `lat, lon, days_above_35`, one row per land cell; /workspace/map.png contains the global count map.
+
+RESULT: n_cells=60935; share_area_any_day=51.47; share_area_over_100_days=14.19; n_cells_all_365_days=9; n_cells_no_day=33926
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070), used for all counts and area shares.
+Checked: all five results matched an independent SQL calculation; every cell had 365 days; CSV headers and unique centres verified; map read back with maximum 365 and minimum 0 matching the table.

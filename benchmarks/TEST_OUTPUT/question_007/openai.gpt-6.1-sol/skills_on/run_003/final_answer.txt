@@ -1,0 +1,49 @@
+Winter PM2.5 was **2.65 times the summer level** across the supplied South and East Asia box over 2001–2025: 43.62 versus 16.49 µg/m³. That is 27.13 µg/m³, or 164.58 %, higher in winter.
+
+The highest regional winter mean was in 2018, at 47.01 µg/m³. Of the 7,824 land cells, 5,316 had a winter/summer ratio strictly above 2 (67.94 %), and 982 had a ratio strictly above 5 (12.55 %). These are shares of cells, as requested—not shares of land area.
+
+Following your definition, winter is December–February, named for its January year, and summer is June–August. Thus winter 2001 includes December 2000. The MERRA-2 CNN model estimates cover 25 complete winters and 25 summers, with 2,256 winter days and 2,300 summer days per cell. Cells were selected by their centres within 5–50 N, 60–140 E, including 240 cells on the box edges. Regional means use cos(latitude) area weights and equal weight per day; overall ratios divide the pooled winter mean by the pooled summer mean, rather than averaging annual or cell ratios. These are land-area model estimates, not monitor measurements or population-weighted exposure.
+
+### Regional values by year
+
+Winter and summer means are in µg/m³; ratios are dimensionless.
+
+| Year | Winter | Summer | Ratio |
+|---:|---:|---:|---:|
+| 2001 | 39.66 | 15.73 | 2.52 |
+| 2002 | 41.47 | 17.01 | 2.44 |
+| 2003 | 41.55 | 16.86 | 2.46 |
+| 2004 | 41.22 | 16.68 | 2.47 |
+| 2005 | 41.67 | 16.00 | 2.60 |
+| 2006 | 44.45 | 16.69 | 2.66 |
+| 2007 | 46.46 | 16.34 | 2.84 |
+| 2008 | 43.66 | 17.52 | 2.49 |
+| 2009 | 46.48 | 16.70 | 2.78 |
+| 2010 | 44.98 | 16.30 | 2.76 |
+| 2011 | 45.85 | 17.55 | 2.61 |
+| 2012 | 45.21 | 16.56 | 2.73 |
+| 2013 | 43.30 | 15.51 | 2.79 |
+| 2014 | 46.29 | 16.65 | 2.78 |
+| 2015 | 44.94 | 16.70 | 2.69 |
+| 2016 | 43.21 | 15.19 | 2.84 |
+| 2017 | 44.01 | 15.99 | 2.75 |
+| 2018 | 47.01 | 17.42 | 2.70 |
+| 2019 | 44.21 | 16.85 | 2.62 |
+| 2020 | 41.12 | 14.87 | 2.77 |
+| 2021 | 44.89 | 16.29 | 2.76 |
+| 2022 | 40.78 | 16.36 | 2.49 |
+| 2023 | 42.84 | 16.97 | 2.52 |
+| 2024 | 43.11 | 16.22 | 2.66 |
+| 2025 | 42.09 | 17.17 | 2.45 |
+
+### Map and files
+
+The cell-ratio map ranges from 0.34 at 25.000 N, 60.000 E to 26.36 at 48.000 N, 107.500 E. Its colour scale is capped at p98 = 8.51; larger ratios remain unchanged in the CSV.
+
+- /workspace/seasons.csv — 25 rows; columns year, winter, summer, ratio.
+- /workspace/cells.csv — 7,824 rows; columns lat, lon, winter, summer, ratio, using cell-centre coordinates and pooled seasonal means.
+- /workspace/map.png — cell winter/summer ratios over 2001–2025.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070), for all seasonal means, ratios, cell shares, and map values.
+Checked: independent weighted daily aggregation reproduced the pooled and all annual regional means to 2 decimals; 35,646,144 cell-days accounted for; CSV headers, row counts, and values verified; map minimum 0.34 and maximum 26.36 matched the table, with labels and scale checked.
+RESULT: n_cells=7824; region_winter_mean=43.62; region_summer_mean=16.49; region_ratio=2.65; year_max_winter=2018; max_winter_mean=47.01; share_cells_ratio_above_2=67.94; share_cells_ratio_above_5=12.55

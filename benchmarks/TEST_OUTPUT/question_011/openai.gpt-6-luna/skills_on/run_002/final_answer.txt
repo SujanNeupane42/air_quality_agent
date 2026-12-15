@@ -1,0 +1,8 @@
+2015 had the highest September-October area-weighted mean, **21.31 µg/m³**; 2019 was lower at 17.40 µg/m³. Both exceeded the 26-year climatology of 12.62 µg/m³, and 2015 was 1.69 times that climatology. The highest daily area-weighted mean in 2015 was 29.33 µg/m³ on 2015-10-20 (UTC); 2015 also had the most cell-days above 55.5 µg/m³, with 1,362.
+
+The box was evaluated using the 680 land-grid cells whose centres fall within 6 S-6 N, 95-120 E. Yearly means are area-weighted by cos(latitude), averaged over all 61 September-October daily means; cell-days are unweighted counts strictly above 55.5 µg/m³. The chart and 26-row CSV are /workspace/chart.png and /workspace/haze.csv.
+
+RESULT: n_cells=680; mean_2015=21.31; mean_2019=17.40; climatology=12.62; ratio_2015_to_climatology=1.69; worst_date_2015=2015-10-20; worst_day_mean_2015=29.33; year_max_cell_days=2015; max_cell_days=1362
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: 680 cells contributed on each of 61 days per year; direct raw-row weighted means matched the daily-aggregate route within 0.000000000002 µg/m³ and cell-day counts matched exactly. Figure chart.png read back: mean-series maximum ≈21.3 in 2015 and minimum ≈7.9 in 2022; cell-day maximum 1,362 in 2015; plotted extrema matched the table, with title, axes, legend, and units OK.
