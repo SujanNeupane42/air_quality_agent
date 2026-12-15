@@ -1,0 +1,5 @@
+question_id: question_006
+short_name: least-squares trends of six regional boxes, 2000-2025
+complexity: high
+datasets: history
+category: trend, regional

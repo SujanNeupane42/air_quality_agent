@@ -1,0 +1,5 @@
+question_id: question_008
+short_name: peak month of PM2.5 across Africa and the Middle East
+complexity: medium
+datasets: history
+category: seasonal, map, regional

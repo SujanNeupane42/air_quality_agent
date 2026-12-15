@@ -1,0 +1,5 @@
+question_id: question_024
+short_name: forecast over the contiguous United States box: day-2 means against the 24-hour levels
+complexity: low
+datasets: forecast
+category: regional, standards, forecast

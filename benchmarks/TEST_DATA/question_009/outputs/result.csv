@@ -1,0 +1,8 @@
+name,value
+n_cells_in_box,3742
+worst_date,2023-06-22
+worst_area_km2,499439.57986903517
+worst_n_cells,208
+days_over_250000_km2,6
+total_cell_days_above_35,1765
+mean_area_km2,146524.21509870706

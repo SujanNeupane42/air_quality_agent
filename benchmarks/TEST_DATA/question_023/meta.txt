@@ -1,0 +1,5 @@
+question_id: question_023
+short_name: Bangkok forecast for the UTC day after the model run, from the nearest forecast point
+complexity: low
+datasets: forecast
+category: forecast_place

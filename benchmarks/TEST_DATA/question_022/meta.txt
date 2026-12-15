@@ -1,0 +1,5 @@
+question_id: question_022
+short_name: short-range consistency of the reference-grade network: every site against its nearest neighbour
+complexity: high
+datasets: latest
+category: network, correlation, spatial

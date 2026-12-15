@@ -1,0 +1,5 @@
+question_id: question_007
+short_name: winter-to-summer ratio over South and East Asia, winters 2001-2025
+complexity: high
+datasets: history
+category: seasonal, regional, map

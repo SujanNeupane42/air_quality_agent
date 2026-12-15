@@ -1,0 +1,5 @@
+question_id: question_021
+short_name: six cities compared from their reference-grade sites within 25 miles, with their spread
+complexity: medium
+datasets: latest
+category: current_place, ranking, network

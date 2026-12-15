@@ -1,0 +1,10 @@
+name,value
+n_cells,680
+mean_2015,21.311430861101197
+mean_2019,17.396497300116156
+climatology,12.622567223143218
+ratio_2015_to_climatology,1.6883594663712407
+worst_date_2015,2015-10-20
+worst_day_mean_2015,29.33292361433108
+year_max_cell_days,2015
+max_cell_days,1362

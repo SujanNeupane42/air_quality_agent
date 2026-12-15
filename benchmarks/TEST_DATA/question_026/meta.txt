@@ -1,0 +1,5 @@
+question_id: question_026
+short_name: day-1 to day-3 change of the forecast over the Africa box, with a map of the change
+complexity: medium
+datasets: forecast
+category: change, map, regional, standards

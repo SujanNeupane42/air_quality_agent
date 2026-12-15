@@ -1,0 +1,5 @@
+question_id: question_003
+short_name: seasonal cycle of five cities 2000-2025 and their peak months
+complexity: low
+datasets: history
+category: history_place, seasonal

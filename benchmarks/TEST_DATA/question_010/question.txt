@@ -1,0 +1,3 @@
+Question: Where has PM2.5 improved and where has it worsened? For every land grid cell compute the mean of 2000-2004, the mean of 2021-2025 and the percent change, and map the percent change for the whole world. 
+Files: write exactly these files, under exactly these names: /workspace/cells.csv (columns lat, lon, early, late, change_percent: one row per land cell, lat and lon its centre), /workspace/map.png.
+RESULT: End your answer with one line in exactly this form, numbers to 2 decimals: RESULT: n_cells=<integer>; global_early=<value>; global_late=<value>; global_change_percent=<percent>; 

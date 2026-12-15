@@ -1,0 +1,5 @@
+question_id: question_009
+short_name: land area under the June 2023 Canadian smoke, day by day
+complexity: medium
+datasets: history
+category: episodes, exposure, standards, regional

@@ -1,0 +1,5 @@
+question_id: question_028
+short_name: sustained unhealthy air in the newest forecast run, every point in the world
+complexity: high
+datasets: forecast
+category: episodes, standards, global, map

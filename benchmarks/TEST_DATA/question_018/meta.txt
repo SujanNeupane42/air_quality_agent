@@ -1,0 +1,5 @@
+question_id: question_018
+short_name: countries ranked by the median of their reference-grade sites right now
+complexity: low
+datasets: latest
+category: ranking, network, standards

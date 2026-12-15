@@ -1,0 +1,9 @@
+name,value
+n_cells,7824
+region_winter_mean,43.61641734679875
+region_summer_mean,16.485295739132244
+region_ratio,2.6457770632081266
+year_max_winter,2018
+max_winter_mean,47.00568750539826
+share_cells_ratio_above_2,67.94478527607362
+share_cells_ratio_above_5,12.551124744376278

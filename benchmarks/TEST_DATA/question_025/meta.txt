@@ -1,0 +1,5 @@
+question_id: question_025
+short_name: diurnal cycle of the forecast over South Korea and at the point nearest Seoul
+complexity: medium
+datasets: forecast
+category: diurnal, borders, forecast_place

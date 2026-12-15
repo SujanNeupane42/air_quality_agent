@@ -1,0 +1,5 @@
+question_id: question_015
+short_name: long-term change in seven cities, one of them in a sea cell
+complexity: medium
+datasets: history
+category: history_place, trend, data_availability

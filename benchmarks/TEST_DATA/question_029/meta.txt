@@ -1,0 +1,5 @@
+question_id: question_029
+short_name: Seoul now and tomorrow against the same calendar dates in 2000-2025
+complexity: medium
+datasets: history, latest, forecast
+category: cross_dataset, current_place, forecast_place, seasonal

@@ -1,0 +1,5 @@
+question_id: question_013
+short_name: day-to-day coherence of PM2.5 between Delhi, Lahore and Mumbai
+complexity: medium
+datasets: history
+category: history_place, seasonal, correlation

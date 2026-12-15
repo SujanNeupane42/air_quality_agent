@@ -1,0 +1,5 @@
+question_id: question_019
+short_name: low-cost sensors against the reference sites within a mile, measured within an hour
+complexity: medium
+datasets: latest
+category: sensor_comparison, correlation, network

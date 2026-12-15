@@ -1,0 +1,5 @@
+question_id: question_027
+short_name: countries of Africa ranked by the day-2 forecast at their points, Natural Earth borders
+complexity: medium
+datasets: forecast
+category: ranking, borders, regional, standards

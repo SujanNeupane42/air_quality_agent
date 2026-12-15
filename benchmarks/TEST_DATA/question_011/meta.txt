@@ -1,0 +1,5 @@
+question_id: question_011
+short_name: September-October haze over Sumatra and Borneo, 2015 and 2019 against the climatology
+complexity: medium
+datasets: history
+category: episodes, seasonal, regional, standards

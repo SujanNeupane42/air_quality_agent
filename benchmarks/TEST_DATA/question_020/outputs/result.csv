@@ -1,0 +1,11 @@
+name,value
+file_synced,2026-10-26 23:10 UTC
+n_stations,2719
+n_good,1693
+n_moderate,998
+n_unhealthy_for_sensitive_groups,19
+n_unhealthy,9
+n_very_unhealthy,0
+n_hazardous,0
+top_continent,Asia
+top_continent_median,12.0

@@ -1,0 +1,5 @@
+question_id: question_030
+short_name: forecast against the reference-grade monitors right now, station-point pairs world-wide
+complexity: medium
+datasets: latest, forecast
+category: cross_dataset, correlation, global

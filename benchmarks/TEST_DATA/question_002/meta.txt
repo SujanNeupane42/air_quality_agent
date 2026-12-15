@@ -1,0 +1,5 @@
+question_id: question_002
+short_name: South Asia April 2020 against the April 2015-2019 average, difference map by country borders
+complexity: high
+datasets: history
+category: regional, map, borders

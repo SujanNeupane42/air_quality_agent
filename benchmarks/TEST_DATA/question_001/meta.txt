@@ -1,0 +1,5 @@
+question_id: question_001
+short_name: New York City June 2023 smoke against the June normal, with a regional map of the worst day
+complexity: medium
+datasets: history
+category: episodes, history_place, map, regional

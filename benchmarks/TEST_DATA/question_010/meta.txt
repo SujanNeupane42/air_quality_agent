@@ -1,0 +1,5 @@
+question_id: question_010
+short_name: global change map, 2021-2025 against 2000-2004
+complexity: medium
+datasets: history
+category: trend, map, global

@@ -1,0 +1,5 @@
+question_id: question_020
+short_name: world map of the reference-grade sites by EPA category, summarised by continent
+complexity: medium
+datasets: latest
+category: map, global, standards, borders

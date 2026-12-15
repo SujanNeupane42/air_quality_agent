@@ -1,0 +1,10 @@
+name,value
+cell_lat,40.5
+cell_lon,-73.75
+june_mean,7.529797604603645
+june_median,6.42015528678894
+june_p05,1.5983415484428405
+june_p95,17.360362720489498
+worst_date,2023-06-06
+worst_pm25,29.150314331054688
+june_2023_days_above_p95,7
