@@ -9,7 +9,7 @@ skills: true                            # false = the system prompt has no skill
 
 geocoder:                               
   url: https://nominatim.openstreetmap.org/search
-  user_agent: air_quality_agent (https://github.com/AERONETAQ/air_quality_agent)   # Nominatim asks every application to name itself
+  user_agent: air_quality_agent (https://github.com/SujanNeupane42/air_quality_agent)   # Nominatim asks every application to name itself
   max_places_per_call: 10               # geocode never looks up more places than this in one call (1 request per second)
 
 
