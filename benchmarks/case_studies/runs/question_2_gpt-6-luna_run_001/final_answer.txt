@@ -1,0 +1,27 @@
+The map-area maximum was **173.09 µg/m³** on 2026-07-15, at 50.000 N, 88.750 W in the Thunder Bay District area of Ontario. The six city-cell series peaked at 89.78 µg/m³ in Milwaukee on 2026-07-16.
+
+Map-cell maxima and minima (daily means):
+- 2026-07-14: max 103.99 at 62.000 N, 108.750 W (South Slave Region, Northwest Territories; at the map's northern edge); min 1.07 at 61.250 N, 73.125 W.
+- 2026-07-15: max 173.09 at 50.000 N, 88.750 W (Thunder Bay District area, Ontario); min 1.37 at 52.500 N, 70.313 W.
+- 2026-07-16: max 154.51 at 51.750 N, 88.750 W (Kenora District area, Ontario); min 0.97 at 60.500 N, 70.938 W.
+- 2026-07-17: max 113.13 at 48.500 N, 87.813 W (Thunder Bay District/Lake Superior area); min 0.00 at 50.750 N, 89.688 W. The model grid includes large lakes. Values above 100 are shown at the darkest end of the map scale.
+
+The table gives daily UTC means from the same-date gridded runs. 2026-07-13 to 2026-07-16 are hindcasts (not forecasts); 2026-07-17 to 2026-07-20 are forecasts. For 2026-07-17, the forecast product was selected where both products were available. Each named place is represented by its containing forecast-grid cell (one cell per place): Milwaukee, 43.000 N, 87.813 W; Chicago, 42.000 N, 87.500 W; Detroit, 42.250 N, 83.125 W; Toronto, 43.750 N, 79.375 W; New York, 40.750 N, 74.063 W; NASA Goddard, Greenbelt, 39.000 N, 76.875 W. These are model estimates, not monitor measurements. The maps contain 22,573 cells per day; the city series covers 6 cells over 8 days.
+
+City-cell daily mean PM2.5 (µg/m³):
+
+| Date | Product | Milwaukee | Chicago | Detroit | Toronto | New York | Greenbelt, Maryland (NASA Goddard) |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 2026-07-13 | hindcast | 8.28 | 16.23 | 9.77 | 11.95 | 10.35 | 14.91 |
+| 2026-07-14 | hindcast | 9.77 | 14.75 | 12.06 | 14.11 | 14.81 | 13.76 |
+| 2026-07-15 | hindcast | 15.55 | 20.61 | 15.24 | 29.38 | 37.79 | 26.26 |
+| 2026-07-16 | hindcast | 89.78 | 88.09 | 52.09 | 82.68 | 81.59 | 35.30 |
+| 2026-07-17 | forecast | 44.36 | 54.59 | 84.73 | 23.40 | 35.57 | 41.70 |
+| 2026-07-18 | forecast | 29.24 | 19.30 | 32.39 | 39.03 | 26.15 | 33.05 |
+| 2026-07-19 | forecast | 49.52 | 36.56 | 36.49 | 8.75 | 8.21 | 14.55 |
+| 2026-07-20 | forecast | 33.91 | 20.40 | 17.78 | 7.83 | 5.84 | 13.68 |
+
+Files: /workspace/maps.png, /workspace/chart.png, /workspace/cities.csv (place, date, product, pm25; 48 rows), and /workspace/cells.csv (date, lat, lon, pm25; 90,292 rows).
+
+Source: Seo and Gupta (2026), archived gridded PM2.5 forecast, https://doi.org/10.1038/s41612-026-01437-1; supplied NOAA-21 VIIRS true-colour images.
+Checked: city and map row counts and CSV headers match the request; daily map maxima independently recomputed from the archive. maps.png read-back maxima/minima were approximately 103.99/1.07, 173.09/1.37, 154.51/0.97, and 113.13/0.00 µg/m³ at the coordinates above; panel dates, product labels, image/map alignment, boundaries and colour scale checked. chart.png read-back maximum was Milwaukee on 2026-07-16 (~89.8) and minimum New York on 2026-07-20 (~5.8), matching the table; lines, markers, legend, divider and axes checked.

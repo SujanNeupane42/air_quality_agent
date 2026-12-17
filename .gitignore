@@ -8,3 +8,6 @@ __pycache__/
 sync/logs/
 sync/state/
 .env
+
+# raw forecast files of example 2 (427 MB): kept out of git, shared by link
+benchmarks/case_studies/question_2/forecast_archive/

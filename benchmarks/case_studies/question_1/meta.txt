@@ -1,0 +1,4 @@
+question_id: question_1
+short_name: Wildfire-smoke seasons in the western United States, 2016-2025: days above 35 µg/m³ per year, maps of the two worst years
+datasets: history
+category: episodes, regional, standards, map

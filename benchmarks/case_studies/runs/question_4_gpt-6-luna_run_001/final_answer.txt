@@ -1,0 +1,21 @@
+**2021 was the worst year**, with a July-October West mean of **10.68 µg/m³**; 2020 was next at 9.56 µg/m³. The highest cell-season averages in those years were 35.50 µg/m³ at 38.500 N, 120.000 W (Alpine County, California) in 2021 and 35.12 µg/m³ at 36.500 N, 118.125 W (Inyo County, California) in 2020. These are model grid-cell averages, not monitor readings.
+
+| Year | Average PM2.5 (µg/m³) |
+|---:|---:|
+| 2016 | 3.44 |
+| 2017 | 7.06 |
+| 2018 | 7.52 |
+| 2019 | 3.18 |
+| 2020 | 9.56 |
+| 2021 | 10.68 |
+| 2022 | 4.35 |
+| 2023 | 4.10 |
+| 2024 | 6.05 |
+| 2025 | 4.17 |
+
+The West is Washington, Oregon, California, Idaho, Nevada, Montana, Wyoming, Utah, Colorado, Arizona, and New Mexico. For each year I averaged July-October daily MERRA-2 CNN estimates within each grid cell, then area-weighted those cell averages by cos(latitude); N = 1,038 land grid cells per year and N = 10 years. This is a land-area-weighted mean, not a population-weighted exposure. The maps use a shared 0-25 µg/m³ scale, with higher cell values shown at the pointed cap.
+
+The requested tables are saved at /workspace/years.csv and /workspace/cells.csv.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 daily grid-cell estimates (Gupta et al., 2026), https://doi.org/10.1002/gdj3.70070.
+Checked: the 2021 mean recomputed directly from 127,674 daily cell values across 1,038 cells (10.683769 vs 10.683769 µg/m³); all ten annual cell counts, CSV headers, and row counts verified. Figure check /workspace/chart.png: visual maximum 10.68 in 2021 and minimum 3.18 in 2019 match the table; labels, values, colours, and margins OK -> PASS. Figure check /workspace/maps.png: all ten panels' extrema locations match the cell table; max/min in µg/m³ at cell centres (max / min): 2016 17.52 at 44.000 N, 115.625 W / 1.10 at 36.500 N, 103.750 W; 2017 23.68 at 47.000 N, 114.375 W / 1.91 at 35.000 N, 105.000 W; 2018 31.48 at 37.500 N, 119.375 W / 1.79 at 35.000 N, 105.000 W; 2019 13.15 at 34.000 N, 118.125 W / 0.90 at 43.500 N, 109.375 W; 2020 35.12 at 36.500 N, 118.125 W / 3.25 at 48.500 N, 106.875 W; 2021 35.50 at 38.500 N, 120.000 W / 2.88 at 35.000 N, 105.000 W; 2022 21.64 at 37.500 N, 119.375 W / 1.23 at 36.500 N, 103.750 W; 2023 13.58 at 44.000 N, 121.875 W / 0.96 at 43.500 N, 109.375 W; 2024 25.14 at 44.500 N, 115.000 W / 1.71 at 35.000 N, 105.000 W; 2025 13.56 at 47.500 N, 120.625 W / 1.26 at 39.500 N, 116.250 W. Values over 25 are saturated as indicated by the pointed color scale; panel titles, state borders, scale, and labels OK -> PASS.

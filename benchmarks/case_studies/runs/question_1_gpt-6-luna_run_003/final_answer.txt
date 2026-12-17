@@ -1,0 +1,23 @@
+The worst July-October season was **2021, at 8.54 days**; 2020 followed at 7.22. These are area-weighted mean exceedance days per grid cell, not the number of distinct days when the whole West exceeded the threshold.
+
+Using your definition of the West and the July-October period, I counted daily grid-cell means strictly above 35 µg/m³, then averaged cell counts with cosine-latitude area weights across 1,038 land cells per year (10 seasons). These are MERRA-2 CNN daily model estimates, weighted by land area rather than population.
+
+| Year | Area-weighted mean days above 35 µg/m³ |
+|---:|---:|
+| 2016 | 0.24 |
+| 2017 | 4.21 |
+| 2018 | 4.44 |
+| 2019 | **0.06** |
+| 2020 | 7.22 |
+| 2021 | **8.54** |
+| 2022 | 0.85 |
+| 2023 | 0.88 |
+| 2024 | 1.90 |
+| 2025 | 0.73 |
+
+The exceedance-day pattern was strongest in California in 2020: its within-state area-weighted mean was 19.36 days per cell, followed by Oregon at 10.26 and Idaho at 9.18. In 2021, Nevada led at 18.28 days per cell, followed by Idaho at 15.99, Oregon at 13.59 and Montana at 13.11. The highest individual cell counts were 49 days at 37.500 N, 119.375 W in 2020 and 51 days at 40.500 N, 120.000 W in 2021.
+
+Files: /workspace/years.csv (columns year, days_above_35); /workspace/cells_worst_years.csv (columns year, lat, lon, days; 1,038 cells for each worst year); /workspace/chart.png; /workspace/maps.png.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 daily grid-cell estimates (Gupta et al., 2026), https://doi.org/10.1002/gdj3.70070.
+Checked: independently recomputed the annual area-weighted means from daily exceedance rows (match within floating precision); confirmed 1,038 unique cells per year and the CSV headers and row counts. Figure check chart.png: maximum 8.54 in 2021 and minimum 0.06 in 2019 match the table; title, labels and legend OK. Figure check maps.png: maxima 49 in 2020 at 37.500 N, 119.375 W and 51 in 2021 at 40.500 N, 120.000 W match the cell table; minima are 0 in both panels; panel titles, labels, color scale and state-border key OK -> PASS.

@@ -1,0 +1,49 @@
+place,date,product,pm25
+Chicago,2026-07-13,hindcast,16.234375
+Chicago,2026-07-14,hindcast,14.75
+Chicago,2026-07-15,hindcast,20.609375
+Chicago,2026-07-16,hindcast,88.0859375
+Chicago,2026-07-17,forecast,54.59375
+Chicago,2026-07-18,forecast,19.296875
+Chicago,2026-07-19,forecast,36.5625
+Chicago,2026-07-20,forecast,20.3984375
+Detroit,2026-07-13,hindcast,9.765625
+Detroit,2026-07-14,hindcast,12.0625
+Detroit,2026-07-15,hindcast,15.2421875
+Detroit,2026-07-16,hindcast,52.09375
+Detroit,2026-07-17,forecast,84.734375
+Detroit,2026-07-18,forecast,32.390625
+Detroit,2026-07-19,forecast,36.4921875
+Detroit,2026-07-20,forecast,17.78125
+"Greenbelt, Maryland (NASA Goddard)",2026-07-13,hindcast,14.9140625
+"Greenbelt, Maryland (NASA Goddard)",2026-07-14,hindcast,13.7578125
+"Greenbelt, Maryland (NASA Goddard)",2026-07-15,hindcast,26.2578125
+"Greenbelt, Maryland (NASA Goddard)",2026-07-16,hindcast,35.296875
+"Greenbelt, Maryland (NASA Goddard)",2026-07-17,forecast,41.703125
+"Greenbelt, Maryland (NASA Goddard)",2026-07-18,forecast,33.0546875
+"Greenbelt, Maryland (NASA Goddard)",2026-07-19,forecast,14.546875
+"Greenbelt, Maryland (NASA Goddard)",2026-07-20,forecast,13.6796875
+Milwaukee,2026-07-13,hindcast,8.28125
+Milwaukee,2026-07-14,hindcast,9.7734375
+Milwaukee,2026-07-15,hindcast,15.546875
+Milwaukee,2026-07-16,hindcast,89.78125
+Milwaukee,2026-07-17,forecast,44.359375
+Milwaukee,2026-07-18,forecast,29.2421875
+Milwaukee,2026-07-19,forecast,49.5234375
+Milwaukee,2026-07-20,forecast,33.9140625
+New York,2026-07-13,hindcast,10.3515625
+New York,2026-07-14,hindcast,14.8125
+New York,2026-07-15,hindcast,37.7890625
+New York,2026-07-16,hindcast,81.5859375
+New York,2026-07-17,forecast,35.5703125
+New York,2026-07-18,forecast,26.1484375
+New York,2026-07-19,forecast,8.2109375
+New York,2026-07-20,forecast,5.8359375
+Toronto,2026-07-13,hindcast,11.9453125
+Toronto,2026-07-14,hindcast,14.109375
+Toronto,2026-07-15,hindcast,29.3828125
+Toronto,2026-07-16,hindcast,82.6796875
+Toronto,2026-07-17,forecast,23.3984375
+Toronto,2026-07-18,forecast,39.03125
+Toronto,2026-07-19,forecast,8.75
+Toronto,2026-07-20,forecast,7.828125

@@ -1,0 +1,261 @@
+city,year,dataset,cbsa,monitors
+"Albuquerque, NM",2000,4.092528301835712,"Albuquerque, NM",6.6
+"Albuquerque, NM",2001,3.7155974935178886,"Albuquerque, NM",6.4
+"Albuquerque, NM",2002,4.27016065137027,"Albuquerque, NM",6.3
+"Albuquerque, NM",2003,4.048600777534589,"Albuquerque, NM",6.9
+"Albuquerque, NM",2004,3.4820052795722836,"Albuquerque, NM",6.8
+"Albuquerque, NM",2005,3.6961476741588277,"Albuquerque, NM",7.0
+"Albuquerque, NM",2006,3.8842192827022237,"Albuquerque, NM",7.6
+"Albuquerque, NM",2007,3.4917869349865063,"Albuquerque, NM",6.7
+"Albuquerque, NM",2008,3.5413149267109367,"Albuquerque, NM",5.9
+"Albuquerque, NM",2009,3.8127567614594553,"Albuquerque, NM",5.5
+"Albuquerque, NM",2010,4.148241318251989,"Albuquerque, NM",5.3
+"Albuquerque, NM",2011,4.795194988258897,"Albuquerque, NM",6.9
+"Albuquerque, NM",2012,4.294536896416398,"Albuquerque, NM",7.4
+"Albuquerque, NM",2013,4.0028202527189904,"Albuquerque, NM",5.7
+"Albuquerque, NM",2014,3.6628499545463145,"Albuquerque, NM",6.4
+"Albuquerque, NM",2015,3.6595048253666866,"Albuquerque, NM",6.6
+"Albuquerque, NM",2016,3.306450791509384,"Albuquerque, NM",5.4
+"Albuquerque, NM",2017,4.01259087552763,"Albuquerque, NM",5.6
+"Albuquerque, NM",2018,4.121284858759952,"Albuquerque, NM",5.1
+"Albuquerque, NM",2019,3.496485659275969,"Albuquerque, NM",5.1
+"Albuquerque, NM",2020,4.688626408658393,"Albuquerque, NM",5.4
+"Albuquerque, NM",2021,4.605038421611264,"Albuquerque, NM",5.7
+"Albuquerque, NM",2022,4.275513486747872,"Albuquerque, NM",5.4
+"Albuquerque, NM",2023,3.2792805865202865,"Albuquerque, NM",4.5
+"Albuquerque, NM",2024,3.4593558908323123,"Albuquerque, NM",5.1
+"Albuquerque, NM",2025,3.71956808518057,"Albuquerque, NM",5.3
+"Butte, MT",2000,5.337953860886762,"Butte-Silver Bow, MT",13.5
+"Butte, MT",2001,4.704960581925634,"Butte-Silver Bow, MT",7.0
+"Butte, MT",2002,4.283769809934374,"Butte-Silver Bow, MT",6.8
+"Butte, MT",2003,5.294974885309395,"Butte-Silver Bow, MT",9.7
+"Butte, MT",2004,4.4637460892745215,"Butte-Silver Bow, MT",8.5
+"Butte, MT",2005,4.868582110624914,"Butte-Silver Bow, MT",10.3
+"Butte, MT",2006,4.77788903730577,"Butte-Silver Bow, MT",10.8
+"Butte, MT",2007,5.934240676375897,"Butte-Silver Bow, MT",12.8
+"Butte, MT",2008,4.078885747733986,"Butte-Silver Bow, MT",10.1
+"Butte, MT",2009,4.570377104154035,"Butte-Silver Bow, MT",9.8
+"Butte, MT",2010,4.721313155718046,"Butte-Silver Bow, MT",9.7
+"Butte, MT",2011,4.420066846852599,"Butte-Silver Bow, MT",9.9
+"Butte, MT",2012,6.277055395390493,"Butte-Silver Bow, MT",11.2
+"Butte, MT",2013,4.710080325021727,"Butte-Silver Bow, MT",9.6
+"Butte, MT",2014,4.2691558371667995,"Butte-Silver Bow, MT",9.1
+"Butte, MT",2015,5.6884476128812524,"Butte-Silver Bow, MT",10.5
+"Butte, MT",2016,4.626170987357472,"Butte-Silver Bow, MT",7.3
+"Butte, MT",2017,8.346278225732584,"Butte-Silver Bow, MT",13.3
+"Butte, MT",2018,5.926058688361759,"Butte-Silver Bow, MT",5.6
+"Butte, MT",2019,4.696019291714446,"Butte-Silver Bow, MT",5.3
+"Butte, MT",2020,6.280122159344089,"Butte-Silver Bow, MT",6.0
+"Butte, MT",2021,8.956973899492663,"Butte-Silver Bow, MT",9.7
+"Butte, MT",2022,5.325098441847383,"Butte-Silver Bow, MT",7.8
+"Butte, MT",2023,5.752532755925435,"Butte-Silver Bow, MT",7.3
+"Butte, MT",2024,7.591579228751565,"Butte-Silver Bow, MT",8.3
+"Butte, MT",2025,5.45512629889258,"Butte-Silver Bow, MT",5.9
+"Denver, CO",2000,7.011036357267307,"Denver-Aurora-Lakewood, CO",9.8
+"Denver, CO",2001,7.234444638311047,"Denver-Aurora-Lakewood, CO",10.5
+"Denver, CO",2002,6.890016819679574,"Denver-Aurora-Lakewood, CO",9.6
+"Denver, CO",2003,6.200248959456404,"Denver-Aurora-Lakewood, CO",9.5
+"Denver, CO",2004,5.815036920901856,"Denver-Aurora-Lakewood, CO",8.4
+"Denver, CO",2005,5.762014360950418,"Denver-Aurora-Lakewood, CO",8.8
+"Denver, CO",2006,5.180594411206572,"Denver-Aurora-Lakewood, CO",8.1
+"Denver, CO",2007,5.541628166257518,"Denver-Aurora-Lakewood, CO",8.9
+"Denver, CO",2008,4.793692391752545,"Denver-Aurora-Lakewood, CO",7.6
+"Denver, CO",2009,4.889247770505409,"Denver-Aurora-Lakewood, CO",7.0
+"Denver, CO",2010,5.597432476690371,"Denver-Aurora-Lakewood, CO",7.2
+"Denver, CO",2011,5.192883977824694,"Denver-Aurora-Lakewood, CO",6.7
+"Denver, CO",2012,5.905584322624519,"Denver-Aurora-Lakewood, CO",7.3
+"Denver, CO",2013,5.66092897375969,"Denver-Aurora-Lakewood, CO",7.2
+"Denver, CO",2014,5.101665819344455,"Denver-Aurora-Lakewood, CO",6.8
+"Denver, CO",2015,5.546172600004771,"Denver-Aurora-Lakewood, CO",6.7
+"Denver, CO",2016,4.924755031456713,"Denver-Aurora-Lakewood, CO",6.2
+"Denver, CO",2017,5.802988539656548,"Denver-Aurora-Lakewood, CO",6.6
+"Denver, CO",2018,5.683879227181004,"Denver-Aurora-Lakewood, CO",6.8
+"Denver, CO",2019,5.02765023087802,"Denver-Aurora-Lakewood, CO",6.5
+"Denver, CO",2020,7.603449130725991,"Denver-Aurora-Lakewood, CO",6.8
+"Denver, CO",2021,6.604903306373179,"Denver-Aurora-Lakewood, CO",7.7
+"Denver, CO",2022,5.61623000755702,"Denver-Aurora-Lakewood, CO",5.7
+"Denver, CO",2023,5.44487631598564,"Denver-Aurora-Lakewood, CO",6.0
+"Denver, CO",2024,5.526890294880815,"Denver-Aurora-Lakewood, CO",5.7
+"Denver, CO",2025,5.632300236127148,"Denver-Aurora-Lakewood, CO",5.5
+"Las Vegas, NV",2000,5.914933682709444,"Las Vegas-Henderson-Paradise, NV",4.2
+"Las Vegas, NV",2001,6.182539734285172,"Las Vegas-Henderson-Paradise, NV",4.2
+"Las Vegas, NV",2002,6.421215026345972,"Las Vegas-Henderson-Paradise, NV",4.0
+"Las Vegas, NV",2003,6.6598628769182175,"Las Vegas-Henderson-Paradise, NV",3.7
+"Las Vegas, NV",2004,6.217165598452417,"Las Vegas-Henderson-Paradise, NV",3.4
+"Las Vegas, NV",2005,7.172254437289826,"Las Vegas-Henderson-Paradise, NV",3.8
+"Las Vegas, NV",2006,6.812131626801948,"Las Vegas-Henderson-Paradise, NV",3.5
+"Las Vegas, NV",2007,6.987856878238182,"Las Vegas-Henderson-Paradise, NV",4.0
+"Las Vegas, NV",2008,5.6421244991281645,"Las Vegas-Henderson-Paradise, NV",4.4
+"Las Vegas, NV",2009,5.982262474380128,"Las Vegas-Henderson-Paradise, NV",3.9
+"Las Vegas, NV",2010,4.894329737718791,"Las Vegas-Henderson-Paradise, NV",3.4
+"Las Vegas, NV",2011,6.080999702215195,"Las Vegas-Henderson-Paradise, NV",3.7
+"Las Vegas, NV",2012,7.32883744389633,"Las Vegas-Henderson-Paradise, NV",5.0
+"Las Vegas, NV",2013,5.6937149923141686,"Las Vegas-Henderson-Paradise, NV",5.2
+"Las Vegas, NV",2014,5.483188350314963,"Las Vegas-Henderson-Paradise, NV",4.6
+"Las Vegas, NV",2015,6.241978610378422,"Las Vegas-Henderson-Paradise, NV",4.9
+"Las Vegas, NV",2016,5.415569408995206,"Las Vegas-Henderson-Paradise, NV",6.0
+"Las Vegas, NV",2017,5.8644201172949515,"Las Vegas-Henderson-Paradise, NV",4.5
+"Las Vegas, NV",2018,5.362131654889616,"Las Vegas-Henderson-Paradise, NV",3.5
+"Las Vegas, NV",2019,5.031180924830371,"Las Vegas-Henderson-Paradise, NV",3.2
+"Las Vegas, NV",2020,8.5864702886571,"Las Vegas-Henderson-Paradise, NV",4.4
+"Las Vegas, NV",2021,6.834595041405665,"Las Vegas-Henderson-Paradise, NV",4.1
+"Las Vegas, NV",2022,4.965235609224398,"Las Vegas-Henderson-Paradise, NV",3.6
+"Las Vegas, NV",2023,5.086665804908701,"Las Vegas-Henderson-Paradise, NV",3.4
+"Las Vegas, NV",2024,4.502619332710251,"Las Vegas-Henderson-Paradise, NV",4.0
+"Las Vegas, NV",2025,4.539589199301314,"Las Vegas-Henderson-Paradise, NV",3.6
+"Los Angeles, CA",2000,14.239028866336644,"Los Angeles-Long Beach-Anaheim, CA",21.2
+"Los Angeles, CA",2001,15.409795336200766,"Los Angeles-Long Beach-Anaheim, CA",21.9
+"Los Angeles, CA",2002,15.958839456675804,"Los Angeles-Long Beach-Anaheim, CA",20.0
+"Los Angeles, CA",2003,14.517184137971434,"Los Angeles-Long Beach-Anaheim, CA",18.4
+"Los Angeles, CA",2004,14.273705499256895,"Los Angeles-Long Beach-Anaheim, CA",17.2
+"Los Angeles, CA",2005,13.923968498347557,"Los Angeles-Long Beach-Anaheim, CA",15.4
+"Los Angeles, CA",2006,13.553266347271123,"Los Angeles-Long Beach-Anaheim, CA",13.9
+"Los Angeles, CA",2007,14.447557857918413,"Los Angeles-Long Beach-Anaheim, CA",14.7
+"Los Angeles, CA",2008,13.030166955104942,"Los Angeles-Long Beach-Anaheim, CA",13.5
+"Los Angeles, CA",2009,13.493667062667951,"Los Angeles-Long Beach-Anaheim, CA",12.6
+"Los Angeles, CA",2010,12.403882977407273,"Los Angeles-Long Beach-Anaheim, CA",10.6
+"Los Angeles, CA",2011,13.30432823406507,"Los Angeles-Long Beach-Anaheim, CA",11.2
+"Los Angeles, CA",2012,13.502055477900583,"Los Angeles-Long Beach-Anaheim, CA",11.0
+"Los Angeles, CA",2013,13.089393734605345,"Los Angeles-Long Beach-Anaheim, CA",10.5
+"Los Angeles, CA",2014,13.153892400819961,"Los Angeles-Long Beach-Anaheim, CA",10.4
+"Los Angeles, CA",2015,13.116555624138819,"Los Angeles-Long Beach-Anaheim, CA",10.1
+"Los Angeles, CA",2016,12.328200824599449,"Los Angeles-Long Beach-Anaheim, CA",10.0
+"Los Angeles, CA",2017,13.467985208067175,"Los Angeles-Long Beach-Anaheim, CA",10.8
+"Los Angeles, CA",2018,13.660172568282036,"Los Angeles-Long Beach-Anaheim, CA",11.3
+"Los Angeles, CA",2019,12.147935340829092,"Los Angeles-Long Beach-Anaheim, CA",9.7
+"Los Angeles, CA",2020,15.059180768135468,"Los Angeles-Long Beach-Anaheim, CA",12.2
+"Los Angeles, CA",2021,14.105276780912321,"Los Angeles-Long Beach-Anaheim, CA",11.3
+"Los Angeles, CA",2022,13.175934658638418,"Los Angeles-Long Beach-Anaheim, CA",9.7
+"Los Angeles, CA",2023,12.244805829002432,"Los Angeles-Long Beach-Anaheim, CA",9.3
+"Los Angeles, CA",2024,13.490874130543464,"Los Angeles-Long Beach-Anaheim, CA",11.2
+"Los Angeles, CA",2025,13.275805726933152,"Los Angeles-Long Beach-Anaheim, CA",11.1
+"Phoenix, AZ",2000,8.883319252338566,"Phoenix-Mesa-Chandler, AZ",9.6
+"Phoenix, AZ",2001,7.236069714206539,"Phoenix-Mesa-Chandler, AZ",8.5
+"Phoenix, AZ",2002,8.100098725540997,"Phoenix-Mesa-Chandler, AZ",9.8
+"Phoenix, AZ",2003,8.333759496963188,"Phoenix-Mesa-Chandler, AZ",9.2
+"Phoenix, AZ",2004,6.429060117143099,"Phoenix-Mesa-Chandler, AZ",8.4
+"Phoenix, AZ",2005,7.897559621562697,"Phoenix-Mesa-Chandler, AZ",8.8
+"Phoenix, AZ",2006,7.89107660267451,"Phoenix-Mesa-Chandler, AZ",9.1
+"Phoenix, AZ",2007,8.602920391461621,"Phoenix-Mesa-Chandler, AZ",9.4
+"Phoenix, AZ",2008,7.747609361110489,"Phoenix-Mesa-Chandler, AZ",9.4
+"Phoenix, AZ",2009,7.902954528756338,"Phoenix-Mesa-Chandler, AZ",8.7
+"Phoenix, AZ",2010,6.75211507277946,"Phoenix-Mesa-Chandler, AZ",7.3
+"Phoenix, AZ",2011,8.191014283650542,"Phoenix-Mesa-Chandler, AZ",9.8
+"Phoenix, AZ",2012,7.882179403891329,"Phoenix-Mesa-Chandler, AZ",9.1
+"Phoenix, AZ",2013,7.273623101352013,"Phoenix-Mesa-Chandler, AZ",7.8
+"Phoenix, AZ",2014,8.20811441532553,"Phoenix-Mesa-Chandler, AZ",7.8
+"Phoenix, AZ",2015,7.5941497877852555,"Phoenix-Mesa-Chandler, AZ",7.2
+"Phoenix, AZ",2016,6.995879765742464,"Phoenix-Mesa-Chandler, AZ",7.6
+"Phoenix, AZ",2017,7.709429882323906,"Phoenix-Mesa-Chandler, AZ",7.6
+"Phoenix, AZ",2018,7.0049149251964,"Phoenix-Mesa-Chandler, AZ",8.2
+"Phoenix, AZ",2019,5.691625239097909,"Phoenix-Mesa-Chandler, AZ",6.6
+"Phoenix, AZ",2020,8.861662406087573,"Phoenix-Mesa-Chandler, AZ",8.2
+"Phoenix, AZ",2021,7.862920785276857,"Phoenix-Mesa-Chandler, AZ",8.2
+"Phoenix, AZ",2022,6.859441745771121,"Phoenix-Mesa-Chandler, AZ",7.6
+"Phoenix, AZ",2023,5.699146873820318,"Phoenix-Mesa-Chandler, AZ",7.0
+"Phoenix, AZ",2024,6.593965035074396,"Phoenix-Mesa-Chandler, AZ",8.0
+"Phoenix, AZ",2025,6.717890636888269,"Phoenix-Mesa-Chandler, AZ",8.3
+"Portland, OR",2000,4.348389118258419,"Portland-Vancouver-Hillsboro, OR-WA",9.8
+"Portland, OR",2001,4.280674782109587,"Portland-Vancouver-Hillsboro, OR-WA",8.7
+"Portland, OR",2002,4.295991154239602,"Portland-Vancouver-Hillsboro, OR-WA",8.4
+"Portland, OR",2003,4.187101606636832,"Portland-Vancouver-Hillsboro, OR-WA",8.2
+"Portland, OR",2004,4.102693059649623,"Portland-Vancouver-Hillsboro, OR-WA",9.3
+"Portland, OR",2005,4.133776647015794,"Portland-Vancouver-Hillsboro, OR-WA",9.2
+"Portland, OR",2006,4.022599646244964,"Portland-Vancouver-Hillsboro, OR-WA",9.8
+"Portland, OR",2007,3.771913567512003,"Portland-Vancouver-Hillsboro, OR-WA",8.1
+"Portland, OR",2008,4.350850238826106,"Portland-Vancouver-Hillsboro, OR-WA",8.4
+"Portland, OR",2009,4.356439208657775,"Portland-Vancouver-Hillsboro, OR-WA",7.6
+"Portland, OR",2010,3.790823486243209,"Portland-Vancouver-Hillsboro, OR-WA",6.3
+"Portland, OR",2011,4.553418800683871,"Portland-Vancouver-Hillsboro, OR-WA",8.3
+"Portland, OR",2012,4.27722303227323,"Portland-Vancouver-Hillsboro, OR-WA",7.3
+"Portland, OR",2013,4.964386635773803,"Portland-Vancouver-Hillsboro, OR-WA",8.7
+"Portland, OR",2014,4.47367929799916,"Portland-Vancouver-Hillsboro, OR-WA",6.3
+"Portland, OR",2015,5.281713390187042,"Portland-Vancouver-Hillsboro, OR-WA",7.2
+"Portland, OR",2016,3.8624213803661327,"Portland-Vancouver-Hillsboro, OR-WA",5.6
+"Portland, OR",2017,5.434267629499304,"Portland-Vancouver-Hillsboro, OR-WA",7.9
+"Portland, OR",2018,5.455264367061119,"Portland-Vancouver-Hillsboro, OR-WA",7.4
+"Portland, OR",2019,4.535313940987195,"Portland-Vancouver-Hillsboro, OR-WA",6.4
+"Portland, OR",2020,5.48550792201295,"Portland-Vancouver-Hillsboro, OR-WA",10.7
+"Portland, OR",2021,4.931349025605476,"Portland-Vancouver-Hillsboro, OR-WA",6.4
+"Portland, OR",2022,5.123840708438665,"Portland-Vancouver-Hillsboro, OR-WA",7.1
+"Portland, OR",2023,4.952764466772341,"Portland-Vancouver-Hillsboro, OR-WA",6.5
+"Portland, OR",2024,4.4000771099426705,"Portland-Vancouver-Hillsboro, OR-WA",4.9
+"Portland, OR",2025,4.511463612399689,"Portland-Vancouver-Hillsboro, OR-WA",6.3
+"Salt Lake City, UT",2000,9.706993922509783,"Salt Lake City, UT",11.0
+"Salt Lake City, UT",2001,9.615098536177857,"Salt Lake City, UT",12.4
+"Salt Lake City, UT",2002,7.9651896403260425,"Salt Lake City, UT",12.7
+"Salt Lake City, UT",2003,8.135293754649489,"Salt Lake City, UT",9.6
+"Salt Lake City, UT",2004,8.26334917284752,"Salt Lake City, UT",14.2
+"Salt Lake City, UT",2005,8.758364489960345,"Salt Lake City, UT",11.0
+"Salt Lake City, UT",2006,7.681009221566867,"Salt Lake City, UT",9.7
+"Salt Lake City, UT",2007,8.46134422658241,"Salt Lake City, UT",11.4
+"Salt Lake City, UT",2008,6.65300522565516,"Salt Lake City, UT",10.3
+"Salt Lake City, UT",2009,8.049214450137256,"Salt Lake City, UT",10.9
+"Salt Lake City, UT",2010,7.138314729357419,"Salt Lake City, UT",9.9
+"Salt Lake City, UT",2011,8.2467306978082,"Salt Lake City, UT",8.2
+"Salt Lake City, UT",2012,8.45542875583706,"Salt Lake City, UT",8.3
+"Salt Lake City, UT",2013,8.153008621522826,"Salt Lake City, UT",11.3
+"Salt Lake City, UT",2014,7.5682556047831495,"Salt Lake City, UT",7.5
+"Salt Lake City, UT",2015,7.570603698287925,"Salt Lake City, UT",7.4
+"Salt Lake City, UT",2016,7.278955617237612,"Salt Lake City, UT",7.9
+"Salt Lake City, UT",2017,7.826979997223371,"Salt Lake City, UT",8.2
+"Salt Lake City, UT",2018,8.289442402042754,"Salt Lake City, UT",7.9
+"Salt Lake City, UT",2019,6.990852816790751,"Salt Lake City, UT",6.4
+"Salt Lake City, UT",2020,8.29162016103828,"Salt Lake City, UT",7.0
+"Salt Lake City, UT",2021,9.193548806562816,"Salt Lake City, UT",8.4
+"Salt Lake City, UT",2022,7.517129812869307,"Salt Lake City, UT",7.4
+"Salt Lake City, UT",2023,7.613644398565162,"Salt Lake City, UT",6.6
+"Salt Lake City, UT",2024,7.077658202397368,"Salt Lake City, UT",6.3
+"Salt Lake City, UT",2025,6.804517000668669,"Salt Lake City, UT",5.6
+"Seattle, WA",2000,5.2754834263376855,"Seattle-Tacoma-Bellevue, WA",11.8
+"Seattle, WA",2001,5.027820027527744,"Seattle-Tacoma-Bellevue, WA",10.7
+"Seattle, WA",2002,5.035051144475807,"Seattle-Tacoma-Bellevue, WA",10.4
+"Seattle, WA",2003,4.7741949112447974,"Seattle-Tacoma-Bellevue, WA",9.8
+"Seattle, WA",2004,5.018996239522767,"Seattle-Tacoma-Bellevue, WA",10.3
+"Seattle, WA",2005,5.094789044211988,"Seattle-Tacoma-Bellevue, WA",10.3
+"Seattle, WA",2006,4.351679391322071,"Seattle-Tacoma-Bellevue, WA",9.3
+"Seattle, WA",2007,4.383995926053557,"Seattle-Tacoma-Bellevue, WA",8.8
+"Seattle, WA",2008,4.8754805064266495,"Seattle-Tacoma-Bellevue, WA",8.5
+"Seattle, WA",2009,4.922158318839661,"Seattle-Tacoma-Bellevue, WA",8.9
+"Seattle, WA",2010,4.258821450357567,"Seattle-Tacoma-Bellevue, WA",7.2
+"Seattle, WA",2011,4.304701330563794,"Seattle-Tacoma-Bellevue, WA",7.4
+"Seattle, WA",2012,4.766567744925374,"Seattle-Tacoma-Bellevue, WA",7.6
+"Seattle, WA",2013,5.067001639163657,"Seattle-Tacoma-Bellevue, WA",8.7
+"Seattle, WA",2014,4.790410686437398,"Seattle-Tacoma-Bellevue, WA",7.0
+"Seattle, WA",2015,5.476643937091305,"Seattle-Tacoma-Bellevue, WA",7.9
+"Seattle, WA",2016,4.364231569438033,"Seattle-Tacoma-Bellevue, WA",6.2
+"Seattle, WA",2017,5.625572294813313,"Seattle-Tacoma-Bellevue, WA",8.2
+"Seattle, WA",2018,6.02080025003381,"Seattle-Tacoma-Bellevue, WA",7.9
+"Seattle, WA",2019,4.88269829725566,"Seattle-Tacoma-Bellevue, WA",7.5
+"Seattle, WA",2020,4.825441801971425,"Seattle-Tacoma-Bellevue, WA",9.1
+"Seattle, WA",2021,4.830742413132158,"Seattle-Tacoma-Bellevue, WA",6.0
+"Seattle, WA",2022,5.36956290978275,"Seattle-Tacoma-Bellevue, WA",8.4
+"Seattle, WA",2023,5.148921876655866,"Seattle-Tacoma-Bellevue, WA",7.3
+"Seattle, WA",2024,4.5463143703553195,"Seattle-Tacoma-Bellevue, WA",5.9
+"Seattle, WA",2025,4.8889330710450265,"Seattle-Tacoma-Bellevue, WA",6.1
+"Sheridan, WY",2000,2.3222080221643946,"Sheridan, WY",12.1
+"Sheridan, WY",2001,2.3279160089178443,"Sheridan, WY",11.0
+"Sheridan, WY",2002,2.1582426648433892,"Sheridan, WY",10.1
+"Sheridan, WY",2003,2.4890497336113087,"Sheridan, WY",10.1
+"Sheridan, WY",2004,2.0102273522789686,"Sheridan, WY",10.0
+"Sheridan, WY",2005,1.9939798349693214,"Sheridan, WY",9.5
+"Sheridan, WY",2006,2.1889588590813416,"Sheridan, WY",9.7
+"Sheridan, WY",2007,2.441265993601043,"Sheridan, WY",9.4
+"Sheridan, WY",2008,1.8442250390542172,"Sheridan, WY",8.0
+"Sheridan, WY",2009,2.0082716699638596,"Sheridan, WY",8.4
+"Sheridan, WY",2010,2.0295933741693424,"Sheridan, WY",8.7
+"Sheridan, WY",2011,2.063889774410947,"Sheridan, WY",7.7
+"Sheridan, WY",2012,3.606217952746048,"Sheridan, WY",8.3
+"Sheridan, WY",2013,2.0255063590363993,"Sheridan, WY",6.7
+"Sheridan, WY",2014,1.9533437210007583,"Sheridan, WY",6.5
+"Sheridan, WY",2015,2.9476281479817548,"Sheridan, WY",7.5
+"Sheridan, WY",2016,2.039328019776575,"Sheridan, WY",6.9
+"Sheridan, WY",2017,3.839760737613558,"Sheridan, WY",7.7
+"Sheridan, WY",2018,3.1984454565515663,"Sheridan, WY",7.2
+"Sheridan, WY",2019,1.8927760974797485,"Sheridan, WY",6.0
+"Sheridan, WY",2020,3.4803656029611663,"Sheridan, WY",6.4
+"Sheridan, WY",2021,5.535658387915065,"Sheridan, WY",6.5
+"Sheridan, WY",2022,2.429035956008768,"Sheridan, WY",7.7
+"Sheridan, WY",2023,2.9259255171153846,"Sheridan, WY",6.8
+"Sheridan, WY",2024,4.2065848566148345,"Sheridan, WY",7.3
+"Sheridan, WY",2025,2.109158527288484,"Sheridan, WY",5.0
