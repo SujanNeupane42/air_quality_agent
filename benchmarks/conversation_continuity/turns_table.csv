@@ -1,0 +1,4 @@
+turn,status,steps,tool_calls,input_tokens,uncached_input,cache_read,cache_write,output_tokens,reasoning_tokens,cost_usd,cache read share %,cost so far
+1,ok,3,2,46108,375,29854,15879,1866,1042,0.0035793065,64.7,0.0035793065
+2,ok,4,3,62905,500,60083,2322,2174,1355,0.002230888,95.5,0.0058101945
+3,ok,10,9,215156,1250,194464,19442,17160,13846,0.014387879,90.4,0.0201980735

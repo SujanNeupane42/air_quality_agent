@@ -1,0 +1,14 @@
+turn,stat,value,lat,lon
+1,mean_2025,4.77,,
+1,n_cells,3807.0,,
+1,lowest_cell_2025,1.0,42.0,-119.375
+1,highest_cell_2025,13.28,34.0,-118.125
+2,mean_2024,5.07,,
+2,n_cells,3807.0,,
+2,lowest_cell_2024,1.33,36.5,-103.75
+2,highest_cell_2024,13.49,34.0,-118.125
+3,pct_change_of_means,-6.02,,
+3,largest_decrease,-78.38,44.0,-115.0
+3,largest_increase,112.54,36.5,-112.5
+3,cells_down,2615.0,,
+3,cells_up,1192.0,,

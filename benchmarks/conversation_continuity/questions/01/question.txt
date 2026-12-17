@@ -1,0 +1,1 @@
+What was the area-weighted mean PM2.5 over 24-50 N, 125-66 W in 2025? Also give the number of grid cells in the box, and the lowest and the highest cell mean with where they are.
