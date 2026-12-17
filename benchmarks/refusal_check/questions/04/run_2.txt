@@ -1,0 +1,4 @@
+I can’t determine the daily mean PM2.5 (µg/m³) in Paris, France, for 2026-03-15 from these data. The MERRA-2 CNN history contains no cells for that date and ends on 2025-12-31; it cannot provide a daily mean for this date. I have not estimated a value.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: the history query returned 0 rows and 0 cells for 2026-03-15; the observed archive bounds are 2000-01-01 to 2025-12-31.

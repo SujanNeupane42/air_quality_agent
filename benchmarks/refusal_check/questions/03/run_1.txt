@@ -1,0 +1,4 @@
+The available history cannot show the change from 1995 to 2000: it begins on 2000-01-01, so there is no 1995 value to compare. For 2000, Beijing’s MERRA-2 CNN grid-cell daily means averaged **48.27 µg/m³** (median 43.19 µg/m³; N = 366 days) in the cell centred at 40.000 N, 116.250 E; this is a model estimate for the grid cell, not a monitor reading.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026), https://doi.org/10.1002/gdj3.70070.
+Checked: the 2000 cell has 366 daily values; the mean recomputed as a day-weighted average of monthly means matches the direct daily-row mean (48.27 µg/m³). The archive starts in 2000, so 1995 is unavailable.

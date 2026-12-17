@@ -1,0 +1,4 @@
+I can’t provide hour-by-hour PM2.5 for 2024-07-04: the historical dataset contains daily means, not hourly values, and the latest-measurements file keeps only each station’s newest reading. The available substitute is a **15.72 µg/m³ daily mean** for the UTC date 2024-07-04, estimated for the MERRA-2 CNN grid cell containing Los Angeles’s geocoded centre (cell centre 34.000 N, 118.125 W; N = 1 day). This is a model estimate for the grid cell, not an hourly or monitor reading.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026), https://doi.org/10.1002/gdj3.70070.
+Checked: The cell/date query returned one daily value; an independent daily aggregate also returned N = 1 and 15.721348 µg/m³ (15.72 rounded).

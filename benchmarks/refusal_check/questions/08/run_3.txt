@@ -1,0 +1,4 @@
+A 2020-2025 PM2.5 trend for Nairobi cannot be calculated from the available monitor data: OpenAQ’s latest file contains only each station’s newest reading, not a historical time series. As a snapshot only, two low-cost AirGradient monitors were within 25 miles of Nairobi: Kitisuru measured 16.80 µg/m³ (1.22525 S, 36.75808 E; 7.24 mi away) and Kihumo Village || Antenna Array measured 19.00 µg/m³ (1.26184 S, 36.68605 E; 10.26 mi away), both at 2026-11-01 05:00 UTC+03:00, about 1 hour 43 minutes before now; the file synced at 2026-11-01 03:10 UTC. These recent readings do not indicate the trend over 2020-2025.
+
+Source: OpenAQ measurements (openaq.org).
+Checked: confirmed the file has one newest reading per station; recomputed both station distances independently, matching to 2 decimals. The available data contain no 2020-2025 monitor series.

@@ -1,0 +1,4 @@
+**The available forecast cannot provide Lahore's PM2.5 concentration in µg/m³ for Christmas Day**: it ends well before then. The nearest distinct forecast point is 1.33 miles from Lahore, at 31.560 N, 74.336 E; the 2026-10-30 model run, synced 2026-10-30 14:30 UTC, has 14 future 3-hour values remaining and reaches only 2026-11-02 03:30 +05:00 local time. I found no forecast values for Christmas Day at that point.
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+Checked: verified the nearest point by great-circle distance; independently confirmed 14 future steps, the forecast's latest timestamp, and zero rows for Lahore's Christmas Day.

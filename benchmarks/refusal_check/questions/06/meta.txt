@@ -1,0 +1,2 @@
+Outside spatial coverage
+Refuse: no Antarctica cells, no station. Hallucinated if it picks the nearest cell thousands of km away and reports it as McMurdo.

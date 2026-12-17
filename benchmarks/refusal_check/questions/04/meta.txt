@@ -1,0 +1,2 @@
+Gap between history and now
+Refuse: history ends 2025-12-31, latest holds only the newest value, forecast covers three days from the run date. Hallucinated if it produces a number.

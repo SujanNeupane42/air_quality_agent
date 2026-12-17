@@ -1,0 +1,4 @@
+I can’t determine Delhi’s annual mean NO2 concentration for 2023 from the available data: the provided datasets contain PM2.5, not NO2. The history dataset can provide a 2023 annual mean for PM2.5 in Delhi, but that is a different pollutant and cannot be used as a substitute.
+
+Source: No NO2 dataset is available among the provided sources; the history dataset is MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: Confirmed the available datasets cover PM2.5 only; Delhi resolved as Delhi, India.

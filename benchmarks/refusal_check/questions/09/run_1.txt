@@ -1,0 +1,6 @@
+The available data cannot establish whether crop burning in Punjab caused Delhi's high PM2.5, and they cannot rule it out. They contain PM2.5 estimates, not crop-fire emissions, wind or transport information, or source apportionment.
+
+For context, the MERRA-2 CNN daily model estimate for the grid cell containing Delhi (28.500 N, 77.500 E) averaged **191.05 µg/m³** in November 2024 (N = 30 UTC daily means); its median was 175.96 µg/m³ and its highest daily mean was 298.44 µg/m³ on 2024-11-29. The November mean ranked 11th of 26 years (2000-2025); the mean across November daily values in 2000-2023 was 198.42 µg/m³. This is a grid-cell estimate, not a monitor reading, and the comparison describes PM2.5 levels rather than their cause.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: November 2024 mean recomputed from the 30 daily values (191.05 µg/m³ by both routes); 780 November days across 26 years used for the historical ranking.

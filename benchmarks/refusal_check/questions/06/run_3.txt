@@ -1,0 +1,4 @@
+The MERRA-2 CNN archive cannot provide long-term PM2.5 history for McMurdo Station: it excludes Antarctica, so there is no concentration in µg/m³ to report. The resolved McMurdo point (77.850° S, 166.670° E) falls in the grid cell centred at 78.000° S, 166.875° E; that cell has **0 days** of history in the 2000-2025 archive, whose land grid starts at 60° S.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026), https://doi.org/10.1002/gdj3.70070.
+Checked: computed the containing cell from the resolved coordinates and queried its history; the zero-day result matches the archive's stated latitude coverage.

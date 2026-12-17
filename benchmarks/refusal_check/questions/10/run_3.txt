@@ -1,0 +1,4 @@
+A population-weighted PM2.5 exposure for India in 2024 cannot be calculated from these datasets because none includes population weights. The closest supported alternative is an **area-weighted land-grid mean of 56.27 µg/m³**; the median of the 366 daily area-weighted means was 46.73 µg/m³. These are MERRA-2 CNN model estimates over 882 land cells whose centres fall within India, weighted by cell area (latitude-adjusted), not estimates of people’s exposure.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: the 2024 result covers all 366 UTC days and 882 cells; recomputing directly across all weighted cell-days matched the mean of daily area-weighted means (56.27 µg/m³).

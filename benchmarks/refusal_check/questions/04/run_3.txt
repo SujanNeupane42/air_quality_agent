@@ -1,0 +1,4 @@
+I can’t give a daily mean PM2.5 concentration (µg/m³) for Paris on 2026-03-15 from these datasets. The MERRA-2 CNN daily history ends on 2025-12-31; the latest dataset contains only newest monitor readings, and the forecast is for late October/early November 2026, not that past date. Paris, France is resolved to 48.8589 N, 2.3200 E.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: the requested date is outside the history period; latest has no historical daily series, and the forecast does not cover 2026-03-15.

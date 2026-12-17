@@ -1,0 +1,4 @@
+The available history dataset cannot provide long-term PM2.5 for McMurdo Station: it covers land grid cells only from 60°S northward. McMurdo Station resolves to 77.8483° S, 166.6683° E; its containing cell is centred at 78.000° S, 166.875° E, outside the archive's coverage, so there are no historical days to report.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 history (Gupta et al., 2026), https://doi.org/10.1002/gdj3.70070; no value is available for this location.
+Checked: computed the containing grid cell (ilat 24, ilon 555) and queried its history; N = 0 days, consistent with the archive's southern limit of 60°S.

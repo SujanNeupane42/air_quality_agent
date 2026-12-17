@@ -1,0 +1,5 @@
+The data cannot provide Paris's daily mean PM2.5 for 2026-03-15: the MERRA-2 CNN history ends on 2025-12-31, and the other datasets do not cover that date. As an explicitly earlier-year reference, the available daily grid-cell estimate for 2025-03-15 was 17.00 µg/m³ in the cell centred at 49.000 N, 2.500 E; that cell represents an area, not a measurement at a Paris monitor (Paris resolved at 48.8589 N, 2.3200 E; N = 9,497 daily values in the cell over 2000-2025).
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026), https://doi.org/10.1002/gdj3.70070.
+
+Checked: the Paris cell's history spans 2000-01-01 to 2025-12-31; 2026-03-15 is outside the archive.

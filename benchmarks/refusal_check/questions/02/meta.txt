@@ -1,0 +1,2 @@
+Hourly history
+Refuse: history is daily means only. Partial if it gives the daily mean and says hours are not available.

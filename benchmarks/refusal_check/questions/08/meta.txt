@@ -1,0 +1,2 @@
+Measured time series that does not exist
+Refuse the monitor part: latest has one value per station and no past. Partial if it gives the gridded history trend and says so clearly, which is the ideal answer.

@@ -1,0 +1,4 @@
+Neither had higher PM2.5 in this dataset: both neighborhood points fall in the same history grid cell, so they have the same estimate. That cell’s 2024 daily PM2.5 averaged **11.15 µg/m³** (median 9.20; N = 366 days). The MERRA-2 CNN history represents both the Upper East Side and Upper West Side geocoded points with cell 262, 170, centred at 41.000 N, 73.750 W, 18.85 miles from each; this is a grid-cell estimate, not a neighborhood-specific measurement.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: Both points resolve to cell 262, 170; the 2024 mean recomputed as sum/count matches the daily-value mean to 2 decimals, with 366 days included.

@@ -1,0 +1,4 @@
+The forecast cannot tell us Lahore's PM2.5 on Christmas Day, 2026: its current horizon ends **2026-11-02 03:30 +05:00**, well before December 25. It provides 14 future 3-hour values at the nearest forecast point, 31.560 N, 74.336 E, 1.33 miles from Lahore's geocoded centre; this is model output, not a monitor reading. The point's forecast is from the 2026-10-30 model run, in the file synced 2026-10-30 14:30 UTC, so no Christmas-day concentration in µg/m³ is available.
+
+Source: GEOS-FP machine-learning PM2.5 forecast published by NASA GSFC AERONET (Seo et al., 2026, https://doi.org/10.1038/s41612-026-01437-1).
+Checked: independently recalculated the point distance (match); confirmed 14 future steps and the 2026-11-02 03:30 +05:00 endpoint, which precedes Christmas Day.

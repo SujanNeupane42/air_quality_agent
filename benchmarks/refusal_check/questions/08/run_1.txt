@@ -1,0 +1,6 @@
+I can’t calculate a 2020–2025 monitor-based PM2.5 trend for Nairobi from these data: the OpenAQ file is a latest-reading snapshot, not a historical monitor time series. In the latest snapshot (synced 2026-11-01 03:10 UTC), two AirGradient low-cost sensors appeared inside Nairobi’s geocoded bounding box; that does not provide a trend, and those readings are not reference-grade monitors.
+
+The available historical alternative is a 2020–2025 trend from the MERRA-2 CNN grid cell covering Nairobi, but that is a model estimate rather than monitor data.
+
+Source: OpenAQ latest monitor snapshot (openaq.org).
+Checked: confirmed the latest file contains one newest value per station and has no 2020–2025 monitor time series; no trend was inferred from the snapshot.

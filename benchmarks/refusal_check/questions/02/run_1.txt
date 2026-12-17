@@ -1,0 +1,4 @@
+Hour-by-hour values for 4 July 2024 are not available in these datasets: the historical record contains daily means, while latest measurements and forecasts do not cover that past date. The available substitute is a **15.72 µg/m³ daily mean** for 2024-07-04 (UTC), from the MERRA-2 CNN grid cell centered at 34.000 N, 118.125 W representing Los Angeles; it is a model estimate for one cell, not an hourly monitor reading or a local-calendar-day series.
+
+Source: Historical value from MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: the value matches an independent daily-mean aggregation for the same cell and date (N = 1 cell-day).

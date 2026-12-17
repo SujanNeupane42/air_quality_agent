@@ -1,0 +1,4 @@
+I can’t provide long-term PM2.5 history in µg/m³ for McMurdo Station: the MERRA-2 CNN history grid does not cover Antarctica, and the checked grid cell for McMurdo has 0 daily records. The archive’s southernmost land-grid row is ilat 60 (60°S); the geocoder also could not resolve the station, so there is no supported nearby history value to substitute.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 history (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: queried the McMurdo grid cell (0 daily rows) and checked the archive’s land-grid latitude extent (southernmost row ilat 60).

@@ -1,0 +1,4 @@
+Neither was higher: the Upper East Side and Upper West Side had the same 2024 annual mean, **11.15 µg/m³**. Both geocoded neighborhood points fall in the same MERRA-2 CNN land-grid cell (ilat 262, ilon 170; centre 41.000 N, 73.750 W), so the model cannot distinguish PM2.5 between them at this resolution. Across 366 UTC daily means in 2024, the cell's median was 9.20 µg/m³; these are grid-cell estimates, not monitor readings.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: both places map to the same cell; 366 daily values span 2024-01-01 to 2024-12-31; the mean recomputed from daily rows matches to 2 decimals and values are nonnegative.

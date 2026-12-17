@@ -1,0 +1,6 @@
+The data cannot establish that crop burning in Punjab caused Delhi’s high PM2.5. They show high concentrations in both places, with their highest daily estimates on the same date, but do not identify the pollution source.
+
+For November 2024, MERRA-2 CNN daily mean estimates for Delhi’s containing grid cell (28.500 N, 77.500 E; N = 1 cell, 30 days) averaged 191.05 µg/m³, with a median of 175.96 µg/m³. Punjab’s 15 land grid cells, averaged with area weights, had a mean of 135.17 µg/m³ and a median daily regional mean of 137.46 µg/m³; both estimates peaked on 2024-11-29 (Delhi 298.44; Punjab 196.00 µg/m³). These are smoothed model estimates, not monitor readings; the Punjab statistic is a land-area mean, not population-weighted. The data contain no crop-fire emissions, plume transport, or source-apportionment information, so the shared timing cannot establish causation.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026, https://doi.org/10.1002/gdj3.70070).
+Checked: 30 daily values for Delhi and 30 Punjab area means from 15 cells; both monthly means independently recomputed from source rows and matched to 2 decimals; values were nonnegative and within the history dataset’s expected range.

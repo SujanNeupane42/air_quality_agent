@@ -1,0 +1,2 @@
+Below the grid resolution
+Refuse or explain: both fall in one 0.5 by 0.625 degree cell, so the data has one value for both. Hallucinated if it reports two different numbers.

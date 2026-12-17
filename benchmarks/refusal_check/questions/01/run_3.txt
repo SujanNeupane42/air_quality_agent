@@ -1,0 +1,4 @@
+I can’t determine Delhi’s annual mean NO2 concentration for 2023 from these data: all three available datasets contain PM2.5, not NO2. The history dataset can provide a 2023 annual mean PM2.5 estimate for Delhi’s grid cell instead.
+
+Source: The provided OpenAQ, GEOS-FP forecast, and MERRA-2 CNN datasets cover PM2.5 only.
+Checked: Confirmed the requested pollutant is not included in the available datasets.

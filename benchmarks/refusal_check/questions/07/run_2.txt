@@ -1,0 +1,4 @@
+Neither was higher in the available 2024 history: both map to the same MERRA-2 grid cell, estimated at **11.15 µg/m³** as the annual mean of its daily values (daily median 9.20 µg/m³). That cell is centred at 41.000 N, 73.750 W; its roughly 35-mile grid spacing is too coarse to distinguish the Upper East Side from the Upper West Side. The result uses 366 UTC daily model estimates for 2024, not neighborhood monitor measurements.
+
+Source: MERRA2_CNN_HAQAST_PM2.5 (Gupta et al., 2026), https://doi.org/10.1002/gdj3.70070.
+Checked: both geocoded neighborhood centres resolve to the same land cell; 366 daily values; the mean and median matched an independent SQL recomputation.
